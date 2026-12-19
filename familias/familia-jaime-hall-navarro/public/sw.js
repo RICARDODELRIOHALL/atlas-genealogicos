@@ -1,6 +1,6 @@
 const APP_ID = "familia-jaime-hall-navarro";
 const CACHE_PREFIX = `atlas-cache-${APP_ID}-`;
-const CACHE = `${CACHE_PREFIX}v2`;
+const CACHE = `${CACHE_PREFIX}v3`;
 const base = new URL("./", self.location.href);
 const shell = [".", "manifest.webmanifest", "icons/family-icon.svg", "icons/family-icon-180.png", "icons/family-icon-512.png"];
 
@@ -18,9 +18,21 @@ self.addEventListener("fetch", (event) => {
   const request = event.request;
   const url = new URL(request.url);
   if (request.method !== "GET" || url.origin !== self.location.origin) return;
-  const inApp = url.pathname.startsWith(base.pathname);
-  event.respondWith(fetch(request).then((response) => {
-    if (response.ok && inApp) caches.open(CACHE).then((cache) => cache.put(request, response.clone()));
+  if (request.mode === "navigate" && url.pathname.startsWith(base.pathname)) {
+    event.respondWith(fetch(request).then((response) => {
+      if (response.ok) {
+        const copy = response.clone();
+        caches.open(CACHE).then((cache) => cache.put(request, copy));
+      }
+      return response;
+    }).catch(async () => (await caches.match(request)) || caches.match(new URL(".", base))));
+    return;
+  }
+  event.respondWith(caches.match(request).then((cached) => cached || fetch(request).then((response) => {
+    if (response.ok && url.pathname.startsWith(base.pathname)) {
+      const copy = response.clone();
+      caches.open(CACHE).then((cache) => cache.put(request, copy));
+    }
     return response;
-  }).catch(() => request.mode === "navigate" ? caches.match(new URL(".", base)) : caches.match(request)));
+  }).catch(() => caches.match(new URL(".", base)))));
 });

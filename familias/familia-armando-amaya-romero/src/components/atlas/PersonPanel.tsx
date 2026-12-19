@@ -3,15 +3,16 @@ import { X, ExternalLink, GitBranch, ArrowDownToLine, Route, Crosshair, FileDown
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { toast } from "sonner";
-import type { Derived } from "@/lib/genealogy/types";
+import type { Derived, UnionRecord } from "@/lib/genealogy/types";
 import { branchPdf, download, fsUrl, personLines, personPdf } from "@/lib/genealogy/exporters";
 import { describeStep } from "@/lib/genealogy/derive";
 import { useState } from "react";
 
-type Actions = { anc: (id: string) => void; desc: (id: string) => void; toRoot: (id: string) => void; path: (a: string, b: string) => string[] | null; setRoot?: (id: string) => void; rootId?: string };
+type Actions = { showPair: (a: string, b: string, label: string) => void; anc: (id: string) => void; desc: (id: string) => void; toRoot: (id: string) => void; path: (a: string, b: string) => string[] | null; setRoot?: (id: string) => void; rootId?: string };
 
-export function PersonPanel({ d, id, appCount, onClose, goTo, actions, pathFrom, setPathFrom }: {
+export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registeredPairs, pathFrom, setPathFrom }: {
   d: Derived; id: string; appCount: number; onClose: () => void; goTo: (id: string) => void; actions: Actions;
+  registeredPairs: UnionRecord[];
   pathFrom: string | null; setPathFrom: (s: string | null) => void;
 }) {
   const p = d.byId.get(id)!;
@@ -30,6 +31,12 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, pathFrom,
   const displayKids = [...new Set(kids)];
   const displayUnions = [...new Map(unions.map((union) => [union.id, union])).values()];
   const issues = d.issues.filter((i) => i.ids.includes(id));
+  const [choosingPair, setChoosingPair] = useState(false);
+  const pairOptions = displayUnions.map(u => {
+    const other = u.a === id ? u.b : u.a;
+    const isRecorded = registeredPairs.some(v => (v.a === id && v.b === other) || (v.b === id && v.a === other));
+    return { other, label: isRecorded ? "Pareja registrada" : "Progenitores en común" };
+  });
   const lines = Object.fromEntries(personLines(d, p));
   const recordLinks = ([
     ["birth", "Registro de nacimiento"],
@@ -65,6 +72,10 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, pathFrom,
       <ScrollArea className="flex-1">
         <div className="space-y-5 p-4">
           <div className="flex flex-wrap gap-2">
+            {pairOptions.length > 0 && <Button size="sm" variant="default" onClick={() => {
+              if (pairOptions.length === 1) actions.showPair(id, pairOptions[0].other, pairOptions[0].label);
+              else setChoosingPair(!choosingPair);
+            }}>{pairOptions.every(p => p.label === "Progenitores en común") ? "Ver progenitores en común" : "Ver pareja"}</Button>}
             <Button size="sm" variant="secondary" onClick={() => goTo(id)}><Crosshair className="mr-1 h-3.5 w-3.5" />Localizar</Button>
             <Button size="sm" variant="secondary" onClick={() => actions.anc(id)}><GitBranch className="mr-1 h-3.5 w-3.5" />Ascendencia</Button>
             <Button size="sm" variant="secondary" onClick={() => actions.desc(id)}><ArrowDownToLine className="mr-1 h-3.5 w-3.5" />Descendencia</Button>
@@ -76,6 +87,11 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, pathFrom,
               <Button size="sm" variant="outline" onClick={() => { setPathFrom(id); toast.info("Origen fijado. Selecciona otra persona y pulsa «Ruta desde…»."); }}><Flag className="mr-1 h-3.5 w-3.5" />Fijar como origen de ruta</Button>
             )}
           </div>
+          {choosingPair && <section className="space-y-2 rounded border border-gold/40 p-3" aria-label="Elegir pareja o progenitor">
+            {pairOptions.map(p => <Button key={p.other} variant="outline" className="h-auto w-full whitespace-normal text-left" onClick={() => actions.showPair(id, p.other, p.label)}>
+              {d.byId.get(p.other)?.name} · {p.label}
+            </Button>)}
+          </section>}
           {route && (
             <section className="rounded-md border border-gold/40 p-3">
               <h3 className="mb-2 text-xs uppercase tracking-widest text-gold">Ruta demostrable ({route.length - 1} vínculos)</h3>

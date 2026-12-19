@@ -5,6 +5,7 @@ import "@xyflow/react/dist/style.css";
 import { toast } from "sonner";
 import { Upload } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { derive, ancestorsOf, descendantsOf, findPath } from "@/lib/genealogy/derive";
 import { computeLayout, CARD_H, CARD_W, personCardSize } from "@/lib/genealogy/layout";
 import { applyPublishedUpdates, ALICE_BOOTH_PARENT_PAIR_UPDATE_ID, FAMILYSEARCH_IDS_UPDATE_ID, HALL_BRANCH_UPDATE_ID, HALL_ROUTES_UPDATE_ID, loadDataset, PUBLISHED_UPDATE_ID, LHWP_BRANCH_UPDATE_ID, saveDataset, seedDataset } from "@/lib/genealogy/store";
@@ -15,7 +16,8 @@ import { PersonPanel } from "./PersonPanel";
 import { Toolbar } from "./Toolbar";
 
 const PALETTE = ["var(--branch-1)", "var(--branch-2)", "var(--branch-3)", "var(--branch-4)"];
-type Mode = { kind: "none" } | { kind: "anc" | "desc" | "root" | "path"; ids: string[]; label: string };
+type Mode = { kind: "none" } | { kind: "anc" | "desc" | "root" | "path"; ids: string[]; label: string } | { kind: "pair"; ids: string[]; keys: string[]; edges: string[]; label: string };
+const INITIAL_GENERATIONS = 4;
 
 export default function AtlasApp() {
   const [ds, setDs] = useState<Dataset | null>(null);
@@ -41,7 +43,14 @@ export default function AtlasApp() {
 function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void> }) {
   const rf = useReactFlow();
   const d = useMemo(() => derive(ds), [ds]);
-  const layout = useMemo(() => computeLayout(d, ds.meta.root), [d, ds.meta.root]);
+  const [expanded, setExpanded] = useState(false);
+  const [pairPreview, setPairPreview] = useState<{ ids: string[]; label: string } | null>(null);
+  const compact = useMemo(() => computeLayout(d, ds.meta.root, INITIAL_GENERATIONS), [d, ds.meta.root]);
+  const fullLayout = useMemo(() => {
+    let cached: ReturnType<typeof computeLayout> | undefined;
+    return () => cached ??= computeLayout(d, ds.meta.root);
+  }, [d, ds.meta.root]);
+  const layout = expanded ? fullLayout() : compact;
   const siblings = [
     { id: "sibling-lilia", name: "Lilia Hall Navarro" },
     { id: "sibling-patricia", name: "Patricia Hall Navarro" },
@@ -98,7 +107,7 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
           data: { p, gen: rootAppearance.gen, isRef: false, branch: "Central", flagged: false, color: BRANCH_COLORS.Central, nameOnly: true } });
       });
     }
-    for (const a of visibleApps) if (a.depth === 2 && a.group === "main") {
+    for (const a of visibleApps) if (expanded && a.depth === 2 && a.group === "main") {
       const branch = appBranch.get(a.key)!;
       n.push({ id: `b${a.key}`, type: "blabel", position: { x: layout.bounds.minX - BRANCH_LABEL_W - 180, y: a.y - BRANCH_LABEL_H / 2 },
         width: BRANCH_LABEL_W, height: BRANCH_LABEL_H, draggable: false, selectable: false,
@@ -106,7 +115,7 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
     }
     for (const u of visibleUnions) n.push({ id: u.key, type: "union", position: { x: u.x - 4, y: u.y - 4 }, draggable: false, selectable: false, data: {} });
     return n;
-  }, [layout, d, visibleApps, visibleUnions, appBranch, BRANCH_COLORS]);
+  }, [layout, d, visibleApps, visibleUnions, appBranch, BRANCH_COLORS, expanded]);
   const baseEdges = useMemo<Edge[]>(() => {
     const e: Edge[] = [];
     for (const u of visibleUnions) {
@@ -129,63 +138,98 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
       return n;
     }
     const pid = appPerson.get(n.id)!;
-    const cls = [hl.has(pid) ? "hl" : "", selApp === n.id || (selected === pid && !selApp) ? "sel" : selected === pid ? "hl" : ""].join(" ").trim();
+    const active = mode.kind === "pair" ? mode.keys.includes(n.id) : hl.has(pid);
+    const cls = [active ? "hl" : "", selApp === n.id || (selected === pid && !selApp) ? "sel" : selected === pid ? "hl" : ""].join(" ").trim();
     const hide = hidden.has(appBranch.get(n.id)!);
     return cls || hide ? { ...n, className: cls, hidden: hide } : n;
-  }), [baseNodes, hl, selected, selApp, hidden, appBranch, appPerson, unionByKey]);
+  }), [baseNodes, hl, mode, selected, selApp, hidden, appBranch, appPerson, unionByKey]);
   const edges = useMemo(() => {
     if (!hl.size) return baseEdges;
+    if (mode.kind === "pair") return baseEdges.map((e) => mode.edges.includes(e.id) ? { ...e, className: "hl" } : e);
     return baseEdges.map((e) => {
       const s = appPerson.get(e.source) ?? null, t = appPerson.get(e.target) ?? null;
       const ok = (x: string | null, key: string) => (x ? hl.has(x) : (() => { const u = unionByKey.get(key); return !!u && hl.has(appPerson.get(u.childKey)!) && u.parentKeys.some((k) => hl.has(appPerson.get(k)!)); })());
       return ok(s, e.source) && ok(t, e.target) ? { ...e, className: "hl" } : e;
     });
-  }, [baseEdges, hl, appPerson, unionByKey]);
+  }, [baseEdges, hl, mode, appPerson, unionByKey]);
 
+  const fitCards = useCallback((cards, duration = 450) => {
+    if (!cards.length) return;
+    const left = Math.min(...cards.map(a => a.x));
+    const right = Math.max(...cards.map(a => a.x + a.width));
+    const top = Math.min(...cards.map(a => a.y - a.height / 2));
+    const bottom = Math.max(...cards.map(a => a.y + a.height / 2));
+    void rf.fitBounds({ x: left - 35, y: top - 75, width: right - left + 70, height: bottom - top + 150 }, { duration, padding: 0.12 });
+  }, [rf]);
   const goTo = useCallback((pid: string, appKey?: string) => {
-    const apps = layout.byPerson.get(pid); if (!apps?.length) return;
-    const a = (appKey && apps.find((x) => x.key === appKey)) || apps.find((x) => !x.isRef) || apps[0];
-    setSelected(pid); setSelApp(a.key);
-    rf.setCenter(a.x + CARD_W / 2, a.y, { zoom: Math.max(rf.getZoom(), 0.9), duration: 900 });
-  }, [layout, rf]);
-  const fitAll = useCallback(() => rf.fitView({ duration: 900, padding: { top: "140px", bottom: "24px", left: "24px", right: "24px" }, minZoom: 0.005 }), [rf]);
-  const goRoot = useCallback(() => goTo(ds.meta.root), [goTo, ds.meta.root]);
+    let instances = layout.byPerson.get(pid);
+    if (!instances?.length && !expanded) { instances = fullLayout().byPerson.get(pid); if (instances?.length) setExpanded(true); }
+    if (!instances?.length) return;
+    const a = (appKey && instances.find((x) => x.key === appKey)) || instances.find((x) => !x.isRef) || instances[0];
+    setHidden(new Set()); setMode({ kind: "none" }); setSelected(pid); setSelApp(a.key);
+    void rf.setCenter(a.x + a.width / 2, a.y, { zoom: Math.max(rf.getZoom(), 0.9), duration: 500 });
+  }, [layout, rf, expanded, fullLayout]);
+  const goRoot = useCallback(() => {
+    setExpanded(false); setMode({ kind: "none" }); setHidden(new Set()); setSelected(null); setSelApp(null);
+    fitCards(compact.apps);
+  }, [compact, fitCards]);
+  const fitAll = useCallback(() => {
+    setExpanded(true); setMode({ kind: "none" }); setSelected(null); setSelApp(null); setHidden(new Set());
+    requestAnimationFrame(() => { void rf.fitView({ duration: 450, padding: 0.1, minZoom: 0.005 }); });
+  }, [rf]);
   const prevRoot = useRef(ds.meta.root);
   useEffect(() => {
     if (prevRoot.current === ds.meta.root) return;
     prevRoot.current = ds.meta.root;
-    if (ds.meta.root) setTimeout(() => goTo(ds.meta.root), 50);
-  }, [ds.meta.root, goTo]);
+    if (ds.meta.root) goRoot();
+  }, [ds.meta.root, goRoot]);
   const goGen = useCallback((g: number) => {
-    const c = layout.columns.find((c) => c.gen === g); if (!c) return;
-    rf.fitBounds({ x: c.x - 40, y: c.minY - 400, width: CARD_W + 80, height: c.maxY - c.minY + 800 }, { duration: 900, padding: 0.05 });
-  }, [layout, rf]);
+    const c = (g > INITIAL_GENERATIONS ? fullLayout() : layout).columns.find((c) => c.gen === g); if (!c) return;
+    if (g > INITIAL_GENERATIONS) setExpanded(true);
+    void rf.fitBounds({ x: c.x - 40, y: c.minY - 400, width: CARD_W + 80, height: c.maxY - c.minY + 800 }, { duration: 450, padding: 0.05 });
+  }, [layout, fullLayout, rf]);
+  const onInit = useCallback(() => fitCards(compact.apps, 0), [fitCards, compact]);
 
-  const onInit = useCallback(() => {
-    const rootAppearance = layout.byPerson.get(ds.meta.root)?.find((a) => !a.isRef);
-    if (rootAppearance) {
-      rf.setCenter(rootAppearance.x + CARD_W / 2, rootAppearance.y - 45, { zoom: 0.85 });
-    }
-  }, [rf, layout, ds.meta.root]);
+  const showPair = (first: string, second: string, label: string) => {
+    const match = (l) => {
+      const byKey = new Map(l.apps.map(a => [a.key, a]));
+      for (const union of l.unions) {
+        const a = union.parentKeys.map(k => byKey.get(k)).find(p => p?.personId === first);
+        const b = union.parentKeys.map(k => byKey.get(k)).find(p => p?.personId === second);
+        if (a && b) return { union, a, b };
+      }
+      return null;
+    };
+    let found = match(layout);
+    if (!found && !expanded) { found = match(fullLayout()); if (found) setExpanded(true); }
+    if (!found) { setPairPreview({ ids: [first, second], label }); return; }
+    const { union, a, b } = found;
+    setHidden(new Set()); setSelected(null); setSelApp(null);
+    setMode({ kind: "pair", ids: [first, second], keys: [a.key, b.key],
+      edges: ["e" + union.key + "-" + a.key, "e" + union.key + "-" + b.key], label });
+    fitCards([a, b]);
+  };
+
   const onMove = useCallback((_: unknown, vp: Viewport) => {
     const lvl = vp.zoom < 0.22 ? "far" : vp.zoom < 0.6 ? "mid" : "near";
     setZoomLvl((o) => (o === lvl ? o : lvl));
   }, []);
 
   const actions = {
-    anc: (id: string) => setMode({ kind: "anc", ids: [id, ...ancestorsOf(d, id)], label: `Ascendencia de ${d.byId.get(id)!.name}` }),
-    desc: (id: string) => setMode({ kind: "desc", ids: [id, ...descendantsOf(d, id)], label: `Descendencia de ${d.byId.get(id)!.name}` }),
+    showPair,
+    anc: (id: string) => { setExpanded(true); return setMode({ kind: "anc", ids: [id, ...ancestorsOf(d, id)], label: `Ascendencia de ${d.byId.get(id)!.name}` }); },
+    desc: (id: string) => { setExpanded(true); return setMode({ kind: "desc", ids: [id, ...descendantsOf(d, id)], label: `Descendencia de ${d.byId.get(id)!.name}` }); },
     toRoot: (id: string) => {
       const p = findPath(d, id, ds.meta.root);
       if (!p) return toast.error("No existe una ruta demostrable hasta la persona central.");
-      setMode({ kind: "root", ids: p, label: `Ruta hasta la persona central (${p.length - 1} vínculos)` });
+      setExpanded(true); setMode({ kind: "root", ids: p, label: `Ruta hasta la persona central (${p.length - 1} vínculos)` });
     },
     rootId: ds.meta.root,
     setRoot: async (id: string) => { await setDs({ ...ds, meta: { ...ds.meta, root: id } }); setMode({ kind: "none" }); toast.success(`${d.byId.get(id)!.name} es ahora la persona central.`); },
     path: (a: string, b: string) => {
       const p = findPath(d, a, b);
       if (!p) { toast.error("No existe una ruta demostrable entre estas dos personas en los datos."); return null; }
-      setMode({ kind: "path", ids: p, label: `Ruta: ${d.byId.get(a)!.name} → ${d.byId.get(b)!.name}` }); return p;
+      setExpanded(true); setMode({ kind: "path", ids: p, label: `Ruta: ${d.byId.get(a)!.name} → ${d.byId.get(b)!.name}` }); return p;
     },
   };
 
@@ -205,12 +249,21 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
         <MiniMap pannable zoomable className="!hidden md:!block" nodeColor={(n) => n.type === "person" ? ((n.className ?? "").includes("hl") || (n.className ?? "").includes("sel") ? "var(--gold)" : BRANCH_COLORS[(n.data as PersonNodeData).branch] ?? "var(--branch-other)") : "transparent"} maskColor="oklch(0.13 0.025 260 / 0.7)" />
       </ReactFlow>
       <Toolbar ds={ds} d={d} layout={layout} branchList={branchList} hidden={hidden} setHidden={setHidden}
-        goTo={goTo} goRoot={goRoot} fitAll={fitAll} goGen={goGen} mode={mode} clearMode={() => setMode({ kind: "none" })}
+        goTo={goTo} goRoot={goRoot} fitAll={fitAll} goGen={goGen} expanded={expanded} getFullLayout={fullLayout} mode={mode} clearMode={() => setMode({ kind: "none" })}
         setDs={setDs} selected={selected} />
       {ds.persons.length === 0 && <EmptyState onImport={() => document.getElementById("atlas-import-input")?.click()} />}
+      <Dialog open={!!pairPreview} onOpenChange={(open) => { if (!open) setPairPreview(null); }}>
+        <DialogContent>
+          <DialogTitle>{pairPreview?.label}</DialogTitle>
+          <DialogDescription>Estas fichas están relacionadas, pero no comparten un punto de unión visible en la línea directa del atlas.</DialogDescription>
+          <div className="grid gap-3 sm:grid-cols-2">
+            {pairPreview?.ids.map(id => <div key={id} className="rounded border border-gold/60 p-3 text-sm">{d.byId.get(id)?.name}</div>)}
+          </div>
+        </DialogContent>
+      </Dialog>
       {selected && d.byId.has(selected) && (
-        <PersonPanel d={d} id={selected} appCount={layout.byPerson.get(selected)?.length ?? 0} onClose={() => { setSelected(null); setSelApp(null); }}
-          goTo={goTo} actions={actions} pathFrom={pathFrom} setPathFrom={setPathFrom} />
+        <PersonPanel key={selected} d={d} id={selected} appCount={layout.byPerson.get(selected)?.length ?? 0} onClose={() => { setSelected(null); setSelApp(null); }}
+          goTo={goTo} actions={actions} registeredPairs={ds.unions ?? []} pathFrom={pathFrom} setPathFrom={setPathFrom} />
       )}
     </div>
   );

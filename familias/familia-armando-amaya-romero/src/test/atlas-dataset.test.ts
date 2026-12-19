@@ -208,4 +208,24 @@ describe("Generated genealogy application", () => {
     expect(gedcom).toContain("2 DATE 1901");
     expect(gedcom).toContain("2 PLAC Madrid");
   });
+
+  it("removes repeated parent links from the presentation without altering the seed", async () => {
+    const ds = await seedDataset();
+    const d = derive(ds);
+    const before = JSON.stringify(ds.links);
+    const distinct = new Set(ds.links.filter(l => d.byId.has(l.child) && d.byId.has(l.parent))
+      .map(l => JSON.stringify([l.child, l.parent])));
+    expect([...d.parents.values()].flat()).toHaveLength(distinct.size);
+    expect([...d.unions.values()].every(u => u.a !== u.b)).toBe(true);
+    const full = computeLayout(d, ds.meta.root);
+    const opening = computeLayout(d, ds.meta.root, 4);
+    expect(opening.apps.every(a => a.gen <= 4)).toBe(true);
+    expect(full.apps.length).toBeGreaterThan(opening.apps.length);
+    const peopleByAppearance = new Map(full.apps.map(a => [a.key, a.personId]));
+    for (const a of full.apps) {
+      const parents = a.parentKeys.map(k => peopleByAppearance.get(k));
+      expect(new Set(parents).size).toBe(parents.length);
+    }
+    expect(JSON.stringify(ds.links)).toBe(before);
+  });
 });

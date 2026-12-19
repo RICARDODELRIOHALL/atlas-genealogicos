@@ -30,7 +30,7 @@ function orderedParents(d: Derived, id: string) {
   return ls.sort((a, b) => rank(a.parent, a.role) - rank(b.parent, b.role)).map((l) => l.parent);
 }
 
-export function computeLayout(d: Derived, root: string): LayoutResult {
+export function computeLayout(d: Derived, root: string, maxGenerations = Infinity): LayoutResult {
   const apps = new Map<string, Appearance>();
   const byPerson = new Map<string, Appearance[]>();
   // El lienzo representa cada persona una sola vez. Si hay colapso de
@@ -47,6 +47,7 @@ export function computeLayout(d: Derived, root: string): LayoutResult {
     const q = [...start];
     while (q.length) {
       const a = q.shift()!;
+      if (a.gen >= maxGenerations) continue;
       for (const p of orderedParents(d, a.personId)) {
         if (expanded.has(p)) continue;
         expanded.add(p);
