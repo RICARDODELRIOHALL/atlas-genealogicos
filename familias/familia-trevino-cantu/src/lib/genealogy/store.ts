@@ -25,12 +25,12 @@ export async function loadDataset(): Promise<Dataset | null> {
       const stored = (request.result as Dataset) ?? null;
       db.close();
       const oldRoot = stored?.meta.root === "P1"
-        ? stored.persons.find((p) => p.id === "P1" && p.fsId === "PVM6-RMZ"
+        ? stored.persons.find((p) => p.id === "P1" && (!p.fsId || p.fsId === "PVM6-RMZ")
           && p.name === "Maria Treviño Lopez" && p.birth === "1 JAN 1966")
         : undefined;
       if (stored && oldRoot) {
         void seedDataset().then(async (published) => {
-          const root = published.persons.find((p) => p.id === oldRoot.id && p.fsId === oldRoot.fsId);
+          const root = published.persons.find((p) => p.id === oldRoot.id && p.fsId === "PVM6-RMZ");
           if (!root) return stored;
           const persons = stored.persons.map((p) => p === oldRoot
             ? { ...p, name: root.name, birth: root.birth } : p);
