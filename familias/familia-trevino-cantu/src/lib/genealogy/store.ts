@@ -24,6 +24,22 @@ export async function loadDataset(): Promise<Dataset | null> {
     request.onsuccess = () => {
       const stored = (request.result as Dataset) ?? null;
       db.close();
+      const oldRoot = stored?.meta.root === "P1"
+        ? stored.persons.find((p) => p.id === "P1" && p.fsId === "PVM6-RMZ"
+          && p.name === "Maria Treviño Lopez" && p.birth === "1 JAN 1966")
+        : undefined;
+      if (stored && oldRoot) {
+        void seedDataset().then(async (published) => {
+          const root = published.persons.find((p) => p.id === oldRoot.id && p.fsId === oldRoot.fsId);
+          if (!root) return stored;
+          const persons = stored.persons.map((p) => p === oldRoot
+            ? { ...p, name: root.name, birth: root.birth } : p);
+          const updated = { ...stored, persons };
+          await saveDataset(updated);
+          return updated;
+        }).then(resolve).catch(() => resolve(stored));
+        return;
+      }
       if (!stored || (stored.meta.note !== "Versión pública. Los perfiles sin constancia de fallecimiento se muestran sin datos personales." &&
           stored.meta.note !== "Versión pública. Se muestran los nombres y las fechas genealógicas autorizados.")) { resolve(stored); return; }
       void seedDataset().then(async (published) => {
