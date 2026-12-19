@@ -58,11 +58,11 @@ export function Toolbar(props: {
             <span className="block break-words font-serif text-base font-bold leading-tight text-foreground sm:text-xl">{rootPerson.name}</span>
             <span className="block text-xs text-gold">Centrar en el árbol</span>
           </button>
-        ) : (
+        ) : !props.ancestorOverview ? (
         <div className="pointer-events-auto mr-2 hidden rounded-md border border-border bg-card/90 px-3 py-1.5 backdrop-blur lg:block">
           <div className="font-serif text-lg font-semibold leading-none text-gold">{APP_CONFIG.appName}</div>
         </div>
-        )}
+        ) : null}
         <div className="pointer-events-auto relative w-full min-w-0 flex-1 basis-full">
           <Search className="absolute left-2.5 top-2.5 h-4 w-4 text-muted-foreground" />
           <Input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Nombre, apellido, ID o «G12»" className="bg-card/90 pl-8 backdrop-blur" aria-label="Buscar persona" />

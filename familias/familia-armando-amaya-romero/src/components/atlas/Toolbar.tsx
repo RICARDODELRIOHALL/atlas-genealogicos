@@ -77,12 +77,12 @@ export function Toolbar(props: {
             <span className="block break-words font-serif text-base font-bold leading-tight text-foreground sm:text-xl">{rootPerson.name}</span>
             <span className="block text-xs text-gold">Centrar en el árbol</span>
           </button>
-        ) : (
+        ) : !props.ancestorOverview ? (
           <div className="pointer-events-auto mr-2 hidden rounded-md border border-border bg-card/90 px-3 py-1.5 backdrop-blur lg:block">
             <div className="font-serif text-lg font-semibold leading-none text-gold">{APP_CONFIG.appName}</div>
             <div className="text-[10px] uppercase tracking-[0.25em] text-muted-foreground">Plantilla reutilizable</div>
           </div>
-        )}
+        ) : null}
           <div className="pointer-events-auto flex flex-wrap gap-1.5">
           <Button size="sm" variant="secondary" onClick={props.goRoot} aria-label="Volver al inicio" title={`Volver a ${d.byId.get(ds.meta.root)?.name ?? "la persona central"}`}><Home className="h-4 w-4 sm:mr-1" /><span className="hidden sm:inline">Inicio</span></Button>
           <Button size="sm" variant={props.expanded ? "secondary" : "default"} onClick={props.expanded ? props.goRoot : props.fitAll}><Maximize className="mr-1 h-4 w-4" />{props.expanded ? "Antepasados directos" : "Ver árbol completo"}</Button>
