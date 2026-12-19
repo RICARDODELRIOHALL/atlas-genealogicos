@@ -22,6 +22,7 @@ export function Toolbar(props: {
   mode: { kind: string; label?: string }; clearMode: () => void; setDs: (d: Dataset) => Promise<void>; selected: string | null;
 }) {
   const { ds, d, layout } = props;
+  const rootPerson = d.byId.get(ds.meta.root);
   const gens = useMemo(() => [...new Set([...d.generation.values()].flat())].sort((a,b) => a-b), [d]);
   const [q, setQ] = useState("");
   const [open, setOpen] = useState<null | "stats">(null);
