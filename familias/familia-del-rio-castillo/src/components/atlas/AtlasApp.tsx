@@ -10,6 +10,7 @@ import { derive, ancestorsOf, descendantsOf, findPath } from "@/lib/genealogy/de
 import { computeLayout, CARD_H, CARD_W } from "@/lib/genealogy/layout";
 import { loadDataset, saveDataset, seedDataset } from "@/lib/genealogy/store";
 import type { Dataset } from "@/lib/genealogy/types";
+import { addArasParents, needsArasParents } from "@/lib/genealogy/aras-parents";
 import { APP_CONFIG } from "@/lib/app-config";
 import { nodeTypes, BRANCH_LABEL_W, BRANCH_LABEL_H, GEN_LABEL_H, type PersonNodeData } from "./nodes";
 import { PersonPanel } from "./PersonPanel";
@@ -30,6 +31,10 @@ export default function AtlasApp() {
       try {
         let d = await loadDataset();
         if (!d) { d = await seedDataset(); await saveDataset(d); }
+        else if (needsArasParents(d)) {
+          const updated = addArasParents(d, await seedDataset());
+          if (updated !== d) { await saveDataset(updated); d = updated; }
+        }
         setDs(d);
       } catch (e) { setErr(String(e)); }
     })();

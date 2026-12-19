@@ -37,6 +37,12 @@
         "file": "FamilySearch: árbol abierto, revisión de filiaciones por ID",
         "kind": "Revisión visual de FamilySearch",
         "note": "Filiaciones transcritas desde las tarjetas y secciones Familiares del árbol abierto; LKGX-3FK muestra padre, pero no se muestra madre."
+      },
+      {
+        "id": "Del Río Hall: familia F766",
+        "file": "https://ricardodelriohall.github.io/atlas-genealogico-del-rio-hall/",
+        "kind": "Árbol familiar de Ricardo del Río Hall",
+        "note": "Perfiles L2SJ-QSH y L2SJ-QQ3, padres de Juan del Río Pierredonda (LCMH-365), incorporados a petición de Ricardo. Coincide con la filiación publicada en https://www.bisabuelos.com/ape/rio.html; las fechas mostradas conservan la versión Del Río Hall y no son una verificación de actas originales."
       }
     ],
     "conversion": {
@@ -124664,6 +124670,54 @@
           }
         }
       ]
+    },
+    {
+      "id": "L2SJ-QSH",
+      "fsId": "L2SJ-QSH",
+      "name": "Francisco del Río",
+      "altNames": [
+        "Francisco /RIO -/",
+        "Francisco RIO -"
+      ],
+      "sex": "M",
+      "birth": "ABT 1540",
+      "death": "1580",
+      "marriage": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "San Miguel de Aras (San Miguel), Voto, Cantabria, Cantabria, España",
+      "deathPlace": "San Miguel de Aras (San Miguel), Voto, Cantabria, Cantabria, España",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "Del Río Hall: familia F766"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "L2SJ-QQ3",
+      "fsId": "L2SJ-QQ3",
+      "name": "María Sáinz de Pierredonda",
+      "altNames": [
+        "Maria Sainz /PIERREDONDA/",
+        "Maria Sainz PIERREDONDA"
+      ],
+      "sex": "F",
+      "birth": "ABT 1540",
+      "death": "",
+      "marriage": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "San Miguel de Aras, Voto, Cantabria, España",
+      "deathPlace": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "Del Río Hall: familia F766"
+      ],
+      "originals": [],
+      "verification": "familysearch"
     }
   ],
   "links": [
@@ -139027,6 +139081,22 @@
       ],
       "sourceParentIds": [
         "PXD4-BY3"
+      ]
+    },
+    {
+      "child": "LCMH-365",
+      "parent": "L2SJ-QSH",
+      "role": "padre",
+      "sources": [
+        "Del Río Hall: familia F766"
+      ]
+    },
+    {
+      "child": "LCMH-365",
+      "parent": "L2SJ-QQ3",
+      "role": "madre",
+      "sources": [
+        "Del Río Hall: familia F766"
       ]
     }
   ],
@@ -178584,6 +178654,15 @@
         }
       },
       "sourceEvidence": "visible-union-record"
+    },
+    {
+      "a": "L2SJ-QSH",
+      "b": "L2SJ-QQ3",
+      "marriage": "",
+      "marriagePlace": "",
+      "sources": [
+        "Del Río Hall: familia F766"
+      ]
     }
   ],
   "pendingRefs": [],
