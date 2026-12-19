@@ -18,7 +18,7 @@ const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").t
 
 export function Toolbar(props: {
   ds: Dataset; d: Derived; layout: LayoutResult; branchList: string[]; hidden: Set<string>; setHidden: (s: Set<string>) => void;
-  goTo: (id: string) => void; goRoot: () => void; locateRoot: () => void; fitAll: () => void; goGen: (g: number) => void; expanded: boolean; ancestorOverview?: boolean; getFullLayout: () => LayoutResult;
+  goTo: (id: string) => void; goRoot: () => void; locateRoot: () => void; groupCount: number; fitAll: () => void; goGen: (g: number) => void; expanded: boolean; ancestorOverview?: boolean; getFullLayout: () => LayoutResult;
   mode: { kind: string; label?: string }; clearMode: () => void; setDs: (d: Dataset) => Promise<void>; selected: string | null;
 }) {
   const { ds, d } = props;
@@ -70,7 +70,9 @@ export function Toolbar(props: {
           )}
         </div>
         <div className="flex flex-wrap items-center justify-between gap-2">
-        {props.expanded && rootPerson ? (
+        {props.expanded && props.groupCount > 1 ? (
+          <Button size="sm" variant="secondary" className="pointer-events-auto" onClick={props.locateRoot}>Centrar grupo principal</Button>
+        ) : props.expanded && rootPerson ? (
           <button type="button" onClick={props.locateRoot} aria-label={`Localizar persona principal: ${rootPerson.name}`}
             className="pointer-events-auto w-full max-w-full rounded-lg border-2 border-gold/80 bg-card px-3 py-2 text-left shadow-md hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold sm:w-fit sm:max-w-72">
             <span className="block text-[11px] font-bold uppercase tracking-wide text-gold">Persona principal</span>
