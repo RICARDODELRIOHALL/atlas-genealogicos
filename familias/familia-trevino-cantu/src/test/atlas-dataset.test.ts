@@ -18,6 +18,8 @@ describe("Generated genealogy application", () => {
     const mod = await import("@/data/atlas.json");
     expect(ds).toEqual(structuredClone((mod.default ?? mod) as unknown));
     expect(ds.persons.map((person) => person.id)).toContain(ds.meta.root);
+    expect(ds.persons.every(p => /^[A-Z0-9]{4}-[A-Z0-9]{3}$/.test(p.fsId))).toBe(true);
+    expect(new Set(ds.persons.map(p => p.fsId)).size).toBe(ds.persons.length);
   });
 
   it("derives and lays out the generated tree without errors", async () => {

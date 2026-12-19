@@ -1,1 +1,1 @@
-Atlas público: nombres y fechas genealógicas autorizados, sin identificadores de FamilySearch, notas ni documentos originales.
+Atlas público: nombres, fechas genealógicas e identificadores de FamilySearch autorizados, sin notas ni documentos originales.

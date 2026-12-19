@@ -24,14 +24,16 @@ export async function loadDataset(): Promise<Dataset | null> {
     request.onsuccess = () => {
       const stored = (request.result as Dataset) ?? null;
       db.close();
-      if (stored?.meta.note !== "Versión pública. Los perfiles sin constancia de fallecimiento se muestran sin datos personales.") { resolve(stored); return; }
+      if (!stored || (stored.meta.note !== "Versión pública. Los perfiles sin constancia de fallecimiento se muestran sin datos personales." &&
+          stored.meta.note !== "Versión pública. Se muestran los nombres y las fechas genealógicas autorizados.")) { resolve(stored); return; }
       void seedDataset().then(async (published) => {
         const byId = new Map(published.persons.map((p) => [p.id, p]));
         const persons = stored.persons.map((p) => {
-          if (p.name !== "Persona privada" && p.name !== "Persona central (privada)") return p;
           const fresh = byId.get(p.id);
           if (!fresh) return p;
-          return { ...p, name: fresh.name, birth: p.birth || fresh.birth, death: p.death || fresh.death,
+          const wasPrivate = p.name === "Persona privada" || p.name === "Persona central (privada)";
+          if (!wasPrivate) return p.name === fresh.name && !p.fsId ? { ...p, fsId: fresh.fsId } : p;
+          return { ...p, name: fresh.name, fsId: p.fsId || fresh.fsId, birth: p.birth || fresh.birth, death: p.death || fresh.death,
             baptism: p.baptism || fresh.baptism, burial: p.burial || fresh.burial };
         });
         const updated = { ...stored, persons, meta: { ...stored.meta, note: published.meta.note ?? "" } };
