@@ -1,4 +1,5 @@
 import type { Dataset } from "./types";
+import { addPetronilaAncestors, needsPetronilaAncestors } from "./petronila-ancestors";
 import { APP_CONFIG, databaseNameFor } from "@/lib/app-config";
 
 // A fresh database name keeps this independent copy empty even if the Lovable
@@ -34,14 +35,22 @@ export async function loadDataset(): Promise<Dataset | null> {
           if (!root) return stored;
           const persons = stored.persons.map((p) => p === oldRoot
             ? { ...p, name: root.name, birth: root.birth } : p);
-          const updated = { ...stored, persons };
+          const updated = addPetronilaAncestors({ ...stored, persons }, published);
           await saveDataset(updated);
           return updated;
         }).then(resolve).catch(() => resolve(stored));
         return;
       }
       if (!stored || (stored.meta.note !== "Versión pública. Los perfiles sin constancia de fallecimiento se muestran sin datos personales." &&
-          stored.meta.note !== "Versión pública. Se muestran los nombres y las fechas genealógicas autorizados.")) { resolve(stored); return; }
+          stored.meta.note !== "Versión pública. Se muestran los nombres y las fechas genealógicas autorizados.")) {
+        if (!stored || !needsPetronilaAncestors(stored)) { resolve(stored); return; }
+        void seedDataset().then(async (published) => {
+          const updated = addPetronilaAncestors(stored, published);
+          if (updated !== stored) await saveDataset(updated);
+          return updated;
+        }).then(resolve).catch(() => resolve(stored));
+        return;
+      }
       void seedDataset().then(async (published) => {
         const byId = new Map(published.persons.map((p) => [p.id, p]));
         const persons = stored.persons.map((p) => {
@@ -52,7 +61,7 @@ export async function loadDataset(): Promise<Dataset | null> {
           return { ...p, name: fresh.name, fsId: p.fsId || fresh.fsId, birth: p.birth || fresh.birth, death: p.death || fresh.death,
             baptism: p.baptism || fresh.baptism, burial: p.burial || fresh.burial };
         });
-        const updated = { ...stored, persons, meta: { ...stored.meta, note: published.meta.note ?? "" } };
+        const updated = addPetronilaAncestors({ ...stored, persons, meta: { ...stored.meta, note: published.meta.note ?? "" } }, published);
         await saveDataset(updated);
         resolve(updated);
       }).catch(() => resolve(stored));
