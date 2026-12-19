@@ -14,10 +14,11 @@ import { APP_CONFIG } from "@/lib/app-config";
 import { nodeTypes, BRANCH_LABEL_W, BRANCH_LABEL_H, GEN_LABEL_H, type PersonNodeData } from "./nodes";
 import { PersonPanel } from "./PersonPanel";
 import { Toolbar } from "./Toolbar";
+import { DirectAncestors } from "./DirectAncestors";
 
 const PALETTE = ["var(--branch-1)", "var(--branch-2)", "var(--branch-3)", "var(--branch-4)"];
 type Mode = { kind: "none" } | { kind: "anc" | "desc" | "root" | "path"; ids: string[]; label: string } | { kind: "pair"; ids: string[]; keys: string[]; edges: string[]; label: string };
-const INITIAL_GENERATIONS = 4;
+const INITIAL_GENERATIONS = 5;
 
 export default function AtlasApp() {
   const [ds, setDs] = useState<Dataset | null>(null);
@@ -192,8 +193,8 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
     if (ds.meta.root) goRoot();
   }, [ds.meta.root, goRoot]);
   const goGen = useCallback((g: number) => {
-    const c = (g > INITIAL_GENERATIONS ? fullLayout() : layout).columns.find((c) => c.gen === g); if (!c) return;
-    if (g > INITIAL_GENERATIONS) setExpanded(true);
+    const c = (fullLayout()).columns.find((c) => c.gen === g); if (!c) return;
+    setExpanded(true);
     void rf.fitBounds({ x: c.x - 40, y: c.minY - 400, width: CARD_W + 80, height: c.maxY - c.minY + 800 }, { duration: 450, padding: 0.05 });
   }, [layout, fullLayout, rf]);
   const onInit = useCallback(() => fitCards(compact.apps, 0), [fitCards, compact]);
@@ -208,8 +209,8 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
       }
       return null;
     };
-    let found = match(layout);
-    if (!found && !expanded) { found = match(fullLayout()); if (found) setExpanded(true); }
+    const found = match(expanded ? layout : fullLayout());
+    if (found && !expanded) setExpanded(true);
     if (!found) { setPairPreview({ ids: [first, second], label }); return; }
     const { union, a, b } = found;
     setHidden(new Set()); setSelected(null); setSelApp(null);
@@ -242,7 +243,8 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
   };
 
   return (
-    <div className="relative h-dvh w-full overflow-hidden bg-canvas" data-zoom={zoomLvl}>
+    <div className="relative flex h-dvh w-full flex-col overflow-hidden bg-canvas" data-zoom={zoomLvl}>
+      <div className={`absolute inset-0 ${!expanded && d.byId.has(ds.meta.root) ? "opacity-0 pointer-events-none" : ""}`} inert={!expanded && d.byId.has(ds.meta.root)} aria-hidden={!expanded && d.byId.has(ds.meta.root) ? true : undefined}>
       <ReactFlow
         className={`atlas-flow${hl.size ? " dimmed" : ""}`}
         nodes={nodes} edges={edges} nodeTypes={nodeTypes}
@@ -256,9 +258,11 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
         <Background variant={BackgroundVariant.Dots} gap={40} size={1.2} color="var(--canvas-dot)" />
         <MiniMap pannable zoomable className="!hidden md:!block" nodeColor={(n) => n.type === "person" ? ((n.className ?? "").includes("hl") || (n.className ?? "").includes("sel") ? "var(--gold)" : BRANCH_COLORS[(n.data as PersonNodeData).branch] ?? "var(--branch-other)") : "transparent"} maskColor="oklch(0.13 0.025 260 / 0.7)" />
       </ReactFlow>
+      </div>
       <Toolbar ds={ds} d={d} layout={layout} branchList={branchList} hidden={hidden} setHidden={setHidden}
-        goTo={goTo} goRoot={goRoot} fitAll={fitAll} goGen={goGen} expanded={expanded} getFullLayout={fullLayout} mode={mode} clearMode={() => setMode({ kind: "none" })}
+        goTo={goTo} goRoot={goRoot} fitAll={fitAll} goGen={goGen} expanded={expanded} ancestorOverview={!expanded && d.byId.has(ds.meta.root)} getFullLayout={fullLayout} mode={mode} clearMode={() => setMode({ kind: "none" })}
         setDs={setDs} selected={selected} />
+      {!expanded && <DirectAncestors d={d} root={ds.meta.root} openPerson={(id) => { setSelected(id); setSelApp(null); }} />}
       {ds.persons.length === 0 && <EmptyState onImport={() => document.getElementById("atlas-import-input")?.click()} />}
       <Dialog open={!!pairPreview} onOpenChange={(open) => { if (!open) setPairPreview(null); }}>
         <DialogContent>
