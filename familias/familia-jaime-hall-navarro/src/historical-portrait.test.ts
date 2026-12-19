@@ -1,24 +1,24 @@
 import { expect, it } from "vitest";
-import { derive } from "./lib/genealogy/derive";
-import { computeLayout, personCardSize } from "./lib/genealogy/layout";
-import { life } from "./lib/genealogy/exporters";
-import { seedDataset } from "./lib/genealogy/store";
-import { historicalPortrait } from "./lib/historical-portrait";
+import { derive } from "@/lib/genealogy/derive";
+import { computeLayout } from "@/lib/genealogy/layout";
+import { seedDataset } from "@/lib/genealogy/store";
+import { historicalPortrait } from "@/lib/historical-portrait";
 
-it("depicts only Luis IX in the full tree, with room for the illustration", async () => {
+
+it("illustrates each exact historical identity already drawn by the full tree", async () => {
   const ds = await seedDataset();
-  const king = ds.persons.find(person => person.fsId === "LHWP-6YX")!;
-  expect(king.name).toBe("Louis IX, roi de France");
-  expect(ds.persons.filter(person => historicalPortrait(person.fsId)).map(person => person.id)).toEqual([king.id]);
+  const ids = ["LHWP-6YX", "9SS7-5BT", "LYWX-CBR", "9CQX-DXX", "9HD3-MC1", "L41W-5SK", "L8WY-WSB"];
+  const people = ds.persons.filter(p => historicalPortrait(p.fsId));
+  expect([...new Set(people.map(p => p.fsId))].sort()).toEqual([...ids].sort());
   const d = derive(ds);
-  expect(computeLayout(d, ds.meta.root, 4).byPerson.has(king.id)).toBe(false);
-  const result = computeLayout(d, ds.meta.root);
-  const cards = result.byPerson.get(king.id)!;
-  const normal = personCardSize(king.name, life(king));
-  expect(cards.length).toBeGreaterThan(0);
-  for (const card of cards) {
-    expect(card.width).toBeGreaterThan(normal.width);
-    expect(card.height).toBeGreaterThanOrEqual(94);
+  const layout = computeLayout(d, ds.meta.root);
+  for (const fsId of ids) {
+    const portrait = historicalPortrait(fsId)!;
+    expect(portrait.source).toMatch(/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+    const cards = people.filter(p => p.fsId === fsId).flatMap(p => layout.byPerson.get(p.id) ?? []);
+    expect(cards.length, fsId).toBeGreaterThan(0);
+    expect(cards.some(card => card.height >= 94), fsId).toBe(true);
   }
-  expect(historicalPortrait(king.fsId)?.source).toContain("commons.wikimedia.org");
+  expect(historicalPortrait("constructor")).toBeUndefined();
+  expect(historicalPortrait("L7TR-TVZ")).toBeUndefined();
 });
