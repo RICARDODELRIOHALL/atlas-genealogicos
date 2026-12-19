@@ -31,6 +31,26 @@ describe("Generated genealogy application", () => {
     expect(toGedcom(ds, d)).toContain("0 TRLR");
   });
 
+  it("collapses duplicate records for the same parent link without hiding shared ancestors", async () => {
+    const ds = await seedDataset();
+    const derived = derive(ds);
+    const before = new Map(derived.parents);
+    for (const child of before.keys()) before.set(child, ds.links.filter(l => l.child === child));
+    const rawLayout = computeLayout({ ...derived, parents: before }, ds.meta.root);
+    const tidyLayout = computeLayout(derived, ds.meta.root);
+    expect(tidyLayout.apps.length).toBeLessThan(rawLayout.apps.length);
+    expect(tidyLayout.byPerson.size).toBe(rawLayout.byPerson.size);
+    expect(tidyLayout.apps.some(a => a.isRef)).toBe(true);
+    const distinct = new Set(ds.links.map(l => [l.child, l.parent].join("|")));
+    expect([...derived.parents.values()].flat()).toHaveLength(distinct.size);
+    for (const a of tidyLayout.apps) {
+      const linked = a.parentKeys.map(k => tidyLayout.apps.find(p => p.key === k)?.personId);
+      expect(new Set(linked).size).toBe(linked.length);
+    }
+    console.info("Atlas cards before/after:", rawLayout.apps.length, tidyLayout.apps.length,
+      "unique profiles:", tidyLayout.byPerson.size);
+  });
+
   it("imports rows, picks a child as root and traces kinship", async () => {
     const base = blankDataset();
     const frag = parseRows([

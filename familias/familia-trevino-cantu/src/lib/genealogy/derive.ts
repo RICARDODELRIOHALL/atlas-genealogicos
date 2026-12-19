@@ -17,11 +17,21 @@ export function derive(ds: Dataset): Derived {
   const byId = new Map<string, Person>(ds.persons.map((p) => [p.id, p]));
   const parents = new Map<string, ParentLink[]>();
   const children = new Map<string, string[]>();
+  const linksByChild = new Map<string, Map<string, ParentLink>>();
   for (const l of ds.links) {
     if (!byId.has(l.child) || !byId.has(l.parent)) continue;
-    (parents.get(l.child) ?? parents.set(l.child, []).get(l.child)!).push(l);
-    (children.get(l.parent) ?? children.set(l.parent, []).get(l.parent)!).push(l.child);
+    const unique = linksByChild.get(l.child) ?? new Map<string, ParentLink>();
+    if (!linksByChild.has(l.child)) linksByChild.set(l.child, unique);
+    const previous = unique.get(l.parent);
+    if (previous) {
+      previous.role ||= l.role;
+      previous.sources = [...new Set([...previous.sources, ...l.sources])];
+    } else {
+      unique.set(l.parent, { ...l, sources: [...l.sources] });
+      (children.get(l.parent) ?? children.set(l.parent, []).get(l.parent)!).push(l.child);
+    }
   }
+  for (const [child, unique] of linksByChild) parents.set(child, [...unique.values()]);
   const issues: Issue[] = ds.issues.filter((i) => !DERIVED_KINDS.has(i.kind));
   // Uniones: dos progenitores que comparten hijo/a
   const um = new Map<string, Union>();
