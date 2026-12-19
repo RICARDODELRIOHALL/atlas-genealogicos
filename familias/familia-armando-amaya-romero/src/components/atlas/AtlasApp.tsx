@@ -178,6 +178,13 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
     setHidden(new Set()); setMode({ kind: "none" }); setSelected(pid); setSelApp(a.key);
     void rf.setCenter(a.x + a.width / 2, a.y, { zoom: Math.max(rf.getZoom(), 0.9), duration: 500 });
   }, [layout, rf, expanded, fullLayout]);
+  const locateRoot = useCallback(() => {
+    const card = layout.byPerson.get(ds.meta.root)?.find(a => a.depth === 0 && !a.isRef);
+    if (!card) return;
+    setMode({ kind: "none" }); setHidden(new Set()); setSelected(null); setSelApp(card.key);
+    const zoom = Math.min(1.1, (window.innerWidth - 32) / card.width);
+    void rf.setCenter(card.x + card.width / 2, card.y, { zoom, duration: 450 });
+  }, [layout, ds.meta.root, rf]);
   const goRoot = useCallback(() => {
     setExpanded(false); setMode({ kind: "none" }); setHidden(new Set()); setSelected(null); setSelApp(null);
     fitCards(compact.apps);
@@ -260,7 +267,7 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
       </ReactFlow>
       </div>
       <Toolbar ds={ds} d={d} layout={layout} branchList={branchList} hidden={hidden} setHidden={setHidden}
-        goTo={goTo} goRoot={goRoot} fitAll={fitAll} goGen={goGen} expanded={expanded} ancestorOverview={!expanded && d.byId.has(ds.meta.root)} getFullLayout={fullLayout} mode={mode} clearMode={() => setMode({ kind: "none" })}
+        goTo={goTo} goRoot={goRoot} locateRoot={locateRoot} fitAll={fitAll} goGen={goGen} expanded={expanded} ancestorOverview={!expanded && d.byId.has(ds.meta.root)} getFullLayout={fullLayout} mode={mode} clearMode={() => setMode({ kind: "none" })}
         setDs={setDs} selected={selected} />
       {!expanded && <DirectAncestors d={d} root={ds.meta.root} designated={ds.meta.rootColumnIds ?? ds.meta.siblings} openPerson={(id) => { setSelected(id); setSelApp(null); }} />}
       {ds.persons.length === 0 && <EmptyState onImport={() => document.getElementById("atlas-import-input")?.click()} />}

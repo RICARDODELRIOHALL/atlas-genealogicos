@@ -18,10 +18,11 @@ const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").t
 
 export function Toolbar(props: {
   ds: Dataset; d: Derived; layout: LayoutResult; branchList: string[]; hidden: Set<string>; setHidden: (s: Set<string>) => void;
-  goTo: (id: string) => void; goRoot: () => void; fitAll: () => void; goGen: (g: number) => void; expanded: boolean; ancestorOverview?: boolean; getFullLayout: () => LayoutResult;
+  goTo: (id: string) => void; goRoot: () => void; locateRoot: () => void; fitAll: () => void; goGen: (g: number) => void; expanded: boolean; ancestorOverview?: boolean; getFullLayout: () => LayoutResult;
   mode: { kind: string; label?: string }; clearMode: () => void; setDs: (d: Dataset) => Promise<void>; selected: string | null;
 }) {
   const { ds, d } = props;
+  const rootPerson = d.byId.get(ds.meta.root);
   const gens = useMemo(() => [...new Set([...d.generation.values()].flat())].sort((a,b) => a-b), [d]);
   const [q, setQ] = useState("");
   const [open, setOpen] = useState<null | "stats">(null);
@@ -69,10 +70,19 @@ export function Toolbar(props: {
           )}
         </div>
         <div className="flex flex-wrap items-center justify-between gap-2">
+        {props.expanded && rootPerson ? (
+          <button type="button" onClick={props.locateRoot} aria-label={`Localizar persona principal: ${rootPerson.name}`}
+            className="pointer-events-auto w-full max-w-full rounded-lg border-2 border-gold/80 bg-card px-3 py-2 text-left shadow-md hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold sm:w-fit sm:max-w-72">
+            <span className="block text-[11px] font-bold uppercase tracking-wide text-gold">Persona principal</span>
+            <span className="block break-words font-serif text-base font-bold leading-tight text-foreground sm:text-xl">{rootPerson.name}</span>
+            <span className="block text-xs text-gold">Centrar en el árbol</span>
+          </button>
+        ) : (
           <div className="pointer-events-auto mr-2 hidden rounded-md border border-border bg-card/90 px-3 py-1.5 backdrop-blur lg:block">
             <div className="font-serif text-lg font-semibold leading-none text-gold">{APP_CONFIG.appName}</div>
             <div className="text-[10px] uppercase tracking-[0.25em] text-muted-foreground">Plantilla reutilizable</div>
           </div>
+        )}
           <div className="pointer-events-auto flex flex-wrap gap-1.5">
           <Button size="sm" variant="secondary" onClick={props.goRoot} aria-label="Volver al inicio" title={`Volver a ${d.byId.get(ds.meta.root)?.name ?? "la persona central"}`}><Home className="h-4 w-4 sm:mr-1" /><span className="hidden sm:inline">Inicio</span></Button>
           <Button size="sm" variant={props.expanded ? "secondary" : "default"} onClick={props.expanded ? props.goRoot : props.fitAll}><Maximize className="mr-1 h-4 w-4" />{props.expanded ? "Antepasados directos" : "Ver árbol completo"}</Button>
