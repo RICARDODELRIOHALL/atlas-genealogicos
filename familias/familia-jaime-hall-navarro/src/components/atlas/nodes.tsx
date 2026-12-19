@@ -3,6 +3,7 @@ import type { CSSProperties } from "react";
 import { Handle, Position, type NodeProps, type Node } from "@xyflow/react";
 import type { Person } from "@/lib/genealogy/types";
 import { life } from "@/lib/genealogy/exporters";
+import { historicalPortrait } from "@/lib/historical-portrait";
 
 export type PersonNodeData = { p: Person; gen: number; isRef: boolean; branch: string; flagged: boolean; color?: string; nameOnly?: boolean };
 export const BRANCH_LABEL_W = 3200;
@@ -12,9 +13,11 @@ const lifeText = (p: Person) => life(p) || "Sin fechas registradas";
 
 export const PersonNode = memo(function PersonNode({ data }: NodeProps<Node<PersonNodeData>>) {
   const { p, isRef, branch, gen, flagged, nameOnly } = data;
+  const portrait = !nameOnly && historicalPortrait(p.fsId);
   return (
-    <div className={`pcard${isRef ? " ref" : ""}`} data-branch={branch} style={{ ...(data.color ? { "--b": data.color } : {}), width: "100%", height: "100%" } as CSSProperties} title={isRef ? "Otra aparición del mismo registro" : p.name}>
+    <div className={"pcard" + (isRef ? " ref" : "") + (portrait ? " with-portrait" : "")} data-branch={branch} style={{ ...(data.color ? { "--b": data.color } : {}), width: "100%", height: "100%" } as CSSProperties} title={isRef ? "Otra aparición del mismo registro" : p.name}>
       <Handle type="target" position={Position.Left} isConnectable={false} style={{ opacity: 0 }} />
+      {portrait && <img className="node-portrait" src={portrait.url} alt={portrait.alt} width={56} height={76} loading="lazy" decoding="async" draggable={false} />}
       <div className="nm">{p.name || "Sin nombre registrado"}</div>
       {!nameOnly && <div className="dt">{lifeText(p)}</div>}
       {nameOnly && p.fsId && <div className="id flex items-center gap-2"><span>{p.fsId}</span></div>}
