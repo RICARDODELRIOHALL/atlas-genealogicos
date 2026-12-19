@@ -8,6 +8,8 @@ import { branchPdf, download, fsUrl, personLines, personPdf } from "@/lib/geneal
 import { describeStep } from "@/lib/genealogy/derive";
 import { useState } from "react";
 import { historicalPortrait } from "@/lib/historical-portrait";
+import { Compass } from "lucide-react";
+import { arasBranch, arasEmblem, arasTitle } from "@/lib/aras-branch";
 
 type Actions = { showPair: (a: string, b: string, label: string) => void; anc: (id: string) => void; desc: (id: string) => void; toRoot: (id: string) => void; path: (a: string, b: string) => string[] | null; setRoot?: (id: string) => void; rootId?: string };
 
@@ -18,6 +20,7 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
 }) {
   const p = d.byId.get(id)!;
   const portrait = historicalPortrait(p.fsId);
+  const aras = arasBranch(p.fsId);
   const [route, setRoute] = useState<string[] | null>(null);
   const PersonLink = ({ pid, extra }: { pid: string; extra?: string }) => (
     <button className="block text-left text-sm hover:text-gold" onClick={() => goTo(pid)}>
@@ -56,6 +59,22 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
       </div>
       <ScrollArea className="flex-1">
         <div className="space-y-5 p-4">
+          {aras && (
+            <figure className="flex items-start gap-3 rounded-md border border-gold/40 bg-card p-3">
+              <div className="relative w-14 shrink-0">
+                <img src={arasEmblem} alt="" className="h-14 w-14" width={56} height={56} />
+                {aras === "migration" && <Compass aria-hidden="true" className="absolute -bottom-1 -right-1 h-5 w-5 rounded-full bg-[#fff2c7] p-0.5 text-[#173f35]" />}
+              </div>
+              <figcaption className="text-sm text-muted-foreground">
+                <p className="font-semibold text-foreground">{arasTitle}</p>
+                {aras === "origin" && <p className="mt-1">Primer antepasado identificado de esta rama en el árbol.</p>}
+                {aras === "migration" && <p className="mt-1">De San Miguel de Aras a México: la brújula marca la generación que emigró.</p>}
+                {aras === "mexico" && <p className="mt-1">Continuación de la rama en México.</p>}
+                <p className="mt-2">Rama reconstruida por Ricardo del Río Hall. Emblema de identificación, no escudo familiar documentado.</p>
+                {p.fsId === "LCMH-365" && !Array.from(d.byId.values()).some(person => person.fsId === "L2SJ-QSH") && <p className="mt-2">El perfil de Francisco del Río (siglo XVI) se puede consultar en el <a className="text-gold underline underline-offset-2" href="https://ricardodelriohall.github.io/atlas-genealogico-del-rio-hall/" target="_blank" rel="noreferrer">árbol Del Río Hall</a> con el ID L2SJ-QSH.</p>}
+              </figcaption>
+            </figure>
+          )}
           {portrait && (
             <figure className="flex items-start gap-3 rounded-md border border-gold/40 bg-card p-3">
               <img src={portrait.url} alt={portrait.alt} width={96} height={135} className="h-auto w-24 shrink-0 rounded" />
