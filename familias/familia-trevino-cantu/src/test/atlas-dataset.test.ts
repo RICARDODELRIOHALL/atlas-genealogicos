@@ -33,6 +33,19 @@ describe("Generated genealogy application", () => {
     expect(toGedcom(ds, d)).toContain("0 TRLR");
   });
 
+  it("limits the opening view to four generations without restricting the full tree", async () => {
+    const ds = await seedDataset();
+    const derived = derive(ds);
+    const full = computeLayout(derived, ds.meta.root);
+    const opening = computeLayout(derived, ds.meta.root, 4);
+    expect(opening.columns.map(c => c.gen)).toEqual([1, 2, 3, 4]);
+    expect(opening.apps.every(a => a.gen <= 4)).toBe(true);
+    expect(full.byPerson.size).toBe(ds.persons.length);
+    expect(full.apps.length).toBeGreaterThan(opening.apps.length);
+    expect(opening.unions.some(u => u.parentKeys.length === 2)).toBe(true);
+    expect([...derived.generation.keys()].some(id => !opening.byPerson.has(id))).toBe(true);
+  });
+
   it("collapses duplicate records for the same parent link without hiding shared ancestors", async () => {
     const ds = await seedDataset();
     const derived = derive(ds);

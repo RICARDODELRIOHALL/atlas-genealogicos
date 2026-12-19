@@ -30,7 +30,7 @@ function orderedParents(d: Derived, id: string) {
   return ls.sort((a, b) => rank(a.parent, a.role) - rank(b.parent, b.role)).map((l) => l.parent);
 }
 
-export function computeLayout(d: Derived, root: string): LayoutResult {
+export function computeLayout(d: Derived, root: string, maxGenerations = Infinity): LayoutResult {
   const apps = new Map<string, Appearance>();
   const byPerson = new Map<string, Appearance[]>();
   const expanded = new Set<string>();
@@ -46,6 +46,7 @@ export function computeLayout(d: Derived, root: string): LayoutResult {
       const a = q.shift()!;
       if (expanded.has(a.personId)) { a.isRef = true; continue; }
       expanded.add(a.personId);
+      if (a.gen >= maxGenerations) continue;
       for (const p of orderedParents(d, a.personId)) { const pa = mk(p, a.depth + 1, a.key, a.group); a.parentKeys.push(pa.key); q.push(pa); }
     }
   };
