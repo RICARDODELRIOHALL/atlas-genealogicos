@@ -21,7 +21,24 @@ export async function loadDataset(): Promise<Dataset | null> {
   return new Promise((resolve, reject) => {
     const request = db.transaction(STORE).objectStore(STORE).get(KEY);
     request.onerror = () => reject(request.error);
-    request.onsuccess = () => { resolve((request.result as Dataset) ?? null); db.close(); };
+    request.onsuccess = () => {
+      const stored = (request.result as Dataset) ?? null;
+      db.close();
+      if (stored?.meta.note !== "Versión pública. Los perfiles sin constancia de fallecimiento se muestran sin datos personales.") { resolve(stored); return; }
+      void seedDataset().then(async (published) => {
+        const byId = new Map(published.persons.map((p) => [p.id, p]));
+        const persons = stored.persons.map((p) => {
+          if (p.name !== "Persona privada" && p.name !== "Persona central (privada)") return p;
+          const fresh = byId.get(p.id);
+          if (!fresh) return p;
+          return { ...p, name: fresh.name, birth: p.birth || fresh.birth, death: p.death || fresh.death,
+            baptism: p.baptism || fresh.baptism, burial: p.burial || fresh.burial };
+        });
+        const updated = { ...stored, persons, meta: { ...stored.meta, note: published.meta.note ?? "" } };
+        await saveDataset(updated);
+        resolve(updated);
+      }).catch(() => resolve(stored));
+    };
   });
 }
 

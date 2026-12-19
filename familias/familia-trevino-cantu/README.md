@@ -1,1 +1,1 @@
-Atlas público con perfiles privados anonimizados. Las copias de trabajo y fuentes no forman parte de este repositorio.
+Atlas público: nombres y fechas genealógicas autorizados, sin identificadores de FamilySearch, notas ni documentos originales.

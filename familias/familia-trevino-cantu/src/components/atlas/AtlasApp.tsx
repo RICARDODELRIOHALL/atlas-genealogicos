@@ -73,12 +73,20 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
     const top = layout.bounds.minY;
     for (const c of layout.columns) n.push({ id: `g${c.gen}`, type: "glabel", position: { x: c.x, y: top - GEN_LABEL_H - 80 },
       width: CARD_W, height: GEN_LABEL_H, draggable: false, selectable: false, data: { gen: c.gen, count: c.count } });
-    for (const a of layout.apps) if (a.depth === 2 && a.group === "main") {
+    const labels = layout.apps.filter((a) => a.depth === 2 && a.group === "main").sort((a, b) => a.y - b.y);
+    const labelYs: number[] = [];
+    const minStep = BRANCH_LABEL_H + 160;
+    for (const a of labels) {
+      const preferred = a.y - BRANCH_LABEL_H / 2;
+      labelYs.push(labelYs.length ? Math.max(preferred, labelYs[labelYs.length - 1] + minStep) : preferred);
+    }
+    const offset = labels.length ? (labelYs[0] + labelYs[labelYs.length - 1] - labels[0].y - labels[labels.length - 1].y + BRANCH_LABEL_H) / 2 : 0;
+    labels.forEach((a, i) => {
       const b = appBranch.get(a.key)!;
-      n.push({ id: `b${a.key}`, type: "blabel", position: { x: layout.bounds.minX - BRANCH_LABEL_W - 180, y: a.y - BRANCH_LABEL_H / 2 },
+      n.push({ id: "b" + a.key, type: "blabel", position: { x: layout.bounds.minX - BRANCH_LABEL_W - 180, y: labelYs[i] - offset },
         width: BRANCH_LABEL_W, height: BRANCH_LABEL_H, draggable: false, selectable: false,
         data: { label: b, color: BRANCH_COLORS[b] ?? "var(--branch-other)" } });
-    }
+    });
     return n;
   }, [layout, d, appBranch, BRANCH_COLORS]);
   const baseEdges = useMemo<Edge[]>(() => {
