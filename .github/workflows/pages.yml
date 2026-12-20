@@ -27,6 +27,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Verify the shared portrait component
+        shell: bash
+        run: |
+          set -euo pipefail
+          for app in familias/*; do
+            [ -d "$app" ] || continue
+            node scripts/sync-shared.mjs --check "$app"
+          done
       - run: node --test .github/atlas-pages.test.mjs
       - id: plan
         run: node .github/atlas-pages.mjs plan
