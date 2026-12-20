@@ -1,3 +1,4 @@
+import { PortraitPreview } from "./PortraitPreview";
 import { historicalPortrait } from "@/lib/historical-portrait";
 import { useMemo } from "react";
 import { FAMILY_TREE_HEADING } from "@/lib/app-config";
@@ -53,8 +54,9 @@ export function DirectAncestors({ d, root, designated, openPerson }: { d: Derive
                       {[...group.values()].map(({ id, via }) => {
                         const p = d.byId.get(id)!;
                         const portrait = historicalPortrait(p.fsId);
-                        return <li key={id} className="min-w-0"><button type="button" onClick={() => openPerson(id)} className="flow-root w-full break-words rounded border border-border bg-card p-2 text-left text-sm hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold">
-                          {portrait && <img src={portrait.url} alt={portrait.alt} width={44} height={56} loading="lazy" decoding="async" className="float-left mr-2 max-h-14 rounded border border-border object-contain" />}
+                        return <li key={id} className="flex min-w-0 rounded border border-border bg-card">
+                          {portrait && <PortraitPreview portrait={portrait} width={44} height={56} className="ml-2 mt-2 h-14 w-11 shrink-0 self-start rounded border border-border" />}
+                          <button type="button" onClick={() => openPerson(id)} className="min-w-0 flex-1 break-words rounded p-2 text-left text-sm hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold">
                           <span className="block font-semibold">{p.name}</span>
                           {life(p) && <span className="block text-xs text-muted-foreground">{life(p)}</span>}
                           {index > 0 && via.map(({ child, role }) => <span key={`${child}-${role}`} className="block text-xs text-muted-foreground">{role === "padre" ? "Padre de" : role === "madre" ? "Madre de" : "Progenitor de"} {d.byId.get(child)?.name}</span>)}

@@ -1,4 +1,6 @@
 // @ts-nocheck -- strict indexed-access checks relaxed for genealogy graph code
+import { PortraitPreview } from "./PortraitPreview";
+import { historicalPortrait } from "@/lib/historical-portrait";
 import { X, ExternalLink, GitBranch, ArrowDownToLine, Route, Crosshair, FileDown, Flag } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
@@ -16,6 +18,7 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
   pathFrom: string | null; setPathFrom: (s: string | null) => void;
 }) {
   const p = d.byId.get(id)!;
+  const portrait = historicalPortrait(p.fsId);
   const [route, setRoute] = useState<string[] | null>(null);
   const PersonLink = ({ pid, extra }: { pid: string; extra?: string }) => (
     <button className="block text-left text-sm hover:text-gold" onClick={() => goTo(pid)}>
@@ -65,6 +68,16 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
       </div>
       <ScrollArea className="flex-1">
         <div className="space-y-5 p-4">
+          {portrait && (
+            <figure className="flex items-start gap-3 rounded-md border border-gold/40 bg-card p-3">
+              <PortraitPreview portrait={portrait} width={96} height={135} className="w-24 shrink-0 rounded" />
+              <figcaption className="text-sm text-muted-foreground">
+                <p>{portrait.caption}</p>
+                <a href={portrait.source} target="_blank" rel="noreferrer" className="mt-2 inline-block text-gold underline underline-offset-2">{portrait.sourceLabel}</a>
+                {portrait.license && <a href={portrait.license} target="_blank" rel="noreferrer" className="mt-1 block text-gold underline">Ver licencia</a>}
+              </figcaption>
+            </figure>
+          )}
           <div className="flex flex-wrap gap-2">
             {pairOptions.length > 0 && <Button size="sm" variant="default" onClick={() => {
               if (pairOptions.length === 1) actions.showPair(id, pairOptions[0].other, pairOptions[0].label);

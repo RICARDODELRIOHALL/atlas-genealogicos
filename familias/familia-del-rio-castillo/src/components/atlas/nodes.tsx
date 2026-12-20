@@ -2,6 +2,7 @@ import { memo } from "react";
 import type { CSSProperties } from "react";
 import { Handle, Position, type NodeProps, type Node } from "@xyflow/react";
 import type { Person } from "@/lib/genealogy/types";
+import { PortraitPreview } from "./PortraitPreview";
 import { historicalPortrait } from "@/lib/historical-portrait";
 import { Compass } from "lucide-react";
 import { arasBranch, arasEmblem, arasTitle } from "@/lib/aras-branch";
@@ -19,7 +20,7 @@ export const PersonNode = memo(function PersonNode({ data }: NodeProps<Node<Pers
   return (
     <div className={"pcard" + (isRef ? " ref" : "") + (portrait ? " with-portrait" : "")} data-branch={branch} data-aras={aras} style={{ ...(data.color ? { "--b": data.color } : {}), width: "100%", height: "100%" } as CSSProperties} title={isRef ? "Otra aparición del mismo registro" : p.name}>
       <Handle type="target" position={Position.Left} isConnectable={false} style={{ opacity: 0 }} />
-      {portrait && <img className="node-portrait" src={portrait.url} alt={portrait.alt} width={56} height={76} loading="lazy" decoding="async" draggable={false} />}
+      {portrait && <PortraitPreview portrait={portrait} width={56} height={76} className="node-portrait nodrag nopan" />}
       <div className={aras ? "nm aras-node-name" : "nm"}>{aras && <span className="aras-node-icon" title={aras === "migration" ? "De San Miguel de Aras a México" : arasTitle}><img src={arasEmblem} alt={arasTitle} width={27} height={27} loading="lazy" draggable={false} />{aras === "migration" && <Compass aria-label="Migración a México" className="aras-node-compass" />}</span>}<span>{p.name || "Sin nombre registrado"}</span></div>
       <div className="dt">{life(p)}</div>
       <div className="id flex items-center gap-2">

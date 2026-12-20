@@ -1,3 +1,5 @@
+import { PortraitPreview } from "./PortraitPreview";
+import { historicalPortrait } from "@/lib/historical-portrait";
 import { memo } from "react";
 import type { CSSProperties } from "react";
 import { Handle, Position, type NodeProps, type Node } from "@xyflow/react";
@@ -11,9 +13,11 @@ const life = (p: Person) => (p.birth || p.death ? `${p.birth || "¿?"} – ${p.d
 
 export const PersonNode = memo(function PersonNode({ data }: NodeProps<Node<PersonNodeData>>) {
   const { p, isRef, branch, gen } = data;
+  const portrait = historicalPortrait(p.fsId);
   return (
-    <div className={`pcard${isRef ? " ref" : ""}`} data-branch={branch} style={{ ...(data.color ? { "--b": data.color } : {}), width: "100%", height: "100%" } as CSSProperties} title={isRef ? "Otra aparición del mismo registro" : p.name}>
+    <div className={`pcard${isRef ? " ref" : ""}${portrait ? " with-portrait" : ""}`} data-branch={branch} style={{ ...(data.color ? { "--b": data.color } : {}), width: "100%", height: "100%" } as CSSProperties} title={isRef ? "Otra aparición del mismo registro" : p.name}>
       <Handle type="target" position={Position.Left} isConnectable={false} style={{ opacity: 0 }} />
+      {portrait && <PortraitPreview portrait={portrait} width={56} height={76} className="node-portrait nodrag nopan" />}
       <div className="nm">{p.name || "Sin nombre registrado"}</div>
       <div className="dt">{life(p)}</div>
       <div className="id flex items-center gap-2">

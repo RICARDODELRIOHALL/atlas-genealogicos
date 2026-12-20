@@ -167,4 +167,4 @@
 .union-dot { width: 8px; height: 8px; border-radius: 999px; background: var(--connector); }
 
 .pcard.with-portrait { position: relative; padding-left: 80px; }
-.pcard .node-portrait { position: absolute; left: 10px; top: 50%; width: 56px; height: 76px; transform: translateY(-50%); object-fit: contain; border: 1px solid var(--gold); border-radius: 4px; pointer-events: none; }
+.pcard .node-portrait { position: absolute; left: 10px; top: 50%; width: 56px; height: 76px; transform: translateY(-50%); object-fit: contain; border: 1px solid var(--gold); border-radius: 4px; pointer-events: auto; }

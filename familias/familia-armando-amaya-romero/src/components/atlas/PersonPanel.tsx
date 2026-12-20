@@ -7,6 +7,7 @@ import type { Derived, UnionRecord } from "@/lib/genealogy/types";
 import { branchPdf, download, fsUrl, personLines, personPdf } from "@/lib/genealogy/exporters";
 import { describeStep } from "@/lib/genealogy/derive";
 import { useState } from "react";
+import { PortraitPreview } from "./PortraitPreview";
 import { historicalPortrait } from "@/lib/historical-portrait";
 
 type Actions = { showPair: (a: string, b: string, label: string) => void; anc: (id: string) => void; desc: (id: string) => void; toRoot: (id: string) => void; path: (a: string, b: string) => string[] | null; setRoot?: (id: string) => void; rootId?: string };
@@ -75,7 +76,7 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
         <div className="space-y-5 p-4">
           {portrait && (
             <figure className="flex items-start gap-3 rounded-md border border-gold/40 bg-card p-3">
-              <img src={portrait.url} alt={portrait.alt} width={96} height={135} className="h-auto w-24 shrink-0 rounded" />
+              <PortraitPreview portrait={portrait} width={96} height={135} className="w-24 shrink-0 rounded" />
               <figcaption className="text-sm text-muted-foreground">
                 <p>{portrait.caption}</p>
                 <a href={portrait.source} target="_blank" rel="noreferrer" className="mt-2 inline-block text-gold underline underline-offset-2">{portrait.sourceLabel}</a>
