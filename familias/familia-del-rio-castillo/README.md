@@ -15,3 +15,7 @@ URL pública: `https://ricardodelriohall.github.io/atlas-genealogicos/familia-de
 Ruta base de publicación: `/familia-del-rio-castillo/`. El repositorio central compila esta carpeta y publica la app en GitHub Pages.
 
 Instala dependencias con `npm ci` y crea la carpeta `dist/` con `npm run build`.
+
+## Mantenimiento del visor de retratos
+
+El visor es una copia generada de [la fuente común](../../shared/atlas/README.md). Los retratos, sus créditos y los datos genealógicos se administran por separado en esta aplicación. Al corregir solo esta familia, el despliegue recompila su árbol cuando cambian sus archivos y conserva los demás portales reutilizando sus paquetes verificados.
