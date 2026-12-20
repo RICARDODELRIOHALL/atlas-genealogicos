@@ -1,12 +1,20 @@
 # Componente compartido del atlas
 
-La fuente del piloto Del Río Castillo es `shared/atlas/PortraitPreview.tsx`; no contiene fotos, parentescos, créditos ni rutas de publicación. Cada atlas conserva una copia generada para seguir compilando de forma independiente.
+La fuente central de la ampliación de retratos es `shared/atlas/PortraitPreview.tsx`. No contiene fotos, parentescos, créditos ni rutas. Los seis portales del repositorio central compilan de forma independiente a partir de su propia copia generada, que se conserva en Git para que una copia local siga funcionando sin acceso a otro sitio.
 
-Desde el repositorio central:
+## Actualizar
 
-```sh
-node scripts/sync-shared.mjs --write familias/familia-del-rio-castillo
-node scripts/sync-shared.mjs --check familias/familia-del-rio-castillo
-```
+1. Cambia una sola vez la fuente central.
+2. Desde la raíz del repositorio, sincroniza los atlas registrados:
 
-Antes de incorporar otro atlas, revisa sus props y compara su versión del componente. El mismo comando admite una ruta absoluta a la plantilla maestra vacía cuando se autorice actualizarla. No ejecutes en bloque sobre proyectos que aún no pertenezcan al piloto. Conserva el archivo generado en Git; una modificación futura se hace una vez en la fuente y se sincroniza explícitamente con cada atlas adoptado antes de revisar el diff y compilar. La verificación no escribe nada.
+   ```powershell
+   Get-ChildItem familias -Directory | ForEach-Object {
+     node scripts/sync-shared.mjs --write $_.FullName
+     if ($LASTEXITCODE) { throw $_.Name }
+   }
+   ```
+
+3. Usa el mismo comando con `--check` para comprobar sin escribir. El flujo de GitHub Actions comprueba las copias antes de publicar.
+4. Si la actualización debe llegar a la plantilla maestra vacía, sincroniza explícitamente esa carpeta con `node scripts/sync-shared.mjs --write <directorio-de-la-plantilla>`. El comando solo reemplaza el componente de ampliación; no toca datos ni fotos.
+
+Una foto, un crédito o un cambio propio de una familia se modifica solo en esa aplicación. No uses la sincronización para copiar datos. Del Río Hall es un repositorio independiente y no cambia como parte de una publicación central.

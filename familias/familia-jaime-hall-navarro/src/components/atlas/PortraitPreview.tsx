@@ -1,3 +1,4 @@
+// Generado desde shared/atlas/PortraitPreview.tsx. No editar esta copia.
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 
