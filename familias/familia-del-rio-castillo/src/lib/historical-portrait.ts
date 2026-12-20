@@ -1,3 +1,9 @@
+import f0 from "@/assets/retrato-l2sf-1ck.jpg";
+import f1 from "@/assets/retrato-l2sn-mvd.jpg";
+import f2 from "@/assets/retrato-kd32-dx8.jpg";
+import f3 from "@/assets/retrato-kcvc-k45.jpg";
+import f4 from "@/assets/retrato-93dv-3cr.jpg";
+import f5 from "@/assets/retrato-99r3-1tl.jpg";
 import img0 from "@/assets/enrique-ii-de-castilla.jpg";
 import img1 from "@/assets/alfonso-xi-de-castilla.jpg";
 import img2 from "@/assets/leonor-de-guzman.jpg";
@@ -12,6 +18,12 @@ interface HistoricalPortrait {
 }
 
 const portraits: Readonly<Record<string, HistoricalPortrait>> = {
+  "L2SF-1CK": { url: f0, alt: "Retrato de Salvador Fortino del Río Darqui", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/L2SF-1CK", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
+  "L2SN-MVD": { url: f1, alt: "Retrato de Eulalia Huidobro Cano", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/L2SN-MVD", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
+  "KD32-DX8": { url: f2, alt: "Retrato de Luz Edelmira Cano Romero", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/KD32-DX8", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
+  "KCVC-K45": { url: f3, alt: "Retrato de Miguel Ángel Huidobro Azúa", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/KCVC-K45", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
+  "93DV-3CR": { url: f4, alt: "Retrato de Miguel Huidobro González", caption: "Retrato del archivo familiar identificado por nombre en el árbol ilustrado Del Río Hall de 2020.", source: "https://www.familysearch.org/es/tree/person/93DV-3CR", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
+  "99R3-1TL": { url: f5, alt: "Retrato de Salvador Darqui Leguía", caption: "Retrato del archivo familiar identificado por nombre en el árbol ilustrado Del Río Hall de 2020.", source: "https://www.familysearch.org/es/tree/person/99R3-1TL", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
   "G4K3-5F8": {
     url: img0,
     alt: "Enrique II de Castilla representado como donante",

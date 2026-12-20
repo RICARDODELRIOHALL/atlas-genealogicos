@@ -9,7 +9,7 @@ it("illustrates each exact historical identity already drawn by the full tree", 
   const ds = await seedDataset();
   const ids = ["LHWP-6YX", "9SS7-5BT", "LYWX-CBR", "9CQX-DXX", "9HD3-MC1", "L41W-5SK", "L8WY-WSB"];
   const people = ds.persons.filter(p => historicalPortrait(p.fsId));
-  expect([...new Set(people.map(p => p.fsId))].sort()).toEqual([...ids].sort());
+  expect([...new Set(people.map(p => p.fsId))].sort()).toEqual([...ids, ...["MBTF-BQ4","9K92-98N","KD32-DX8","KCVC-K45","9KFK-FJX","KL83-G8D","93DV-3CR"]].sort());
   const d = derive(ds);
   const layout = computeLayout(d, ds.meta.root);
   for (const fsId of ids) {

@@ -31,6 +31,7 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
     const isRecorded = registeredPairs.some(v => (v.a === id && v.b === other) || (v.b === id && v.a === other));
     return { other, label: isRecorded ? "Pareja registrada" : "Progenitores en común" };
   });
+  const portrait = historicalPortrait(p.fsId);
   const lines = Object.fromEntries(personLines(d, p));
   const recordLinks = ([
     ["birth", "Registro de nacimiento"],
@@ -65,6 +66,7 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
       </div>
       <ScrollArea className="flex-1">
         <div className="space-y-5 p-4">
+          {portrait && <figure className="flex items-start gap-3 rounded border p-3"><img src={portrait.url} alt={portrait.alt} width={80} height={105} loading="lazy" decoding="async" className="h-auto w-20 shrink-0 rounded" /><figcaption className="text-sm">{portrait.caption}<br/><a href={portrait.source} target="_blank" rel="noreferrer" className="text-gold underline">{portrait.sourceLabel}</a></figcaption></figure>}
           <div className="flex flex-wrap gap-2">
             {pairOptions.length > 0 && <Button size="sm" variant="default" onClick={() => {
               if (pairOptions.length === 1) actions.showPair(id, pairOptions[0].other, pairOptions[0].label);

@@ -1,3 +1,10 @@
+import f0 from "@/assets/retrato-mbtf-bq4.jpg";
+import f1 from "@/assets/retrato-9k92-98n.jpg";
+import f2 from "@/assets/retrato-kd32-dx8.jpg";
+import f3 from "@/assets/retrato-kcvc-k45.jpg";
+import f4 from "@/assets/retrato-9kfk-fjx.jpg";
+import f5 from "@/assets/retrato-kl83-g8d.jpg";
+import f6 from "@/assets/retrato-93dv-3cr.jpg";
 import img0 from "@/assets/louis-ix-biblia-moralizada.jpg";
 import img1 from "@/assets/enrique-iii.jpg";
 import img2 from "@/assets/eduardo-i.png";
@@ -15,6 +22,13 @@ interface HistoricalPortrait {
 }
 
 const portraits: Readonly<Record<string, HistoricalPortrait>> = {
+  "MBTF-BQ4": { url: f0, alt: "Retrato de Carlos Hall de la Isla", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/MBTF-BQ4", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
+  "9K92-98N": { url: f1, alt: "Retrato de Raquel Huidobro Cano", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/9K92-98N", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
+  "KD32-DX8": { url: f2, alt: "Retrato de Luz Edelmira Cano Romero", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/KD32-DX8", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
+  "KCVC-K45": { url: f3, alt: "Retrato de Miguel Ángel Huidobro Azúa", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/KCVC-K45", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
+  "9KFK-FJX": { url: f4, alt: "Retrato de Emilia María de la Paz de la Isla Kennedy", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/9KFK-FJX", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
+  "KL83-G8D": { url: f5, alt: "Retrato de Charles James Hall Sculthorpe", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/KL83-G8D", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
+  "93DV-3CR": { url: f6, alt: "Retrato de Miguel Huidobro González", caption: "Retrato del archivo familiar identificado por nombre en el árbol ilustrado Del Río Hall de 2020.", source: "https://www.familysearch.org/es/tree/person/93DV-3CR", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
   "LHWP-6YX": {
     url: img0,
     alt: "Miniatura medieval atribuida a Luis IX de Francia",
