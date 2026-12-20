@@ -1,0 +1,2134 @@
+{
+  "meta": {
+    "root": "I1",
+    "sources": [
+      {
+        "id": "rm-bermejo",
+        "file": "RootsMagic",
+        "kind": "Base genealógica",
+        "note": "Ascendencia directa seleccionada de la base de Ricardo Bermejo. Los vínculos son los consignados en la fuente; no constituyen verificación documental independiente."
+      }
+    ],
+    "note": "Solo persona principal y antepasados directos. Los datos personales de personas vivas se han omitido.",
+    "generationAudit": {
+      "mode": "componente parental conectado a la persona central",
+      "root": "I1",
+      "totalPersons": 70,
+      "includedPersons": 70,
+      "excludedPersons": 0,
+      "totalRelationships": 84,
+      "includedRelationships": 84,
+      "excludedRelationships": 0
+    }
+  },
+  "persons": [
+    {
+      "id": "I1",
+      "fsId": "",
+      "name": "Ricardo Bermejo",
+      "altNames": [],
+      "sex": "",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I2",
+      "fsId": "PJRL-Y7Y",
+      "name": "Franscico Cesar Bermejo Garcia",
+      "altNames": [],
+      "sex": "M",
+      "birth": "ca. 1925",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "Ciudad de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I3",
+      "fsId": "",
+      "name": "Persona reservada",
+      "altNames": [],
+      "sex": "",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I5",
+      "fsId": "GHWB-DFK",
+      "name": "Esperanza Garcia Guerrero",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1901",
+      "death": "1985-06-12",
+      "baptism": "1895-11-29",
+      "burial": "",
+      "birthPlace": "Salamanca, Salamanca, Guanajuato, México",
+      "deathPlace": "Mexico City, Mexico",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I8",
+      "fsId": "PNB4-V8L",
+      "name": "José Gabriel de Jesus Mondragon Cedillo",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1890",
+      "death": "",
+      "baptism": "1890-09-16",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "Azcapotzalco, Ciudad de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I12",
+      "fsId": "PJWH-3S2",
+      "name": "Bruna Fragoso",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1893",
+      "death": "",
+      "baptism": "1892-10-23",
+      "burial": "",
+      "birthPlace": "Ciudad de México, México",
+      "deathPlace": "Ciudad de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I16",
+      "fsId": "GHWB-6SW",
+      "name": "Rosario Guerrero",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1878",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Ciudad de México, México",
+      "deathPlace": "Ciudad de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I19",
+      "fsId": "GHWB-QCY",
+      "name": "Othon Garcia",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1877",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Ciudad de México, México",
+      "deathPlace": "Ciudad de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I23",
+      "fsId": "PJRG-R5M",
+      "name": "José Bermejo Rojas",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1889",
+      "death": "1964-06-09",
+      "baptism": "1896",
+      "burial": "",
+      "birthPlace": "Ciudad de México, México",
+      "deathPlace": "Ciudad de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I31",
+      "fsId": "9VDM-CQ7",
+      "name": "Maria de Los Angeles Rojas",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1852",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Ciudad de México, México",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I34",
+      "fsId": "K2GY-K36",
+      "name": "Julián Tobías de la Trinidad Mondragón Galván",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1860",
+      "death": "",
+      "baptism": "1861-01-09",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I35",
+      "fsId": "9VDM-C3G",
+      "name": "Rafael Trinidad de Jesus Bermejo Jimenes",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "1842-06-12",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I36",
+      "fsId": "KNKC-QMQ",
+      "name": "Maria Lucia Rafaela Sedillo",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1862",
+      "death": "",
+      "baptism": "1862-12-13",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I47",
+      "fsId": "PJRP-CGL",
+      "name": "Felix Fragozo",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1865",
+      "death": "",
+      "baptism": "",
+      "burial": "1905-12-17",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I48",
+      "fsId": "PJRP-TGZ",
+      "name": "Leonor Gomez",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1873",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "Ciudad de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I49",
+      "fsId": "GY1K-MMN",
+      "name": "Cipriano Fragoso",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I54",
+      "fsId": "GY7P-SZG",
+      "name": "Vicenta Fragoso",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I57",
+      "fsId": "KJV5-X7Z",
+      "name": "Gabriel Cedillo Gutiérrez",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1845",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "Jocotitlán, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I58",
+      "fsId": "27YP-F3W",
+      "name": "Juana Maria Genoveva Sánchez Rueda",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1841",
+      "death": "",
+      "baptism": "1841-01-03",
+      "burial": "",
+      "birthPlace": "Jocotitlán, Estado de México, México",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I59",
+      "fsId": "GY1V-BZ5",
+      "name": "Sóstenes Gomes",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1849",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I62",
+      "fsId": "GY1V-76S",
+      "name": "Manuela Vizoso",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1846",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I63",
+      "fsId": "GXCG-83K",
+      "name": "Guadalupe Mondragón Bastida",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1826",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "Toluca, Estado de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I64",
+      "fsId": "GXCL-TH6",
+      "name": "María Ana Galván Alcántara",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1838",
+      "death": "1913-07-25",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Jocotitlán, Estado de México, México",
+      "deathPlace": "Ciudad de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I65",
+      "fsId": "GXC1-26R",
+      "name": "María Alcántara",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I66",
+      "fsId": "GXC1-5QP",
+      "name": "Jesús Galván",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I67",
+      "fsId": "27YG-JNQ",
+      "name": "María Josefa Gutiérrez Ávila",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1816",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I71",
+      "fsId": "27Y6-6HJ",
+      "name": "Juan Francisco Rafael Cedillo Pacheco",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1819",
+      "death": "",
+      "baptism": "1819-03-09",
+      "burial": "",
+      "birthPlace": "Jocotitlán, México, México",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I76",
+      "fsId": "9XK9-WGH",
+      "name": "Jose Agapito Sanchez Hernández",
+      "altNames": [],
+      "sex": "M",
+      "birth": "ca. 1805",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Jocotitlan, Mexico, Mexico",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I77",
+      "fsId": "GLCG-7PT",
+      "name": "José Mondragón",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I78",
+      "fsId": "GNJ7-4XG",
+      "name": "María Margarita Bastida",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1792",
+      "death": "",
+      "baptism": "",
+      "burial": "1859-03-31",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I79",
+      "fsId": "MFXL-9PC",
+      "name": "Maria Ines Rueda Martinez",
+      "altNames": [],
+      "sex": "F",
+      "birth": "ca. 1810",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Santa Clara, Toluca, State of Mexico, Mexico",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I83",
+      "fsId": "LBV1-2WR",
+      "name": "María Marciala Jiménez García",
+      "altNames": [],
+      "sex": "F",
+      "birth": "ca. 1815",
+      "death": "1869-07-29",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "Ciudad de México, Distrito Federal, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I86",
+      "fsId": "PNR2-VYQ",
+      "name": "Maria Gertrudis Avila",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1775",
+      "death": "1847-12-07",
+      "baptism": "",
+      "burial": "1847-12-07",
+      "birthPlace": "",
+      "deathPlace": "Jocotitlán, Estado de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I88",
+      "fsId": "PNRK-GGT",
+      "name": "Miguel Gutiérrez Díaz",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "1835-07-03",
+      "birthPlace": "Jocotitlán, México, México",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I90",
+      "fsId": "LBV1-RQ7",
+      "name": "Feliciano Bermejo Espinoza",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1791",
+      "death": "1879-05-02",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "España",
+      "deathPlace": "Ciudad de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I96",
+      "fsId": "MQLS-FDF",
+      "name": "Mariano Visoso",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1816",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "Benito Juárez, Ciudad de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I98",
+      "fsId": "9XK9-WGF",
+      "name": "Jacinto Sanchez",
+      "altNames": [],
+      "sex": "M",
+      "birth": "ca. 1777",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Jocotitlan, Mexico, Mexico",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I100",
+      "fsId": "9XK9-WGN",
+      "name": "Faviana Ines Hernandez",
+      "altNames": [],
+      "sex": "F",
+      "birth": "ca. 1782",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Jocotitlan, Mexico, Mexico",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I101",
+      "fsId": "KZ2X-C91",
+      "name": "Jacinta Enrique",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I103",
+      "fsId": "MV2X-FMB",
+      "name": "Maria Teresa Pacheco Enriquez",
+      "altNames": [],
+      "sex": "F",
+      "birth": "ca. 1796",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Jocotitlán, State of Mexico, Mexico",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I104",
+      "fsId": "KHBD-B3Y",
+      "name": "Jose Teofilo Cedillo Fabela",
+      "altNames": [],
+      "sex": "M",
+      "birth": "ca. 1795",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Jocotitlán, Jocotitlán, State of Mexico, Mexico",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I121",
+      "fsId": "K2JL-J8C",
+      "name": "Jose Cristobal Rueda Medina",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1788",
+      "death": "Antes de 1849",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "Jocotitlan, Mexico Estado, Mexico",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I124",
+      "fsId": "K2NB-B9W",
+      "name": "Maria De La Luz Martinez Ezquivel",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1792",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Joctitlan, Mexico, Mexico",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I133",
+      "fsId": "MFLT-355",
+      "name": "Miguel Antonio Gutiérrez Garcia",
+      "altNames": [],
+      "sex": "M",
+      "birth": "ca. 1725",
+      "death": "",
+      "baptism": "",
+      "burial": "1805-10-24",
+      "birthPlace": "SAN BARTOLOME APOSTOL VILLA CUAHUTEMOC, ESTADO DE MEXICO",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I134",
+      "fsId": "PJYM-W84",
+      "name": "Mariano Visoso",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I135",
+      "fsId": "MQVB-TWH",
+      "name": "María Loreto Díaz García",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1738-02",
+      "death": "",
+      "baptism": "1738-02-17",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I136",
+      "fsId": "MQXL-JNK",
+      "name": "Manuel Bermejo y Camarillo",
+      "altNames": [],
+      "sex": "M",
+      "birth": "ca. 1754",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I139",
+      "fsId": "MQXL-JJN",
+      "name": "Manuela Espinosa y Barrera Escudero",
+      "altNames": [],
+      "sex": "F",
+      "birth": "ca. 1758",
+      "death": "",
+      "baptism": "",
+      "burial": "1801-03-18",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I175",
+      "fsId": "LQBP-4ZN",
+      "name": "Maxima Antonia Enriquez",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1770",
+      "death": "1830-11-01",
+      "baptism": "",
+      "burial": "1830-11-01",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I178",
+      "fsId": "MFXD-N1M",
+      "name": "Tiburcio Pacheco",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1760",
+      "death": "",
+      "baptism": "",
+      "burial": "1841-01-05",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I180",
+      "fsId": "MJDQ-9LF",
+      "name": "Maria Micaela Favila",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Villa del Carbón, Estado de México, México",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I181",
+      "fsId": "G415-GSY",
+      "name": "Bernabe Sedillo",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1779",
+      "death": "1843-11-23",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Jocotitlán, Estado de México, México",
+      "deathPlace": "Jocotitlán, Estado de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I199",
+      "fsId": "P4FC-9WN",
+      "name": "Ambrocio Rueda",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1755",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Estado de México, México",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I201",
+      "fsId": "G21Q-4RK",
+      "name": "Jose Martinez",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I202",
+      "fsId": "G21Q-MNX",
+      "name": "Basislia Ezquivel",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I205",
+      "fsId": "KGRL-BDB",
+      "name": "Marcelina Medina Alcantara",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1758",
+      "death": "",
+      "baptism": "1758-05-08",
+      "burial": "1834-10-14",
+      "birthPlace": "",
+      "deathPlace": "Jocotitlán, State of Mexico, Mexico",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I216",
+      "fsId": "MQXL-JVJ",
+      "name": "Eusebia Camarillo",
+      "altNames": [],
+      "sex": "F",
+      "birth": "ca. 1734",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I217",
+      "fsId": "MQXL-JV3",
+      "name": "Manuel Bermejo",
+      "altNames": [],
+      "sex": "M",
+      "birth": "ca. 1730",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I223",
+      "fsId": "MFGB-VXL",
+      "name": "María Josefa García González",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "1698-06-30",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I225",
+      "fsId": "MQXL-JVY",
+      "name": "Vicente Espinosa y Barrera",
+      "altNames": [],
+      "sex": "M",
+      "birth": "ca. 1734",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I226",
+      "fsId": "MQXL-JKH",
+      "name": "Juana Escudero",
+      "altNames": [],
+      "sex": "F",
+      "birth": "ca. 1738",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I230",
+      "fsId": "MFLT-31F",
+      "name": "Cayetano Gutiérrez Velasco",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I234",
+      "fsId": "GM9K-Y7Z",
+      "name": "Manuel Díaz",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1700",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I235",
+      "fsId": "GM92-WDV",
+      "name": "Manuela Francisca García",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1700",
+      "death": "",
+      "baptism": "1700",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I268",
+      "fsId": "KGT6-B4T",
+      "name": "Pedro Manuel Medina",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I270",
+      "fsId": "KGT6-B41",
+      "name": "Maria de Alcantara",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I282",
+      "fsId": "PM94-WQQ",
+      "name": "Margarita González",
+      "altNames": [],
+      "sex": "F",
+      "birth": "ca. 1670",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Jiquipilco, State of Mexico, Mexico",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I283",
+      "fsId": "PM94-WQM",
+      "name": "Francisco García",
+      "altNames": [],
+      "sex": "M",
+      "birth": "ca. 1670",
+      "death": "",
+      "baptism": "1650",
+      "burial": "",
+      "birthPlace": "Jiquipilco, State of Mexico, Mexico",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I320",
+      "fsId": "P8ST-8WK",
+      "name": "Bartolome García",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I322",
+      "fsId": "P8ST-ZS5",
+      "name": "María Xochilt",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-bermejo"
+      ],
+      "originals": []
+    }
+  ],
+  "links": [
+    {
+      "child": "I1",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I1",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I2",
+      "parent": "I23",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I2",
+      "parent": "I5",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I3",
+      "parent": "I8",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I3",
+      "parent": "I12",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I5",
+      "parent": "I19",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I5",
+      "parent": "I16",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I8",
+      "parent": "I34",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I8",
+      "parent": "I36",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I12",
+      "parent": "I47",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I12",
+      "parent": "I48",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I23",
+      "parent": "I35",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I23",
+      "parent": "I31",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I34",
+      "parent": "I63",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I34",
+      "parent": "I64",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I35",
+      "parent": "I90",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I35",
+      "parent": "I83",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I36",
+      "parent": "I57",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I36",
+      "parent": "I58",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I47",
+      "parent": "I49",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I47",
+      "parent": "I54",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I48",
+      "parent": "I59",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I48",
+      "parent": "I62",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I57",
+      "parent": "I71",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I57",
+      "parent": "I67",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I58",
+      "parent": "I76",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I58",
+      "parent": "I79",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I62",
+      "parent": "I96",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I62",
+      "parent": "I101",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I64",
+      "parent": "I66",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I64",
+      "parent": "I65",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I63",
+      "parent": "I77",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I63",
+      "parent": "I78",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I67",
+      "parent": "I88",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I67",
+      "parent": "I86",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I71",
+      "parent": "I104",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I71",
+      "parent": "I103",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I76",
+      "parent": "I98",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I76",
+      "parent": "I100",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I79",
+      "parent": "I121",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I79",
+      "parent": "I124",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I88",
+      "parent": "I133",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I88",
+      "parent": "I135",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I90",
+      "parent": "I136",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I90",
+      "parent": "I139",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I96",
+      "parent": "I134",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I103",
+      "parent": "I178",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I103",
+      "parent": "I175",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I104",
+      "parent": "I181",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I104",
+      "parent": "I180",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I121",
+      "parent": "I199",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I121",
+      "parent": "I205",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I124",
+      "parent": "I201",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I124",
+      "parent": "I202",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I133",
+      "parent": "I230",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I133",
+      "parent": "I223",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I135",
+      "parent": "I234",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I135",
+      "parent": "I235",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I136",
+      "parent": "I217",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I136",
+      "parent": "I216",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I139",
+      "parent": "I225",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I139",
+      "parent": "I226",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I205",
+      "parent": "I268",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I205",
+      "parent": "I270",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I223",
+      "parent": "I283",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I223",
+      "parent": "I282",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I283",
+      "parent": "I320",
+      "role": "padre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "child": "I283",
+      "parent": "I322",
+      "role": "madre",
+      "sources": [
+        "rm-bermejo"
+      ]
+    }
+  ],
+  "unions": [
+    {
+      "id": "F2",
+      "a": "I23",
+      "b": "I5",
+      "marriage": "1933-08-01",
+      "marriagePlace": "",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F3",
+      "a": "I8",
+      "b": "I12",
+      "marriage": "1913",
+      "marriagePlace": "México",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F8",
+      "a": "I47",
+      "b": "I48",
+      "marriage": "1891",
+      "marriagePlace": "San Gabriel Arcángel, Miguel Hidalgo, Ciudad de México, México",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F12",
+      "a": "I35",
+      "b": "I31",
+      "marriage": "1875-02-08",
+      "marriagePlace": "San Pablo Apostol,Mexico,Distrito Federal,Mexico",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F16",
+      "a": "I90",
+      "b": "I83",
+      "marriage": "1833-02-20",
+      "marriagePlace": "San Bernardino de Sena, Xochimilco, Ciudad de México, México",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F18",
+      "a": "I57",
+      "b": "I58",
+      "marriage": "1860-01-21",
+      "marriagePlace": "Jesús Nazareno, Jocotitlán, Estado de México, México",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F20",
+      "a": "I59",
+      "b": "I62",
+      "marriage": "1872-01-30",
+      "marriagePlace": "",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F21",
+      "a": "I71",
+      "b": "I67",
+      "marriage": "1838-07-11",
+      "marriagePlace": "Jesús Nazareno, Jocotitlán, Estado de México, México",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F22",
+      "a": "I76",
+      "b": "I79",
+      "marriage": "1828-04-14",
+      "marriagePlace": "Jesús Nazareno, Jocotitlán, Estado de México, México",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F26",
+      "a": "I88",
+      "b": "I86",
+      "marriage": "1796-11-09",
+      "marriagePlace": "Jesús Nazareno, Jocotitlán, Estado de México, México",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F28",
+      "a": "I104",
+      "b": "I103",
+      "marriage": "1815-12-09",
+      "marriagePlace": "Jocotitlán, State of Mexico, Mexico",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F31",
+      "a": "I121",
+      "b": "I124",
+      "marriage": "1809-07-29",
+      "marriagePlace": "San Miguel Arcángel, Chapa de Mota, State of Mexico, Mexico",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F35",
+      "a": "I133",
+      "b": "I135",
+      "marriage": "1755-06-14",
+      "marriagePlace": "San Bartolome,Villa Cuauhtemoc,Mexico Estado,Mexico",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F36",
+      "a": "I136",
+      "b": "I139",
+      "marriage": "1778-06-01",
+      "marriagePlace": "Santa Ana, Morelos, Cuauhtémoc, Ciudad de México, México",
+      "sources": [
+        "rm-bermejo"
+      ]
+    },
+    {
+      "id": "F60",
+      "a": "I230",
+      "b": "I223",
+      "marriage": "1711-02-10",
+      "marriagePlace": "Lerma de Villada, Lerma, Estado de México, México",
+      "sources": [
+        "rm-bermejo"
+      ]
+    }
+  ],
+  "pendingRefs": [],
+  "issues": []
+}
