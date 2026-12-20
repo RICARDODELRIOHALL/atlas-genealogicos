@@ -1,3 +1,4 @@
+import familyParent from "@/assets/retrato-gqkg-x6r.jpg";
 import f0 from "@/assets/retrato-l2sf-1ck.jpg";
 import f1 from "@/assets/retrato-l2sn-mvd.jpg";
 import f2 from "@/assets/retrato-kd32-dx8.jpg";
@@ -18,6 +19,7 @@ interface HistoricalPortrait {
 }
 
 const portraits: Readonly<Record<string, HistoricalPortrait>> = {
+  "GQKG-X6R": { url: familyParent, alt: "Retrato de Rafael René del Río Huidobro", caption: "Fotografía del archivo familiar aportada por Ricardo del Río.", source: "https://www.familysearch.org/es/tree/person/GQKG-X6R", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
   "L2SF-1CK": { url: f0, alt: "Retrato de Salvador Fortino del Río Darqui", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/L2SF-1CK", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
   "L2SN-MVD": { url: f1, alt: "Retrato de Eulalia Huidobro Cano", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/L2SN-MVD", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
   "KD32-DX8": { url: f2, alt: "Retrato de Luz Edelmira Cano Romero", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/KD32-DX8", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },

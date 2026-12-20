@@ -8,5 +8,5 @@ it("places each new portrait on an exact direct ancestor up to generation four",
   const d = derive(ds);
   const rows = directAncestorRows(d, ds.meta.root);
   const direct = new Set(rows.flatMap(r => Object.values(r.groups).flatMap(g => [...g.keys()].map(id => d.byId.get(id)?.fsId))));
-  for (const id of ["MBTF-BQ4","9K92-98N","KD32-DX8","KCVC-K45","9KFK-FJX","KL83-G8D","93DV-3CR"]) { expect(direct.has(id), id).toBe(true); expect(historicalPortrait(id)?.url, id).toBeTruthy(); }
+  for (const id of ["KJHD-1J6","MBTF-BQ4","9K92-98N","KD32-DX8","KCVC-K45","9KFK-FJX","KL83-G8D","93DV-3CR"]) { expect(direct.has(id), id).toBe(true); expect(historicalPortrait(id)?.url, id).toBeTruthy(); }
 });

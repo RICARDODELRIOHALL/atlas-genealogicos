@@ -1,3 +1,4 @@
+import familyParent from "@/assets/retrato-kjhd-1j6.jpg";
 import f0 from "@/assets/retrato-mbtf-bq4.jpg";
 import f1 from "@/assets/retrato-9k92-98n.jpg";
 import f2 from "@/assets/retrato-kd32-dx8.jpg";
@@ -22,6 +23,7 @@ interface HistoricalPortrait {
 }
 
 const portraits: Readonly<Record<string, HistoricalPortrait>> = {
+  "KJHD-1J6": { url: familyParent, alt: "Retrato de Jaime Rafael Hall Huidobro", caption: "Fotografía del archivo familiar aportada por Ricardo del Río.", source: "https://www.familysearch.org/es/tree/person/KJHD-1J6", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
   "MBTF-BQ4": { url: f0, alt: "Retrato de Carlos Hall de la Isla", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/MBTF-BQ4", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
   "9K92-98N": { url: f1, alt: "Retrato de Raquel Huidobro Cano", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/9K92-98N", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
   "KD32-DX8": { url: f2, alt: "Retrato de Luz Edelmira Cano Romero", caption: "Retrato familiar identificado en el árbol Del Río Hall.", source: "https://www.familysearch.org/es/tree/person/KD32-DX8", sourceLabel: "Archivo familiar Del Río Hall · ficha en FamilySearch" },
