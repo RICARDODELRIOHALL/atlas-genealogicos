@@ -8,6 +8,8 @@ import type { Derived, UnionRecord } from "@/lib/genealogy/types";
 import { branchPdf, download, fsUrl, personLines, personPdf } from "@/lib/genealogy/exporters";
 import { describeStep } from "@/lib/genealogy/derive";
 import { useState } from "react";
+import { ChildrenDropdown } from "./ChildrenDropdown";
+import { motherChildren } from "@/lib/genealogy/mother-children";
 import { PortraitPreview } from "./PortraitPreview";
 import { historicalPortrait } from "@/lib/historical-portrait";
 import { Compass } from "lucide-react";
@@ -31,6 +33,7 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
   );
   const parents = d.parents.get(id) ?? [];
   const kids = d.children.get(id) ?? [];
+  const maternalKids = motherChildren(d,id);
   const unions = d.unionOf.get(id) ?? [];
   const [choosingPair, setChoosingPair] = useState(false);
   const pairOptions = unions.map(u => {
@@ -135,7 +138,7 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
           </section>
           <section>
             <h3 className="mb-1 text-xs uppercase tracking-widest text-gold">Hijos registrados</h3>
-            {kids.length ? kids.map((k) => <PersonLink key={k} pid={k} />) : <p className="text-sm italic text-muted-foreground">Sin información</p>}
+            {maternalKids.length ? <ChildrenDropdown children={maternalKids} openPerson={goTo} /> : kids.length ? kids.map((k) => <PersonLink key={k} pid={k} />) : <p className="text-sm italic text-muted-foreground">Sin información</p>}
           </section>
           <section className="rounded-md bg-secondary/60 p-3 text-sm">
             <h3 className="mb-1 text-xs uppercase tracking-widest text-gold">Fuente</h3>

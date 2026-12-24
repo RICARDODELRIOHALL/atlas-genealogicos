@@ -1,0 +1,217 @@
+{
+  "GQKL-JK2": {
+    "depth": 1,
+    "children": []
+  },
+  "L2SN-MVD": {
+    "depth": 2,
+    "children": [
+      {
+        "key": "extra-1",
+        "name": "Juan del Rio Huidobro"
+      },
+      {
+        "key": "extra-2",
+        "name": "Luz Rosalia Del Rio Huidobro"
+      },
+      {
+        "key": "extra-3",
+        "name": "miguel angel del rio huidobro"
+      },
+      {
+        "key": "extra-4",
+        "name": "Salvador Del Rio Huidobro"
+      },
+      {
+        "key": "extra-5",
+        "name": "Sergio Del Rio Huidobro"
+      },
+      {
+        "key": "extra-6",
+        "name": "esther francisca del rio huidobro"
+      },
+      {
+        "key": "extra-7",
+        "name": "eulalia del rio huidobro"
+      }
+    ]
+  },
+  "LRDJ-2NG": {
+    "depth": 2,
+    "children": []
+  },
+  "K2BF-YTT": {
+    "depth": 3,
+    "children": []
+  },
+  "LRDJ-TTD": {
+    "depth": 3,
+    "children": []
+  },
+  "9X9C-J9J": {
+    "depth": 3,
+    "children": [
+      {
+        "key": "extra-1",
+        "name": "amalia del rio darqui"
+      },
+      {
+        "key": "extra-2",
+        "name": "jose sergio del rio darqui"
+      },
+      {
+        "key": "extra-3",
+        "name": "juan del rio darqui"
+      },
+      {
+        "key": "extra-4",
+        "name": "rosalia del rio darqui"
+      }
+    ]
+  },
+  "KD32-DX8": {
+    "depth": 3,
+    "children": [
+      {
+        "key": "extra-1",
+        "name": "Raquel Huidobro Cano"
+      },
+      {
+        "key": "extra-2",
+        "name": "Miguel Angel Huidobro Cano"
+      },
+      {
+        "key": "extra-3",
+        "name": "Alberto Huidobro Cano"
+      },
+      {
+        "key": "extra-4",
+        "name": "Eva Huidobro Cano"
+      },
+      {
+        "key": "extra-5",
+        "name": "Isabel Huidobro Cano"
+      },
+      {
+        "key": "extra-6",
+        "name": "Luz Esther Huidobro Cano"
+      }
+    ]
+  },
+  "KVTZ-6Y5": {
+    "depth": 4,
+    "children": []
+  },
+  "93DV-3ZS": {
+    "depth": 4,
+    "children": [
+      {
+        "key": "extra-1",
+        "name": "Eulalia Huidobro"
+      },
+      {
+        "key": "extra-2",
+        "name": "Esther Huidobro- De- Azua"
+      },
+      {
+        "key": "extra-3",
+        "name": "Manuel Francisco De Paula Rosalio Huidobro Gonzalez"
+      },
+      {
+        "key": "extra-4",
+        "name": "Alberto Miguel Francisco De Paula Huidobro de azua"
+      },
+      {
+        "key": "extra-5",
+        "name": "Francisco Huidobro"
+      }
+    ]
+  },
+  "MLXY-GNJ": {
+    "depth": 4,
+    "children": []
+  },
+  "9NL3-8JN": {
+    "depth": 4,
+    "children": []
+  },
+  "M8HX-TPT": {
+    "depth": 4,
+    "children": [
+      {
+        "key": "extra-1",
+        "name": "Gregorio Maria Gonzalo Cano Romero"
+      }
+    ]
+  },
+  "L2SN-DM8": {
+    "depth": 4,
+    "children": [
+      {
+        "key": "extra-1",
+        "name": "Dorotea Bonifacia del rio de la torre"
+      },
+      {
+        "key": "extra-2",
+        "name": "José del Rio de la Torre"
+      },
+      {
+        "key": "extra-3",
+        "name": "Joaquina Victoria Rio del Rio de la Torre"
+      },
+      {
+        "key": "extra-4",
+        "name": "Pedro del rio"
+      },
+      {
+        "key": "extra-5",
+        "name": "Francisco De Paula del Rio de la Torre"
+      }
+    ]
+  },
+  "MYZ7-WTS": {
+    "depth": 4,
+    "children": []
+  },
+  "99RX-XTY": {
+    "depth": 4,
+    "children": [
+      {
+        "key": "extra-1",
+        "name": "Juana Cornelia Darqui Sanchez"
+      },
+      {
+        "key": "extra-2",
+        "name": "Salvador Jose Darqui Sanchez"
+      },
+      {
+        "key": "extra-3",
+        "name": "Dolores Darqui"
+      },
+      {
+        "key": "extra-4",
+        "name": "Maria Carolina Darqui Sanchez"
+      },
+      {
+        "key": "extra-5",
+        "name": "Carlos Alberto Salvador Darqui Sanchez"
+      },
+      {
+        "key": "extra-6",
+        "name": "Josefa L. Darqui"
+      },
+      {
+        "key": "extra-7",
+        "name": "Amalia Darqui y Leguia y Sanchez"
+      },
+      {
+        "key": "extra-8",
+        "name": "Manuel Maria Darqui Leguia Sanchez"
+      },
+      {
+        "key": "extra-9",
+        "name": "Josefa Darqui Sanchez"
+      }
+    ]
+  }
+}

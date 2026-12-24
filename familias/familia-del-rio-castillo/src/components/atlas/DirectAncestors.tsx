@@ -1,3 +1,5 @@
+import { ChildrenDropdown } from "./ChildrenDropdown";
+import { motherChildren } from "@/lib/genealogy/mother-children";
 import { PortraitPreview } from "./PortraitPreview";
 import { historicalPortrait } from "@/lib/historical-portrait";
 import { useMemo } from "react";
@@ -56,11 +58,11 @@ export function DirectAncestors({ d, root, designated, openPerson }: { d: Derive
                         const portrait = historicalPortrait(p.fsId);
                         return <li key={id} className="flex min-w-0 rounded border border-border bg-card">
                           {portrait && <PortraitPreview portrait={portrait} width={44} height={56} className="ml-2 mt-2 h-14 w-11 shrink-0 self-start rounded border border-border" />}
-                          <button type="button" onClick={() => openPerson(id)} className="min-w-0 flex-1 break-words rounded p-2 text-left text-sm hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold">
+                          <div className="min-w-0 flex-1"><button type="button" onClick={() => openPerson(id)} className="block w-full min-w-0 break-words rounded p-2 text-left text-sm hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold">
                           <span className="block font-semibold">{p.name}</span>
                           {life(p) && <span className="block text-xs text-muted-foreground">{life(p)}</span>}
                           {index > 0 && via.map(({ child, role }) => <span key={`${child}-${role}`} className="block text-xs text-muted-foreground">{role === "padre" ? "Padre de" : role === "madre" ? "Madre de" : "Progenitor de"} {d.byId.get(child)?.name}</span>)}
-                        </button></li>;
+                        </button><ChildrenDropdown children={motherChildren(d,id)} openPerson={openPerson} /></div></li>;
                       })}
                     </ul> : <p className="text-xs text-muted-foreground">Sin registro en esta rama</p>}
                   </div>
