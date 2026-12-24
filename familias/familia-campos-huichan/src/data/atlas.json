@@ -1,0 +1,936 @@
+{
+  "meta": {
+    "root": "I1",
+    "familyName": "Campos Huichán",
+    "rootColumnIds": [
+      "I1",
+      "I4",
+      "I5"
+    ],
+    "sources": [
+      {
+        "id": "rm-campos-huichan",
+        "file": "RootsMagic",
+        "kind": "Base genealógica",
+        "note": "Ascendencia directa seleccionada de la base de Campos Huichán. Los vínculos son los consignados en la fuente; no constituyen verificación documental independiente."
+      }
+    ],
+    "note": "Hermanos principales registrados y antepasados directos. Los datos personales de personas vivas se han omitido.",
+    "generationAudit": {
+      "mode": "componente parental conectado a la persona central",
+      "root": "I1",
+      "totalPersons": 30,
+      "includedPersons": 30,
+      "excludedPersons": 0,
+      "totalRelationships": 36,
+      "includedRelationships": 36,
+      "excludedRelationships": 0
+    }
+  },
+  "persons": [
+    {
+      "id": "I1",
+      "fsId": "",
+      "name": "Alejandro Campos Huichán",
+      "altNames": [],
+      "sex": "",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I2",
+      "fsId": "PXPP-RSF",
+      "name": "Andres Campos Arrazola",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1903-11-01",
+      "death": "1976-12-05",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Puebla, México",
+      "deathPlace": "Ciudad de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I3",
+      "fsId": "PXPG-G26",
+      "name": "Maria Amalia Lorenza Huichan",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1917-09-15",
+      "death": "2009-09-11",
+      "baptism": "1917-09-19",
+      "burial": "2009-09-11",
+      "birthPlace": "Puebla, México",
+      "deathPlace": "Santiago de Querétaro, Querétaro, Querétaro, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I4",
+      "fsId": "PX5X-SRB",
+      "name": "Hector Campos Huichan",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1955-07-26",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Ciudad de México, México",
+      "deathPlace": "Santiago de Querétaro, Querétaro, Querétaro, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I5",
+      "fsId": "PXPP-VBX",
+      "name": "Mario Campos Huichan",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1940-09-12",
+      "death": "2009-07-12",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Ciudad de México, México",
+      "deathPlace": "Ciudad de México, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I6",
+      "fsId": "PX5D-YKF",
+      "name": "Antonio Wong",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I7",
+      "fsId": "KNVP-DC7",
+      "name": "Maria Altagracia Eulogia Huichan",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "1965-09-26",
+      "baptism": "1894-01-22",
+      "burial": "",
+      "birthPlace": "Ciudad de México, México",
+      "deathPlace": "Mexico City, Mexico",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I8",
+      "fsId": "KNVP-DC4",
+      "name": "Agustina Meza",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I10",
+      "fsId": "G7ZR-KCW",
+      "name": "Melitón Campos Alfaro",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I11",
+      "fsId": "KNVP-DCW",
+      "name": "Miguel Huichan",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I17",
+      "fsId": "K8S1-4NM",
+      "name": "Clara Nicolasa Arrazola Flores",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1885-09-10",
+      "death": "1964-12-15",
+      "baptism": "1885-09-19",
+      "burial": "",
+      "birthPlace": "Puebla, Puela, Mexico",
+      "deathPlace": "Puebla, Puebla, Mexico",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I22",
+      "fsId": "K8LJ-NYV",
+      "name": "Manuel Ciriaco Arrasola Granado",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1855",
+      "death": "1895-01-29",
+      "baptism": "1856-06-18",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "Puebla, Puebla, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I23",
+      "fsId": "L7GH-DXH",
+      "name": "Maria Jacinta de la Luz Flores Balderrama",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1863",
+      "death": "1935-11-10",
+      "baptism": "1864-09-14",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "CUAHUTEMOC, CIUDAD DE MEXICO, DISTRITO FEDERAL",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I30",
+      "fsId": "KZYS-HM6",
+      "name": "Mariano Arrasola",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1819",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "Puebla, México",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I31",
+      "fsId": "K8GB-YS8",
+      "name": "Dolores Granado",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I32",
+      "fsId": "PV3D-74X",
+      "name": "José Maria Arrazola",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I37",
+      "fsId": "LQ5X-1KF",
+      "name": "María de Jesús Cayetana Valderrama Ramírez",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1819-08-07",
+      "death": "",
+      "baptism": "1819-08-08",
+      "burial": "",
+      "birthPlace": "Puebla, Puebla, México",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I38",
+      "fsId": "LQ5X-11Y",
+      "name": "Epifanio Antonio Flores Luna",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1833-04-06",
+      "death": "1880-11-15",
+      "baptism": "1833-04-07",
+      "burial": "",
+      "birthPlace": "Puebla, Puebla, México",
+      "deathPlace": "Puebla, Puebla, Mexico",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I41",
+      "fsId": "MQ34-J7K",
+      "name": "Maria Petra Luna",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I42",
+      "fsId": "G7L6-2J5",
+      "name": "José Antonio Flores",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I49",
+      "fsId": "M198-Y2D",
+      "name": "José Valentín Valderrama",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1792",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Puebla, Nueva España",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I51",
+      "fsId": "M1SC-8FV",
+      "name": "María Josefa De La Luz Roberta Ramírez Camacho",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1793-03-28",
+      "death": "",
+      "baptism": "1793-03-31",
+      "burial": "",
+      "birthPlace": "Puebla, Nueva España",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I62",
+      "fsId": "MB2K-YMS",
+      "name": "Miguel Gerónimo Balderrama",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "1771-10-03",
+      "burial": "",
+      "birthPlace": "Puebla, Puebla, México",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I63",
+      "fsId": "MBTK-91N",
+      "name": "Alexandra Maria Zenteno Pelaez",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1770-04-18",
+      "death": "",
+      "baptism": "1770-04-22",
+      "burial": "",
+      "birthPlace": "Tecamachalco, Puebla, México",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I67",
+      "fsId": "MBYT-PYC",
+      "name": "José Rafael Ramírez",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I68",
+      "fsId": "MB2K-YMJ",
+      "name": "Bernardino Balderrama",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I69",
+      "fsId": "MB25-7ZN",
+      "name": "Maria Martinez",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I74",
+      "fsId": "MBYT-FT5",
+      "name": "Ana Josefa Camacho",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "1812-04",
+      "baptism": "",
+      "burial": "1812-04-21",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I83",
+      "fsId": "MBMH-NBQ",
+      "name": "Salvador Juan Senteno",
+      "altNames": [],
+      "sex": "M",
+      "birth": "ca. 1740",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "España",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I84",
+      "fsId": "M8J8-M2S",
+      "name": "Ana del Carmen Peláez",
+      "altNames": [],
+      "sex": "F",
+      "birth": "ca. 1740",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "España",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-campos-huichan"
+      ],
+      "originals": []
+    }
+  ],
+  "links": [
+    {
+      "child": "I1",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I1",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I2",
+      "parent": "I10",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I2",
+      "parent": "I17",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I3",
+      "parent": "I6",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I3",
+      "parent": "I7",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I4",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I4",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I5",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I5",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I7",
+      "parent": "I11",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I7",
+      "parent": "I8",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I17",
+      "parent": "I22",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I17",
+      "parent": "I23",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I22",
+      "parent": "I30",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I22",
+      "parent": "I31",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I23",
+      "parent": "I38",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I23",
+      "parent": "I37",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I30",
+      "parent": "I32",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I38",
+      "parent": "I42",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I38",
+      "parent": "I41",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I37",
+      "parent": "I49",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I37",
+      "parent": "I51",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I49",
+      "parent": "I62",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I49",
+      "parent": "I63",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I51",
+      "parent": "I67",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I51",
+      "parent": "I74",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I62",
+      "parent": "I68",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I62",
+      "parent": "I69",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I63",
+      "parent": "I83",
+      "role": "padre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "I63",
+      "parent": "I84",
+      "role": "madre",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    }
+  ],
+  "unions": [
+    {
+      "id": "F2",
+      "a": "I10",
+      "b": "I17",
+      "marriage": "1916",
+      "marriagePlace": "Puebla, México",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "id": "F6",
+      "a": "I22",
+      "b": "I23",
+      "marriage": "1880-03-06",
+      "marriagePlace": "Puebla, México",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "id": "F10",
+      "a": "I38",
+      "b": "I37",
+      "marriage": "ca. 1845",
+      "marriagePlace": "Puebla de Zaragoza, Puebla, México",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "id": "F15",
+      "a": "I49",
+      "b": "I51",
+      "marriage": "1813-06-06",
+      "marriagePlace": "Puebla de Zaragoza, Puebla, México",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    },
+    {
+      "id": "F17",
+      "a": "I62",
+      "b": "I63",
+      "marriage": "1791-06-13",
+      "marriagePlace": "Puebla, Nueva España",
+      "sources": [
+        "rm-campos-huichan"
+      ]
+    }
+  ],
+  "pendingRefs": [],
+  "issues": []
+}
