@@ -3,10 +3,13 @@ import type { CSSProperties } from "react";
 import { Handle, Position, type NodeProps, type Node } from "@xyflow/react";
 import type { Person } from "@/lib/genealogy/types";
 import { life } from "@/lib/genealogy/exporters";
+import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
+import { ChildNames } from "./ChildrenDropdown";
+import type { ChildEntry } from "@/lib/genealogy/mother-children";
 import { PortraitPreview } from "./PortraitPreview";
 import { historicalPortrait } from "@/lib/historical-portrait";
 
-export type PersonNodeData = { p: Person; gen: number; isRef: boolean; branch: string; flagged: boolean; color?: string; nameOnly?: boolean };
+export type PersonNodeData = { p: Person; gen: number; isRef: boolean; branch: string; flagged: boolean; maternalKids?: ChildEntry[]; color?: string; nameOnly?: boolean };
 export const BRANCH_LABEL_W = 3200;
 export const BRANCH_LABEL_H = 700;
 export const GEN_LABEL_H = 140;
@@ -27,6 +30,13 @@ export const PersonNode = memo(function PersonNode({ data }: NodeProps<Node<Pers
         {isRef && <span className="flag">↪ repetido</span>}
         {flagged && <span className="flag text-warn">● revisar</span>}
       </div>}
+      {!!data.maternalKids?.length && <Popover>
+        <PopoverTrigger asChild><button type="button" className="nodrag nopan mt-1 self-start text-xs font-medium text-gold underline-offset-2 hover:underline" onClick={e => e.stopPropagation()} aria-label={`Ver hijos de ${p.name} (${data.maternalKids.length})`}>Ver hijos ({data.maternalKids.length})</button></PopoverTrigger>
+        <PopoverContent side="bottom" align="start" className="max-h-[min(65vh,420px)] overflow-y-auto text-sm" onClick={e => e.stopPropagation()}>
+          <h3 className="font-medium text-gold">Hijos de {p.name}</h3>
+          <ChildNames children={data.maternalKids} />
+        </PopoverContent>
+      </Popover>}
       <Handle type="source" position={Position.Right} isConnectable={false} style={{ opacity: 0 }} />
     </div>
   );

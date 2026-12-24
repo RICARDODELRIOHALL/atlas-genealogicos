@@ -7,6 +7,8 @@ import type { Derived, UnionRecord } from "@/lib/genealogy/types";
 import { branchPdf, download, fsUrl, personLines, personPdf } from "@/lib/genealogy/exporters";
 import { describeStep } from "@/lib/genealogy/derive";
 import { useState } from "react";
+import { ChildrenDropdown } from "./ChildrenDropdown";
+import { motherChildren } from "@/lib/genealogy/mother-children";
 import { PortraitPreview } from "./PortraitPreview";
 import { historicalPortrait } from "@/lib/historical-portrait";
 
@@ -27,6 +29,7 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
   );
   const parents = d.parents.get(id) ?? [];
   const kids = d.children.get(id) ?? [];
+  const maternalKids = motherChildren(d,id);
   const unions = d.unionOf.get(id) ?? [];
   // El panel resume las relaciones por persona/unión; las listas originales
   // siguen intactas para fichas exportadas y para el dataset.
@@ -138,7 +141,7 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
           </section>
           <section>
             <h3 className="mb-1 text-xs uppercase tracking-widest text-gold">Hijos registrados</h3>
-            {displayKids.length ? displayKids.map((k) => <PersonLink key={k} pid={k} />) : <p className="text-sm italic text-muted-foreground">Sin información</p>}
+            {maternalKids.length ? <ChildrenDropdown children={maternalKids} openPerson={goTo} /> : displayKids.length ? displayKids.map((k) => <PersonLink key={k} pid={k} />) : <p className="text-sm italic text-muted-foreground">Sin información</p>}
           </section>
           <section className="rounded-md bg-secondary/60 p-3 text-sm">
             <h3 className="mb-1 text-xs uppercase tracking-widest text-gold">Fuentes</h3>

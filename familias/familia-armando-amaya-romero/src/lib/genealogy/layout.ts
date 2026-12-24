@@ -1,4 +1,5 @@
 // @ts-nocheck -- strict indexed-access checks relaxed for genealogy graph code
+import { motherChildren } from "./mother-children";
 import type { Derived } from "./types";
 import { historicalPortrait } from "@/lib/historical-portrait";
 
@@ -48,6 +49,7 @@ export function computeLayout(d: Derived, root: string, maxGenerations = Infinit
       const lines = Math.ceil((person.name || "").length / charsPerLine);
       size.height = Math.max(102, 43 + lines * 22, size.height);
     }
+    if (depth >= 1 && depth <= 4 && motherChildren(d,pid).length) size.height += 26;
     const a: Appearance = { key: `a${seq++}`, personId: pid, gen: depth + 1, depth, isRef: false, childKey: child, parentKeys: [], x: 0, y: 0, ...size, group };
     apps.set(a.key, a); (byPerson.get(pid) ?? byPerson.set(pid, []).get(pid)!).push(a); return a;
   };

@@ -8,6 +8,8 @@ import { branchPdf, download, fsUrl, personLines, personPdf } from "@/lib/geneal
 import { describeStep } from "@/lib/genealogy/derive";
 import { formatGenealogyDate } from "@/lib/genealogy/date-format";
 import { useState } from "react";
+import { ChildrenDropdown } from "./ChildrenDropdown";
+import { motherChildren } from "@/lib/genealogy/mother-children";
 import { PortraitPreview } from "./PortraitPreview";
 import { historicalPortrait } from "@/lib/historical-portrait";
 
@@ -29,6 +31,7 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
   );
   const parents = d.parents.get(id) ?? [];
   const kids = d.children.get(id) ?? [];
+  const maternalKids = motherChildren(d,id);
   const unions = d.unionOf.get(id) ?? [];
   const [choosingPair, setChoosingPair] = useState(false);
   const pairOptions = unions.map(u => {
@@ -112,7 +115,7 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
           </section>
           <section>
             <h3 className="mb-1 text-xs uppercase tracking-widest text-gold">Hijos registrados</h3>
-            {kids.length ? kids.map((k) => <PersonLink key={k} pid={k} />) : <p className="text-sm italic text-muted-foreground">Sin información</p>}
+            {maternalKids.length ? <ChildrenDropdown children={maternalKids} openPerson={goTo} /> : kids.length ? kids.map((k) => <PersonLink key={k} pid={k} />) : <p className="text-sm italic text-muted-foreground">Sin información</p>}
           </section>
           {originals.length > 0 && <details className="text-xs">
             <summary className="cursor-pointer text-muted-foreground">Registros originales ({originals.length})</summary>

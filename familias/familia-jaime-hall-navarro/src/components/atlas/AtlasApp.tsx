@@ -16,6 +16,7 @@ import { PersonPanel } from "./PersonPanel";
 import { Toolbar } from "./Toolbar";
 import { DirectAncestors } from "./DirectAncestors";
 import { RootGraphSign } from "./RootGraphSign";
+import { motherChildren } from "@/lib/genealogy/mother-children";
 import { principalSiblingIds } from "@/lib/genealogy/direct-ancestors";
 
 const PALETTE = ["var(--branch-1)", "var(--branch-2)", "var(--branch-3)", "var(--branch-4)"];
@@ -96,7 +97,7 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
   const baseNodes = useMemo<Node[]>(() => {
     const n: Node[] = visibleApps.map((a) => ({
       id: a.key, type: "person", className: a.personId === ds.meta.root ? "root-person" : undefined, position: { x: a.x, y: a.y - a.height / 2 }, width: a.width, height: a.height, draggable: false, connectable: false,
-      data: { p: d.byId.get(a.personId)!, gen: a.gen, isRef: a.isRef, branch: appBranch.get(a.key)!, flagged: false, color: BRANCH_COLORS[appBranch.get(a.key)!] } satisfies PersonNodeData,
+      data: { p: d.byId.get(a.personId)!, gen: a.gen, isRef: a.isRef, branch: appBranch.get(a.key)!, flagged: false, color: BRANCH_COLORS[appBranch.get(a.key)!], maternalKids: a.depth >= 1 && a.depth <= 4 ? motherChildren(d,a.personId) : [] } satisfies PersonNodeData,
     }));
     const rootAppearance = layout.byPerson.get(ds.meta.root)?.find((a) => !a.isRef);
     if (rootAppearance) {
