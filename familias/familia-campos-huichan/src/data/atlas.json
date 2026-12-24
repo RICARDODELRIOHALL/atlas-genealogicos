@@ -3,9 +3,17 @@
     "root": "I1",
     "familyName": "Campos Huichán",
     "rootColumnIds": [
-      "I1",
+      "H01",
+      "I5",
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
       "I4",
-      "I5"
+      "H08",
+      "I1"
     ],
     "sources": [
       {
@@ -13,17 +21,23 @@
         "file": "RootsMagic",
         "kind": "Base genealógica",
         "note": "Ascendencia directa seleccionada de la base de Campos Huichán. Los vínculos son los consignados en la fuente; no constituyen verificación documental independiente."
+      },
+      {
+        "id": "lista-familiar-2026-12-24",
+        "file": "Lista familiar",
+        "kind": "Información facilitada por la familia",
+        "note": "Lista de los once hermanos proporcionada para completar el grupo principal; no se añadieron fechas, identificadores ni datos personales adicionales."
       }
     ],
-    "note": "Hermanos principales registrados y antepasados directos. Los datos personales de personas vivas se han omitido.",
+    "note": "Once hermanos principales y antepasados directos; nombres facilitados por la familia. Sin fechas ni identificadores personales adicionales para los nuevos hermanos.",
     "generationAudit": {
       "mode": "componente parental conectado a la persona central",
       "root": "I1",
-      "totalPersons": 30,
-      "includedPersons": 30,
+      "totalPersons": 38,
+      "includedPersons": 38,
       "excludedPersons": 0,
-      "totalRelationships": 36,
-      "includedRelationships": 36,
+      "totalRelationships": 52,
+      "includedRelationships": 52,
       "excludedRelationships": 0
     }
   },
@@ -627,6 +641,166 @@
         "rm-campos-huichan"
       ],
       "originals": []
+    },
+    {
+      "id": "H01",
+      "fsId": "",
+      "name": "Ismael Campos Huichán",
+      "altNames": [],
+      "sex": "",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ],
+      "originals": []
+    },
+    {
+      "id": "H02",
+      "fsId": "",
+      "name": "Benjamín Campos Huichán",
+      "altNames": [],
+      "sex": "",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ],
+      "originals": []
+    },
+    {
+      "id": "H03",
+      "fsId": "",
+      "name": "María de la Luz Campos Huichán",
+      "altNames": [],
+      "sex": "",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ],
+      "originals": []
+    },
+    {
+      "id": "H04",
+      "fsId": "",
+      "name": "Gregorio Campos Huichán",
+      "altNames": [],
+      "sex": "",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ],
+      "originals": []
+    },
+    {
+      "id": "H05",
+      "fsId": "",
+      "name": "Víctor Campos Huichán",
+      "altNames": [],
+      "sex": "",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ],
+      "originals": []
+    },
+    {
+      "id": "H06",
+      "fsId": "",
+      "name": "Remedios Campos Huichán",
+      "altNames": [],
+      "sex": "",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ],
+      "originals": []
+    },
+    {
+      "id": "H07",
+      "fsId": "",
+      "name": "Marcela Campos Huichán",
+      "altNames": [],
+      "sex": "",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ],
+      "originals": []
+    },
+    {
+      "id": "H08",
+      "fsId": "",
+      "name": "María de los Ángeles Campos Huichán",
+      "altNames": [],
+      "sex": "",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ],
+      "originals": []
     }
   ],
   "links": [
@@ -876,6 +1050,134 @@
       "role": "madre",
       "sources": [
         "rm-campos-huichan"
+      ]
+    },
+    {
+      "child": "H01",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H01",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H02",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H02",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H03",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H03",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H04",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H04",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H05",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H05",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H06",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H06",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H07",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H07",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H08",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "lista-familiar-2026-12-24"
+      ]
+    },
+    {
+      "child": "H08",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "lista-familiar-2026-12-24"
       ]
     }
   ],
