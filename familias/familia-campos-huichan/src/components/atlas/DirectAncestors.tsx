@@ -1,3 +1,5 @@
+import { ChildrenDropdown } from "./ChildrenDropdown";
+import { motherChildren } from "@/lib/genealogy/mother-children";
 import { PortraitPreview } from "@/components/atlas/PortraitPreview";
 import { historicalPortrait } from "@/lib/historical-portrait";
 import { useMemo } from "react";
@@ -61,11 +63,11 @@ export function DirectAncestors({ d, root, designated, openPerson }: { d: Derive
                     {group.size ? <ul className="grid gap-1.5 sm:grid-cols-2">
                       {[...group.values()].map(({ id, via }) => {
                         const p = d.byId.get(id)!;
-                        return <li key={id} className="flex min-w-0 gap-2"><AncestorPortrait fsId={p.fsId} /><button type="button" onClick={() => openPerson(id)} className="block w-full min-w-0 break-words rounded border border-border bg-card p-2 text-left text-sm hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold">
+                        return <li key={id} className="flex min-w-0 gap-2"><AncestorPortrait fsId={p.fsId} /><div className="min-w-0 flex-1"><button type="button" onClick={() => openPerson(id)} className="block w-full min-w-0 break-words rounded border border-border bg-card p-2 text-left text-sm hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold">
                           <span className="block font-semibold">{p.name}</span>
                           {life(p) && <span className="block text-xs text-muted-foreground">{life(p)}</span>}
                           {index > 0 && via.map(({ child, role }) => <span key={`${child}-${role}`} className="block text-xs text-muted-foreground">{role === "padre" ? "Padre de" : role === "madre" ? "Madre de" : "Progenitor de"} {d.byId.get(child)?.name}</span>)}
-                        </button></li>;
+                        </button><ChildrenDropdown children={motherChildren(d, id)} openPerson={openPerson} /></div></li>;
                       })}
                     </ul> : <p className="text-xs text-muted-foreground">Sin registro en esta rama</p>}
                   </div>
