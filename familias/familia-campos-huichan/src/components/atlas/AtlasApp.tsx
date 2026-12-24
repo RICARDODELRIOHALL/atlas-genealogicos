@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { derive, ancestorsOf, descendantsOf, findPath } from "@/lib/genealogy/derive";
 import { computeLayout, CARD_H, CARD_W } from "@/lib/genealogy/layout";
+import { upgradePublishedSeed } from "@/lib/genealogy/published-seed";
 import { loadDataset, saveDataset, seedDataset } from "@/lib/genealogy/store";
 import type { Dataset } from "@/lib/genealogy/types";
 import { APP_CONFIG } from "@/lib/app-config";
@@ -30,7 +31,11 @@ export default function AtlasApp() {
     (async () => {
       try {
         let d = await loadDataset();
-        if (!d) { d = await seedDataset(); await saveDataset(d); }
+        const seed = await seedDataset();
+        if (!d) { d = seed; await saveDataset(d); }
+        else { const upgraded = upgradePublishedSeed(d, seed);
+          if (upgraded !== d) { d = upgraded; await saveDataset(d); }
+        }
         setDs(d);
       } catch (e) { setErr(String(e)); }
     })();
