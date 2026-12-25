@@ -1,10 +1,10 @@
 import { ChildrenDropdown } from "./ChildrenDropdown";
 import { motherChildren } from "@/lib/genealogy/mother-children";
 import { PortraitPreview } from "@/components/atlas/PortraitPreview";
-import { historicalPortrait } from "@/lib/historical-portrait";
+import { personPortrait } from "@/lib/historical-portrait";
 import { useMemo } from "react";
 import { FAMILY_TREE_HEADING } from "@/lib/app-config";
-import type { Derived } from "@/lib/genealogy/types";
+import type { Derived, Person } from "@/lib/genealogy/types";
 import { ancestorSides, directAncestorRows, principalSiblingIds } from "@/lib/genealogy/direct-ancestors";
 import { life } from "@/lib/genealogy/exporters";
 
@@ -14,8 +14,8 @@ const sides = {
   "sin-rama": { label: "Rama sin identificar", tone: "border-border bg-card" },
 };
 
-function AncestorPortrait({ fsId }: { fsId: string }) {
-  const portrait = historicalPortrait(fsId);
+function AncestorPortrait({ person }: { person: Person }) {
+  const portrait = personPortrait(person);
   return portrait ? <PortraitPreview portrait={portrait} width={48} height={52} className="self-start shrink-0 w-12 h-[52px] rounded bg-card" /> : null;
 }
 
@@ -33,7 +33,7 @@ export function DirectAncestors({ d, root, designated, openPerson }: { d: Derive
           <section aria-label="Grupo principal" className="mt-4 rounded-xl border border-gold/60 bg-card p-3 sm:p-5">
             <h2 className="mb-3 font-serif text-xl font-semibold text-gold">Hermanos del grupo principal</h2>
             <ul className="grid gap-2 sm:grid-cols-3">
-              {[person, ...peers].map(p => <li key={p.id} className="flex min-w-0 gap-2"><AncestorPortrait fsId={p.fsId} />
+              {[person, ...peers].map(p => <li key={p.id} className="flex min-w-0 gap-2"><AncestorPortrait person={p} />
                 <button type="button" onClick={() => openPerson(p.id)} className="block h-full w-full min-w-0 break-words rounded-md border border-gold/50 bg-gold/10 p-3 text-left hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold sm:p-4">
                   <span className="block font-serif text-xl font-semibold">{p.name}</span>
                   {life(p) && <span className="block text-sm text-muted-foreground">{life(p)}</span>}
@@ -43,7 +43,7 @@ export function DirectAncestors({ d, root, designated, openPerson }: { d: Derive
           </section>
         ) : (
           <section aria-label="Persona principal" className="mt-4 rounded-xl border border-gold/60 bg-card p-3 sm:p-5">
-            <div className="flex gap-2"><AncestorPortrait fsId={person.fsId} /><button type="button" onClick={() => openPerson(root)} className="block w-full min-w-0 rounded-md border border-gold/50 bg-gold/10 p-3 text-left hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold sm:p-4">
+            <div className="flex gap-2"><AncestorPortrait person={person} /><button type="button" onClick={() => openPerson(root)} className="block w-full min-w-0 rounded-md border border-gold/50 bg-gold/10 p-3 text-left hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold sm:p-4">
               <span className="block text-xs font-semibold uppercase tracking-wide text-gold">Persona principal</span>
               <span className="block break-words font-serif text-xl font-semibold sm:text-2xl">{person.name}</span>
               {life(person) && <span className="block text-sm text-muted-foreground">{life(person)}</span>}
@@ -63,7 +63,7 @@ export function DirectAncestors({ d, root, designated, openPerson }: { d: Derive
                     {group.size ? <ul className="grid gap-1.5 sm:grid-cols-2">
                       {[...group.values()].map(({ id, via }) => {
                         const p = d.byId.get(id)!;
-                        return <li key={id} className="flex min-w-0 gap-2"><AncestorPortrait fsId={p.fsId} /><div className="min-w-0 flex-1"><button type="button" onClick={() => openPerson(id)} className="block w-full min-w-0 break-words rounded border border-border bg-card p-2 text-left text-sm hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold">
+                        return <li key={id} className="flex min-w-0 gap-2"><AncestorPortrait person={p} /><div className="min-w-0 flex-1"><button type="button" onClick={() => openPerson(id)} className="block w-full min-w-0 break-words rounded border border-border bg-card p-2 text-left text-sm hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold">
                           <span className="block font-semibold">{p.name}</span>
                           {life(p) && <span className="block text-xs text-muted-foreground">{life(p)}</span>}
                           {index > 0 && via.map(({ child, role }) => <span key={`${child}-${role}`} className="block text-xs text-muted-foreground">{role === "padre" ? "Padre de" : role === "madre" ? "Madre de" : "Progenitor de"} {d.byId.get(child)?.name}</span>)}

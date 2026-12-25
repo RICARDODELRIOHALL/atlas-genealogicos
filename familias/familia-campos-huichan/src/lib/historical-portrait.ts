@@ -1,3 +1,4 @@
+import type { Person } from "./genealogy/types";
 export interface HistoricalPortrait {
   url: string;
   alt: string;
@@ -24,4 +25,33 @@ const portraits: Readonly<Record<string, HistoricalPortrait>> = {
 };
 export function historicalPortrait(fsId?: string): HistoricalPortrait | undefined {
   return fsId && Object.hasOwn(portraits, fsId) ? portraits[fsId] : undefined;
+}
+
+
+// Retratos familiares identificados expresamente por Ricardo el 24/12/2026.
+// El identificador local y el nombre deben coincidir: una importación ajena
+// que reutilice un ID no debe recibir la foto de esta familia.
+const familyPortraits: Readonly<Record<string, { name: string; file: string; alt: string }>> = {
+  I1: { name: "Alejandro Campos Huichán", file: "alejandro", alt: "Alejandro Campos Huichán" },
+  I3: { name: "Maria Amalia Lorenza Huichan", file: "amalia", alt: "Amalia Huichán" },
+  I4: { name: "Hector Campos Huichan", file: "hector", alt: "Héctor Campos Huichán" },
+  I5: { name: "Mario Campos Huichan", file: "mario", alt: "Mario Campos Huichán" },
+  H04: { name: "Gregorio Campos Huichán", file: "gregorio", alt: "Gregorio Campos Huichán" },
+  H05: { name: "Víctor Campos Huichán", file: "victor", alt: "Víctor Campos Huichán" },
+  H06: { name: "Remedios Campos Huichán", file: "remedios", alt: "Remedios Campos Huichán" },
+  H07: { name: "Marcela Campos Huichán", file: "marcela", alt: "Marcela Campos Huichán" },
+};
+const normalizeName = (name: string) => name.normalize("NFD").replace(/\p{M}/gu, "").trim().replace(/\s+/g, " ").toLowerCase();
+
+export function personPortrait(p?: Pick<Person, "id" | "name" | "fsId">): HistoricalPortrait | undefined {
+  if (!p) return undefined;
+  const entry = Object.hasOwn(familyPortraits, p.id) ? familyPortraits[p.id] : undefined;
+  if (entry && normalizeName(entry.name) === normalizeName(p.name)) {
+    return {
+      url: `${import.meta.env.BASE_URL}portraits/familia-${entry.file}.jpg`,
+      alt: entry.alt,
+      caption: "Retrato aportado por la familia.",
+    };
+  }
+  return historicalPortrait(p.fsId);
 }

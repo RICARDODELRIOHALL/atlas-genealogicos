@@ -10,7 +10,7 @@ import { useState } from "react";
 import { PortraitPreview } from "@/components/atlas/PortraitPreview";
 import { ChildrenDropdown } from "./ChildrenDropdown";
 import { motherChildren } from "@/lib/genealogy/mother-children";
-import { historicalPortrait } from "@/lib/historical-portrait";
+import { personPortrait } from "@/lib/historical-portrait";
 
 type Actions = { showPair: (a: string, b: string, label: string) => void; anc: (id: string) => void; desc: (id: string) => void; toRoot: (id: string) => void; path: (a: string, b: string) => string[] | null; setRoot?: (id: string) => void; rootId?: string };
 
@@ -20,7 +20,7 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
   pathFrom: string | null; setPathFrom: (s: string | null) => void;
 }) {
   const p = d.byId.get(id)!;
-  const portrait = historicalPortrait(p.fsId);
+  const portrait = personPortrait(p);
   const [route, setRoute] = useState<string[] | null>(null);
   const PersonLink = ({ pid, extra }: { pid: string; extra?: string }) => (
     <button className="block text-left text-sm hover:text-gold" onClick={() => goTo(pid)}>

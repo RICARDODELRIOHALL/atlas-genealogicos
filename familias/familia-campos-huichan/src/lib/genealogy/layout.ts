@@ -1,5 +1,6 @@
 // @ts-nocheck -- strict indexed-access checks relaxed for genealogy graph code
 import type { Derived } from "./types";
+import { personPortrait } from "@/lib/historical-portrait";
 import { motherChildren } from "./mother-children";
 import { principalSiblingIds } from "./direct-ancestors";
 
@@ -38,7 +39,13 @@ export function computeLayout(d: Derived, root: string, maxGenerations = Infinit
   const expanded = new Set<string>();
   let seq = 0;
   const mk = (pid: string, depth: number, child: string | null, group: Appearance["group"]) => {
-    const size = personCardSize(d.byId.get(pid)?.name ?? "");
+    const person = d.byId.get(pid);
+    const size = personCardSize(person?.name ?? "");
+    if (personPortrait(person)) {
+      size.width = Math.min(CARD_W, size.width + 70);
+      const lines = Math.ceil((person?.name || "").length / Math.max(18, Math.floor((size.width - 96) / 11.2)));
+      size.height = Math.max(102, 43 + lines * 22, size.height);
+    }
     if (motherChildren(d, pid).length) size.height += 26;
     const a: Appearance = { key: `a${seq++}`, personId: pid, gen: depth + 1, depth, isRef: false, childKey: child, parentKeys: [], x: 0, y: 0, ...size, group };
     apps.set(a.key, a); (byPerson.get(pid) ?? byPerson.set(pid, []).get(pid)!).push(a); return a;
