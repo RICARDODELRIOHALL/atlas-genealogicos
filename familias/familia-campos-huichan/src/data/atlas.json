@@ -27,6 +27,12 @@
         "file": "Lista familiar",
         "kind": "Información facilitada por la familia",
         "note": "Lista de los once hermanos proporcionada para completar el grupo principal; no se añadieron fechas, identificadores ni datos personales adicionales."
+      },
+      {
+        "id": "aclaracion-familiar-2026-12-25",
+        "file": "Información familiar",
+        "kind": "Información facilitada por la familia",
+        "note": "El 25 de diciembre de 2026 se comunicaron José Huichán y María Mendoza de Huichán como padres de Altagracia. Pendiente de cotejo con el documento original; discrepa con la importación anterior."
       }
     ],
     "note": "Once hermanos principales y antepasados directos; nombres facilitados por la familia. Sin fechas ni identificadores personales adicionales para los nuevos hermanos.",
@@ -176,16 +182,106 @@
       "deathPlace": "Mexico City, Mexico",
       "marriage": "",
       "marriagePlace": "",
-      "notes": [],
-      "sources": [
-        "rm-campos-huichan"
+      "notes": [
+        "Rectificación familiar del 25/12/2026: José Huichán y María Mendoza de Huichán son los padres indicados por la familia. La importación anterior consignaba a Miguel Huichan (KNVP-DCW) y Agustina Meza (KNVP-DC4). Se conserva esa referencia, pendiente de cotejar el acta original; no se afirma verificación documental."
       ],
-      "originals": []
+      "sources": [
+        "rm-campos-huichan",
+        "aclaracion-familiar-2026-12-25"
+      ],
+      "originals": [
+        {
+          "source": "rm-campos-huichan",
+          "record": {
+            "tipo": "Filiación anterior conservada para cotejo",
+            "person": {
+              "id": "I7",
+              "fsId": "KNVP-DC7",
+              "name": "Maria Altagracia Eulogia Huichan",
+              "altNames": [],
+              "sex": "F",
+              "birth": "",
+              "death": "1965-09-26",
+              "baptism": "1894-01-22",
+              "burial": "",
+              "birthPlace": "Ciudad de México, México",
+              "deathPlace": "Mexico City, Mexico",
+              "marriage": "",
+              "marriagePlace": "",
+              "notes": [],
+              "sources": [
+                "rm-campos-huichan"
+              ],
+              "originals": []
+            },
+            "parents": [
+              {
+                "id": "I8",
+                "fsId": "KNVP-DC4",
+                "name": "Agustina Meza",
+                "altNames": [],
+                "sex": "F",
+                "birth": "",
+                "death": "",
+                "baptism": "",
+                "burial": "",
+                "birthPlace": "",
+                "deathPlace": "",
+                "marriage": "",
+                "marriagePlace": "",
+                "notes": [],
+                "sources": [
+                  "rm-campos-huichan"
+                ],
+                "originals": []
+              },
+              {
+                "id": "I11",
+                "fsId": "KNVP-DCW",
+                "name": "Miguel Huichan",
+                "altNames": [],
+                "sex": "M",
+                "birth": "",
+                "death": "",
+                "baptism": "",
+                "burial": "",
+                "birthPlace": "",
+                "deathPlace": "",
+                "marriage": "",
+                "marriagePlace": "",
+                "notes": [],
+                "sources": [
+                  "rm-campos-huichan"
+                ],
+                "originals": []
+              }
+            ],
+            "links": [
+              {
+                "child": "I7",
+                "parent": "I11",
+                "role": "padre",
+                "sources": [
+                  "rm-campos-huichan"
+                ]
+              },
+              {
+                "child": "I7",
+                "parent": "I8",
+                "role": "madre",
+                "sources": [
+                  "rm-campos-huichan"
+                ]
+              }
+            ]
+          }
+        }
+      ]
     },
     {
-      "id": "I8",
-      "fsId": "KNVP-DC4",
-      "name": "Agustina Meza",
+      "id": "F20261225-M",
+      "fsId": "",
+      "name": "María Mendoza de Huichán",
       "altNames": [],
       "sex": "F",
       "birth": "",
@@ -196,9 +292,11 @@
       "deathPlace": "",
       "marriage": "",
       "marriagePlace": "",
-      "notes": [],
+      "notes": [
+        "Nombre y parentesco comunicados por la familia; pendiente de corroboración documental."
+      ],
       "sources": [
-        "rm-campos-huichan"
+        "aclaracion-familiar-2026-12-25"
       ],
       "originals": []
     },
@@ -223,9 +321,9 @@
       "originals": []
     },
     {
-      "id": "I11",
-      "fsId": "KNVP-DCW",
-      "name": "Miguel Huichan",
+      "id": "F20261225-P",
+      "fsId": "",
+      "name": "José Huichán",
       "altNames": [],
       "sex": "M",
       "birth": "",
@@ -236,9 +334,11 @@
       "deathPlace": "",
       "marriage": "",
       "marriagePlace": "",
-      "notes": [],
+      "notes": [
+        "Nombre y parentesco comunicados por la familia; pendiente de corroboración documental."
+      ],
       "sources": [
-        "rm-campos-huichan"
+        "aclaracion-familiar-2026-12-25"
       ],
       "originals": []
     },
@@ -886,18 +986,18 @@
     },
     {
       "child": "I7",
-      "parent": "I11",
+      "parent": "F20261225-P",
       "role": "padre",
       "sources": [
-        "rm-campos-huichan"
+        "aclaracion-familiar-2026-12-25"
       ]
     },
     {
       "child": "I7",
-      "parent": "I8",
+      "parent": "F20261225-M",
       "role": "madre",
       "sources": [
-        "rm-campos-huichan"
+        "aclaracion-familiar-2026-12-25"
       ]
     },
     {
@@ -1234,5 +1334,16 @@
     }
   ],
   "pendingRefs": [],
-  "issues": []
+  "issues": [
+    {
+      "kind": "filiación por corroborar",
+      "msg": "Altagracia Huichán: la filiación comunicada por la familia difiere de la importación anterior. Consulte la observación y los registros originales de su ficha.",
+      "ids": [
+        "I7",
+        "F20261225-P",
+        "F20261225-M"
+      ],
+      "severity": "revisión"
+    }
+  ]
 }

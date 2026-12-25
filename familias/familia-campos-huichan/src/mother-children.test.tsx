@@ -15,7 +15,8 @@ it("keeps eleven siblings, adds collateral names only inside maternal lists and 
   expect(motherChildren(d, "I37")).toHaveLength(11);
   expect(motherChildren(d, "I2")).toHaveLength(0);
   expect(motherChildren(d, "I17").filter(x => x.personId)).toHaveLength(1);
-  expect([...d.byId.keys()].flatMap(id => motherChildren(d,id)).filter(x=>!x.personId)).toHaveLength(57);
+  expect([...d.byId.keys()].flatMap(id => motherChildren(d,id)).filter(x=>!x.personId)).toHaveLength(56); // El hijo registrado de Agustina Meza no se atribuye a María Mendoza.
+  expect(motherChildren(d,"F20261225-M").map(x=>x.personId)).toEqual(["I7"]);
 });
 
 it("renders a collapsed child list that opens and preserves linked person actions", () => {
