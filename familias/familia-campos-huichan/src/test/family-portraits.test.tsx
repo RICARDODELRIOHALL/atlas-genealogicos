@@ -8,15 +8,15 @@ import { computeLayout } from "@/lib/genealogy/layout";
 import { personPortrait } from "@/lib/historical-portrait";
 import { DirectAncestors } from "@/components/atlas/DirectAncestors";
 
-it("matches the eleven confirmed family portraits to the existing persons and their own thumbnails", () => {
+it("matches the twelve confirmed family portraits to the existing persons and their own thumbnails", () => {
   const d=derive(atlas as unknown as Dataset);
-  const pairs=[["I1","alejandro"],["I3","amalia"],["I4","hector"],["I5","mario"],["I6","antonio-wong"],["H01","ismael"],["H02","benjamin"],["H04","gregorio"],["H05","victor"],["H06","remedios"],["H07","marcela"]];
+  const pairs=[["I1","alejandro"],["I3","amalia"],["I4","hector"],["I5","mario"],["I6","antonio-wong"],["H01","ismael"],["H02","benjamin"],["H03","maria-de-la-luz"],["H04","gregorio"],["H05","victor"],["H06","remedios"],["H07","marcela"]];
   for(const [id, file] of pairs) {
     const p=d.byId.get(id!)!;
     expect(personPortrait(p)?.url).toContain("familia-"+file+".jpg");
     expect(personPortrait({...p, name:"Otro registro", fsId:""})).toBeUndefined();
   }
-  expect(personPortrait(d.byId.get("H03"))).toBeUndefined();
+  expect(personPortrait(d.byId.get("H08"))).toBeUndefined();
   const ds=atlas as unknown as Dataset;
   const layout=computeLayout(d,ds.meta.root,Infinity,ds.meta.rootColumnIds);
   for (const [id] of pairs) expect(layout.byPerson.get(id!)?.[0]?.height).toBeGreaterThanOrEqual(102);

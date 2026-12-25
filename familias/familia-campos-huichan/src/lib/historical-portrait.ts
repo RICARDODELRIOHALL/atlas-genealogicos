@@ -39,6 +39,7 @@ const familyPortraits: Readonly<Record<string, { name: string; file: string; alt
   I6: { name: "Antonio Wong", file: "antonio-wong", alt: "Antonio Wong" },
   H01: { name: "Ismael Campos Huichán", file: "ismael", alt: "Ismael Campos Huichán" },
   H02: { name: "Benjamín Campos Huichán", file: "benjamin", alt: "Benjamín Campos Huichán" },
+  H03: { name: "María de la Luz Campos Huichán", file: "maria-de-la-luz", alt: "María de la Luz Campos Huichán" },
   H04: { name: "Gregorio Campos Huichán", file: "gregorio", alt: "Gregorio Campos Huichán" },
   H05: { name: "Víctor Campos Huichán", file: "victor", alt: "Víctor Campos Huichán" },
   H06: { name: "Remedios Campos Huichán", file: "remedios", alt: "Remedios Campos Huichán" },
