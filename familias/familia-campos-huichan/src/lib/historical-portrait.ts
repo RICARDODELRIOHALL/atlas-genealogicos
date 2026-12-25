@@ -33,6 +33,7 @@ export function historicalPortrait(fsId?: string): HistoricalPortrait | undefine
 // que reutilice un ID no debe recibir la foto de esta familia.
 const familyPortraits: Readonly<Record<string, { name: string; file: string; alt: string }>> = {
   I1: { name: "Alejandro Campos Huichán", file: "alejandro", alt: "Alejandro Campos Huichán" },
+  I2: { name: "Andres Campos Arrazola", file: "andres", alt: "Andrés Campos Arrazola" },
   I3: { name: "Maria Amalia Lorenza Huichan", file: "amalia", alt: "Amalia Huichán" },
   I4: { name: "Hector Campos Huichan", file: "hector", alt: "Héctor Campos Huichán" },
   I5: { name: "Mario Campos Huichan", file: "mario", alt: "Mario Campos Huichán" },
