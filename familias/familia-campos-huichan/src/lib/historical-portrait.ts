@@ -44,6 +44,7 @@ const familyPortraits: Readonly<Record<string, { name: string; file: string; alt
   H05: { name: "Víctor Campos Huichán", file: "victor", alt: "Víctor Campos Huichán" },
   H06: { name: "Remedios Campos Huichán", file: "remedios", alt: "Remedios Campos Huichán" },
   H07: { name: "Marcela Campos Huichán", file: "marcela", alt: "Marcela Campos Huichán" },
+  H08: { name: "María de los Ángeles Campos Huichán", file: "maria-de-los-angeles", alt: "María de los Ángeles Campos Huichán" },
 };
 const normalizeName = (name: string) => name.normalize("NFD").replace(/\p{M}/gu, "").trim().replace(/\s+/g, " ").toLowerCase();
 
