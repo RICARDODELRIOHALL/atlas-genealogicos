@@ -1,4 +1,5 @@
 import extraChildren from "@/data/maternal-children.json";
+import { principalGroupIds } from "./direct-ancestors";
 import type { Derived } from "./types";
 
 export type ChildEntry = { key: string; name: string; personId?: string };
@@ -13,6 +14,11 @@ export function motherChildren(d: Derived, id: string): ChildEntry[] {
   );
   const onAncestorPath = childIds.some(child => levels.some(g => d.generation.get(child)?.includes(g - 1)));
   if (!onAncestorPath) return [];
+  const principal = childIds.map(child => principalGroupIds(d, child)).find(group => group.length > 1);
+  if (principal) {
+    const ranks = new Map(principal.map((child, index) => [child, index]));
+    childIds.sort((a, b) => (ranks.get(a) ?? 9999) - (ranks.get(b) ?? 9999));
+  }
   const seen = new Set<string>();
   const direct: ChildEntry[] = childIds.flatMap(child => {
     const p = d.byId.get(child);

@@ -38,3 +38,18 @@ export function principalSiblingIds(d: Pick<Derived, "byId" | "parents">, root: 
     return theirs.size === parents.size && [...parents].every(parent => theirs.has(parent));
   });
 }
+
+// Order confirmed by Ricardo on 2026-12-24. These four identities already
+// exist in the published tree. Never infer a new sibling or alter parent links.
+const amayaOrder = ["PXXX-X32", "PXXX-6MR", "PX7L-M8G", "PXXX-27V"] as const;
+export function principalGroupIds(d: Pick<Derived, "byId" | "parents">, root: string, designated: readonly string[] = []) {
+  if (amayaOrder.some(fsId => fsId === d.byId.get(root)?.fsId)) {
+    const ids = amayaOrder.flatMap(fsId => {
+      const person = [...d.byId.values()].find(p => p.fsId === fsId);
+      return person ? [person.id] : [];
+    });
+    const siblings = new Set(principalSiblingIds(d, root, ids));
+    return ids.filter(id => id === root || siblings.has(id));
+  }
+  return [root, ...principalSiblingIds(d, root, designated)];
+}

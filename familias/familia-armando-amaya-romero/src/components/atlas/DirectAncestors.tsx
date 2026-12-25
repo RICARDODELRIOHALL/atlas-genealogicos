@@ -5,7 +5,7 @@ import { historicalPortrait } from "@/lib/historical-portrait";
 import { useMemo } from "react";
 import { FAMILY_TREE_HEADING } from "@/lib/app-config";
 import type { Derived } from "@/lib/genealogy/types";
-import { ancestorSides, directAncestorRows, principalSiblingIds } from "@/lib/genealogy/direct-ancestors";
+import { ancestorSides, directAncestorRows, principalGroupIds } from "@/lib/genealogy/direct-ancestors";
 import { life } from "@/lib/genealogy/exporters";
 
 const sides = {
@@ -18,29 +18,23 @@ export function DirectAncestors({ d, root, designated, openPerson }: { d: Derive
   const rows = useMemo(() => directAncestorRows(d, root), [d, root]);
   const person = d.byId.get(root);
   if (!person) return null;
-  const peers = principalSiblingIds(d, root, designated).map(id => d.byId.get(id)!);
+  const group = principalGroupIds(d, root, designated).map(id => d.byId.get(id)!);
   return (
     <main aria-labelledby="atlas-ancestor-title" className="min-h-0 flex-1 overflow-y-auto px-3 pb-10 sm:px-6">
       <div className="mx-auto max-w-5xl py-3 sm:py-6">
         <h1 id="atlas-ancestor-title" className="break-words font-serif text-2xl font-semibold text-gold sm:text-4xl">{FAMILY_TREE_HEADING}</h1>
         <p className="mt-2 text-sm text-muted-foreground">Antepasados directos, de padres a tatarabuelos. Toca un nombre para abrir su ficha.</p>
-        <section aria-label={peers.length ? "Grupo principal" : "Persona principal"} className="mt-4 rounded-xl border border-gold/60 bg-card p-3 sm:p-5">
-          <button type="button" onClick={() => openPerson(root)} className="block w-full rounded-md border border-gold/50 bg-gold/10 p-3 text-left hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold sm:p-4">
-            <span className="block text-xs font-semibold uppercase tracking-wide text-gold">Persona principal</span>
-            <span className="block break-words font-serif text-xl font-semibold sm:text-2xl">{person.name}</span>
-            {life(person) && <span className="block text-sm text-muted-foreground">{life(person)}</span>}
-          </button>
-          {!!peers.length && <>
-            <h2 className="mb-2 mt-4 text-sm font-semibold text-gold">Hermanos del grupo principal</h2>
-            <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-              {peers.map(p => <li key={p.id} className="min-w-0">
-                <button type="button" onClick={() => openPerson(p.id)} className="block h-full w-full break-words rounded-md border border-gold/40 bg-gold/5 p-3 text-left hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold">
-                  <span className="block font-serif text-lg font-semibold">{p.name}</span>
-                  {life(p) && <span className="block text-sm text-muted-foreground">{life(p)}</span>}
-                </button>
-              </li>)}
-            </ul>
-          </>}
+        <section aria-label={group.length > 1 ? "Grupo principal" : "Persona principal"} className="mt-4 rounded-xl border border-gold/60 bg-card p-3 sm:p-5">
+          <h2 className="mb-2 text-sm font-semibold text-gold">{group.length > 1 ? "Hermanos del grupo principal (de mayor a menor)" : "Persona principal"}</h2>
+          <ol className="grid gap-2 sm:grid-cols-2">
+            {group.map((p, index) => <li key={p.id} className="min-w-0">
+              <button type="button" onClick={() => openPerson(p.id)} className="block h-full w-full break-words rounded-md border border-gold/50 bg-gold/10 p-3 text-left hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold sm:p-4">
+                {group.length > 1 && <span className="block text-xs font-semibold text-gold">{index + 1}{p.id === root ? " · Persona de referencia" : ""}</span>}
+                <span className="block font-serif text-xl font-semibold sm:text-2xl">{p.name}</span>
+                {life(p) && <span className="block text-sm text-muted-foreground">{life(p)}</span>}
+              </button>
+            </li>)}
+          </ol>
         </section>
         {rows.map(({ label, groups }, index) => (
           <section key={label} aria-labelledby={`atlas-anc-${index}`} className="mt-6 border-t border-border pt-3">

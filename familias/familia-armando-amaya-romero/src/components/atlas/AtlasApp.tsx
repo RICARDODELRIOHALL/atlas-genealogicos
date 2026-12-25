@@ -17,7 +17,7 @@ import { Toolbar } from "./Toolbar";
 import { DirectAncestors } from "./DirectAncestors";
 import { RootGraphSign } from "./RootGraphSign";
 import { motherChildren } from "@/lib/genealogy/mother-children";
-import { principalSiblingIds } from "@/lib/genealogy/direct-ancestors";
+import { principalGroupIds } from "@/lib/genealogy/direct-ancestors";
 
 const PALETTE = ["var(--branch-1)", "var(--branch-2)", "var(--branch-3)", "var(--branch-4)"];
 type Mode = { kind: "none" } | { kind: "anc" | "desc" | "root" | "path"; ids: string[]; label: string } | { kind: "pair"; ids: string[]; keys: string[]; edges: string[]; label: string };
@@ -185,7 +185,7 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
   const designated = ds.meta.rootColumnIds ?? ds.meta.siblings;
   const groupCards = useMemo(() => {
     if (!expanded) return [];
-    return [ds.meta.root, ...principalSiblingIds(d, ds.meta.root, designated)].flatMap(id => {
+    return principalGroupIds(d, ds.meta.root, designated).flatMap(id => {
       const card = layout.byPerson.get(id)?.find(a => a.depth === 0 && !a.isRef);
       return card ? [card] : [];
     });

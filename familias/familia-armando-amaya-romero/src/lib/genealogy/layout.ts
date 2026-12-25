@@ -1,4 +1,5 @@
 // @ts-nocheck -- strict indexed-access checks relaxed for genealogy graph code
+import { principalGroupIds } from "./direct-ancestors";
 import { motherChildren } from "./mother-children";
 import type { Derived } from "./types";
 import { historicalPortrait } from "@/lib/historical-portrait";
@@ -113,11 +114,17 @@ export function computeLayout(d: Derived, root: string, maxGenerations = Infinit
   const rootAppearance = byPerson.get(root)?.[0];
   const rootParentIds = (d.parents.get(root) ?? []).map((link) => link.parent).sort();
   if (rootAppearance && rootParentIds.length) {
+    const configuredOrder = principalGroupIds(d, root);
+    const ranks = new Map(configuredOrder.map((id, i) => [id, i]));
     const peers = [...d.byId.values()].filter((person) => {
       if (person.id === root) return true;
       const parentIds = (d.parents.get(person.id) ?? []).map((link) => link.parent).sort();
       return parentIds.length === rootParentIds.length && parentIds.every((id, index) => id === rootParentIds[index]);
     }).sort((a, b) => {
+      if (configuredOrder.length > 1) {
+        const order = (ranks.get(a.id) ?? 9999) - (ranks.get(b.id) ?? 9999);
+        if (order) return order;
+      }
       const dateOrder = (a.birth || "9999").localeCompare(b.birth || "9999");
       return dateOrder || a.name.localeCompare(b.name, "es");
     });
