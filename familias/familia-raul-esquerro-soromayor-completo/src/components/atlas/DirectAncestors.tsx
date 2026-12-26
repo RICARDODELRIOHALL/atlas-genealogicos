@@ -3,6 +3,7 @@ import { motherChildren } from "@/lib/genealogy/mother-children";
 import { PortraitPreview } from "./PortraitPreview";
 import { historicalPortrait } from "@/lib/historical-portrait";
 import { useMemo } from "react";
+import { AncestorReferenceGallery } from "./AncestorReferenceGallery";
 import { FAMILY_TREE_HEADING } from "@/lib/app-config";
 import type { Derived } from "@/lib/genealogy/types";
 import { ancestorSides, directAncestorRows, principalSiblingIds } from "@/lib/genealogy/direct-ancestors";
@@ -24,6 +25,7 @@ export function DirectAncestors({ d, root, designated, openPerson }: { d: Derive
       <div className="mx-auto max-w-5xl py-3 sm:py-6">
         <h1 id="atlas-ancestor-title" className="break-words font-serif text-2xl font-semibold text-gold sm:text-4xl">{FAMILY_TREE_HEADING}</h1>
         <p className="mt-2 text-sm text-muted-foreground">Antepasados directos, de padres a tatarabuelos. Toca un nombre para abrir su ficha.</p>
+        <AncestorReferenceGallery d={d} root={root} designated={designated} openPerson={openPerson} />
         <section aria-label={peers.length ? "Grupo principal" : "Persona principal"} className="mt-4 rounded-xl border border-gold/60 bg-card p-3 sm:p-5">
           <button type="button" onClick={() => openPerson(root)} className="block w-full rounded-md border border-gold/50 bg-gold/10 p-3 text-left hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold sm:p-4">
             <span className="block text-xs font-semibold uppercase tracking-wide text-gold">Persona principal</span>
