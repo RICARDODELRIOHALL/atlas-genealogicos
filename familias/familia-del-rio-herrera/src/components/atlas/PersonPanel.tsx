@@ -20,7 +20,7 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
   pathFrom: string | null; setPathFrom: (s: string | null) => void;
 }) {
   const p = d.byId.get(id)!;
-  const portrait = historicalPortrait(p.fsId);
+  const portrait = historicalPortrait(p.fsId || p.id);
   const [route, setRoute] = useState<string[] | null>(null);
   const PersonLink = ({ pid, extra }: { pid: string; extra?: string }) => (
     <button className="block text-left text-sm hover:text-gold" onClick={() => goTo(pid)}>

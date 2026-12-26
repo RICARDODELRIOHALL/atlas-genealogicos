@@ -55,7 +55,7 @@ export function DirectAncestors({ d, root, designated, openPerson }: { d: Derive
                     {group.size ? <ul className="grid gap-1.5 sm:grid-cols-2">
                       {[...group.values()].map(({ id, via }) => {
                         const p = d.byId.get(id)!;
-                        const portrait = historicalPortrait(p.fsId);
+                        const portrait = historicalPortrait(p.fsId || p.id);
                         return <li key={id} className="flex min-w-0 rounded border border-border bg-card">
                           {portrait && <PortraitPreview portrait={portrait} width={44} height={56} className="ml-2 mt-2 h-14 w-11 shrink-0 self-start rounded border border-border" />}
                           <div className="min-w-0 flex-1"><button type="button" onClick={() => openPerson(id)} className="block w-full min-w-0 break-words rounded p-2 text-left text-sm hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold">
