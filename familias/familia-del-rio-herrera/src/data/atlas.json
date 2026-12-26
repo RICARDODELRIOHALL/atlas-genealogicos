@@ -81,23 +81,36 @@
         "file": "DEL RIO HERRERA.rmtree",
         "kind": "RootsMagic",
         "note": "Rama materna; filiación explícita en tablas de familias e hijos"
+      },
+      {
+        "id": "Ricardo Del Río Hall · información familiar, 26 dic 2026",
+        "file": "Información familiar de Ricardo",
+        "kind": "Declaración familiar",
+        "note": "Nombres y orden de los cuatro hermanos confirmados; sin fechas ni identificadores inventados."
       }
     ],
     "note": "Rama paterna: copia de Del Río Hall e167a4d desde Sergio Del Rio Huidobro; rama materna: RootsMagic. Identidades de coincidencia por ID de FamilySearch. Las fuentes no equivalen a una comprobación documental independiente.",
     "appliedUpdates": [
       "Rama paterna preservada Del Río Hall e167a4d",
-      "Rama materna RootsMagic"
+      "Rama materna RootsMagic",
+      "Del Río Herrera: cuatro protagonistas en orden confirmado 2026-12-26"
     ],
     "generationAudit": {
       "mode": "componente parental conectado a la persona central",
       "root": "RH1",
-      "totalPersons": 1182,
-      "includedPersons": 1182,
+      "totalPersons": 1185,
+      "includedPersons": 1185,
       "excludedPersons": 0,
-      "totalRelationships": 2268,
-      "includedRelationships": 2268,
+      "totalRelationships": 2274,
+      "includedRelationships": 2274,
       "excludedRelationships": 0
-    }
+    },
+    "rootColumnIds": [
+      "RH-SERGIO",
+      "RH1",
+      "RH-JORGE",
+      "RH-ANTONIO"
+    ]
   },
   "persons": [
     {
@@ -43695,7 +43708,7 @@
     {
       "id": "RH1",
       "fsId": "PVQG-G11",
-      "name": "Salvador del Rio Herrera",
+      "name": "Salvador Del Río Herrera",
       "altNames": [],
       "sex": "M",
       "birth": "1 JAN 1956",
@@ -99143,6 +99156,99 @@
       ],
       "verification": "familysearch",
       "marriagePlace": ""
+    },
+    {
+      "id": "RH-SERGIO",
+      "fsId": "",
+      "name": "Sergio Del Río Herrera",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "marriage": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriagePlace": "",
+      "notes": [
+        "Hermano indicado por Ricardo Del Río Hall; fechas e identificador FamilySearch no proporcionados."
+      ],
+      "sources": [
+        "Ricardo Del Río Hall · información familiar, 26 dic 2026"
+      ],
+      "originals": [
+        {
+          "source": "Ricardo Del Río Hall · información familiar, 26 dic 2026",
+          "record": {
+            "nombre": "Sergio Del Río Herrera",
+            "parentesco": "hermano de Salvador Del Río Herrera",
+            "orden": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "RH-JORGE",
+      "fsId": "",
+      "name": "Jorge Del Río Herrera",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "marriage": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriagePlace": "",
+      "notes": [
+        "Hermano indicado por Ricardo Del Río Hall; fechas e identificador FamilySearch no proporcionados."
+      ],
+      "sources": [
+        "Ricardo Del Río Hall · información familiar, 26 dic 2026"
+      ],
+      "originals": [
+        {
+          "source": "Ricardo Del Río Hall · información familiar, 26 dic 2026",
+          "record": {
+            "nombre": "Jorge Del Río Herrera",
+            "parentesco": "hermano de Salvador Del Río Herrera",
+            "orden": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "RH-ANTONIO",
+      "fsId": "",
+      "name": "Antonio Del Río Herrera",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "marriage": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriagePlace": "",
+      "notes": [
+        "Hermano indicado por Ricardo Del Río Hall; fechas e identificador FamilySearch no proporcionados."
+      ],
+      "sources": [
+        "Ricardo Del Río Hall · información familiar, 26 dic 2026"
+      ],
+      "originals": [
+        {
+          "source": "Ricardo Del Río Hall · información familiar, 26 dic 2026",
+          "record": {
+            "nombre": "Antonio Del Río Herrera",
+            "parentesco": "hermano de Salvador Del Río Herrera",
+            "orden": 4
+          }
+        }
+      ]
     }
   ],
   "links": [
@@ -113499,6 +113605,54 @@
       "sources": [
         "RootsMagic:DEL RIO HERRERA.rmtree",
         "RM-F1695"
+      ]
+    },
+    {
+      "child": "RH-SERGIO",
+      "parent": "I18",
+      "role": "padre",
+      "sources": [
+        "Ricardo Del Río Hall · información familiar, 26 dic 2026"
+      ]
+    },
+    {
+      "child": "RH-SERGIO",
+      "parent": "RH2",
+      "role": "madre",
+      "sources": [
+        "Ricardo Del Río Hall · información familiar, 26 dic 2026"
+      ]
+    },
+    {
+      "child": "RH-JORGE",
+      "parent": "I18",
+      "role": "padre",
+      "sources": [
+        "Ricardo Del Río Hall · información familiar, 26 dic 2026"
+      ]
+    },
+    {
+      "child": "RH-JORGE",
+      "parent": "RH2",
+      "role": "madre",
+      "sources": [
+        "Ricardo Del Río Hall · información familiar, 26 dic 2026"
+      ]
+    },
+    {
+      "child": "RH-ANTONIO",
+      "parent": "I18",
+      "role": "padre",
+      "sources": [
+        "Ricardo Del Río Hall · información familiar, 26 dic 2026"
+      ]
+    },
+    {
+      "child": "RH-ANTONIO",
+      "parent": "RH2",
+      "role": "madre",
+      "sources": [
+        "Ricardo Del Río Hall · información familiar, 26 dic 2026"
       ]
     }
   ],
@@ -129386,7 +129540,10 @@
       "a": "I18",
       "b": "RH2",
       "children": [
+        "RH-SERGIO",
         "RH1",
+        "RH-JORGE",
+        "RH-ANTONIO",
         "RH4",
         "RH5"
       ],

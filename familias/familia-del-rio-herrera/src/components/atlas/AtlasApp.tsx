@@ -9,6 +9,7 @@ import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/compone
 import { derive, ancestorsOf, descendantsOf, findPath } from "@/lib/genealogy/derive";
 import { computeLayout, CARD_H, CARD_W } from "@/lib/genealogy/layout";
 import { loadDataset, saveDataset, seedDataset } from "@/lib/genealogy/store";
+import { applyHerreraGroupUpdate } from "@/lib/genealogy/herrera-update";
 import type { Dataset } from "@/lib/genealogy/types";
 import { APP_CONFIG } from "@/lib/app-config";
 import { nodeTypes, BRANCH_LABEL_W, BRANCH_LABEL_H, GEN_LABEL_H, type PersonNodeData } from "./nodes";
@@ -17,7 +18,7 @@ import { Toolbar } from "./Toolbar";
 import { DirectAncestors } from "./DirectAncestors";
 import { RootGraphSign } from "./RootGraphSign";
 import { motherChildren } from "@/lib/genealogy/mother-children";
-import { principalSiblingIds } from "@/lib/genealogy/direct-ancestors";
+import { principalGroupIds } from "@/lib/genealogy/direct-ancestors";
 
 const PALETTE = ["var(--branch-1)", "var(--branch-2)", "var(--branch-3)", "var(--branch-4)"];
 type Mode = { kind: "none" } | { kind: "anc" | "desc" | "root" | "path"; ids: string[]; label: string } | { kind: "pair"; ids: string[]; keys: string[]; edges: string[]; label: string };
@@ -31,6 +32,10 @@ export default function AtlasApp() {
       try {
         let d = await loadDataset();
         if (!d) { d = await seedDataset(); await saveDataset(d); }
+        else if (d.meta.root === "RH1" && !d.meta.appliedUpdates?.includes("Del Río Herrera: cuatro protagonistas en orden confirmado 2026-12-26")) {
+          const merged = applyHerreraGroupUpdate(d, await seedDataset());
+          if (merged !== d) { d = merged; await saveDataset(d); }
+        }
         setDs(d);
       } catch (e) { setErr(String(e)); }
     })();
@@ -155,7 +160,7 @@ function Atlas({ ds, setDs }: { ds: Dataset; setDs: (d: Dataset) => Promise<void
   const shellRef = useRef<HTMLDivElement>(null);
   const groupCards = useMemo(() => {
     if (!expanded) return [];
-    return [ds.meta.root, ...principalSiblingIds(d, ds.meta.root, designated)].flatMap(id => {
+    return principalGroupIds(d, ds.meta.root, designated).flatMap(id => {
       const card = layout.byPerson.get(id)?.find(a => a.depth === 0 && !a.isRef);
       return card ? [card] : [];
     });

@@ -38,3 +38,10 @@ export function principalSiblingIds(d: Pick<Derived, "byId" | "parents">, root: 
     return theirs.size === parents.size && [...parents].every(parent => theirs.has(parent));
   });
 }
+
+// The explicit list may place the reference after an older sibling.
+export function principalGroupIds(d: Pick<Derived, "byId" | "parents">, root: string, designated: readonly string[] = []) {
+  const allowed = new Set([root, ...principalSiblingIds(d, root, designated)]);
+  if (!designated.includes(root)) return [...allowed];
+  return [...new Set(designated)].filter(id => allowed.has(id));
+}

@@ -1,7 +1,7 @@
 // @ts-nocheck -- strict indexed-access checks relaxed for genealogy graph code
 import type { Derived } from "./types";
 import { motherChildren } from "./mother-children";
-import { principalSiblingIds } from "./direct-ancestors";
+import { principalGroupIds, principalSiblingIds } from "./direct-ancestors";
 
 export const CARD_W = 440, CARD_H = 66, COL_W = 510;
 const TIGHT = 6, GAP = 18;
@@ -100,7 +100,8 @@ export function computeLayout(d: Derived, root: string, maxGenerations = Infinit
   const reference = roots[0];
   const siblings = reference ? principalSiblingIds(d, root, designated).map(id => mk(id, 0, null, "main")) : [];
   if (siblings.length) {
-    const principals = [reference, ...siblings];
+    const byId = new Map([reference, ...siblings].map(a => [a.personId, a]));
+    const principals = principalGroupIds(d, root, designated).flatMap(id => byId.has(id) ? [byId.get(id)!] : []);
     const width = Math.max(...principals.map(a => a.width));
     const height = Math.max(...principals.map(a => a.height));
     principals.forEach((a, index) => {
