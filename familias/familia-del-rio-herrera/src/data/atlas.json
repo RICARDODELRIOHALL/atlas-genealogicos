@@ -87,13 +87,20 @@
         "file": "Información familiar de Ricardo",
         "kind": "Declaración familiar",
         "note": "Nombres y orden de los cuatro hermanos confirmados; sin fechas ni identificadores inventados."
+      },
+      {
+        "id": "Ricardo Del Río Hall · corrección fecha de nacimiento, 26 dic 2026",
+        "file": "Información familiar de Ricardo",
+        "kind": "Declaración familiar",
+        "note": "Corrección del día y mes; año 1956 conservado."
       }
     ],
     "note": "Rama paterna: copia de Del Río Hall e167a4d desde Sergio Del Rio Huidobro; rama materna: RootsMagic. Identidades de coincidencia por ID de FamilySearch. Las fuentes no equivalen a una comprobación documental independiente.",
     "appliedUpdates": [
       "Rama paterna preservada Del Río Hall e167a4d",
       "Rama materna RootsMagic",
-      "Del Río Herrera: cuatro protagonistas en orden confirmado 2026-12-26"
+      "Del Río Herrera: cuatro protagonistas en orden confirmado 2026-12-26",
+      "Del Río Herrera: nacimiento de Salvador corregido 2026-12-26"
     ],
     "generationAudit": {
       "mode": "componente parental conectado a la persona central",
@@ -43711,16 +43718,19 @@
       "name": "Salvador Del Río Herrera",
       "altNames": [],
       "sex": "M",
-      "birth": "1 JAN 1956",
+      "birth": "18 JUN 1956",
       "death": "",
       "marriage": "",
       "baptism": "",
       "burial": "",
       "birthPlace": "Tampico, Tamaulipas, México",
       "deathPlace": "",
-      "notes": [],
+      "notes": [
+        "Fecha de nacimiento corregida por información familiar: 18 de junio de 1956. El registro original de RootsMagic se conserva."
+      ],
       "sources": [
-        "RootsMagic:DEL RIO HERRERA.rmtree"
+        "RootsMagic:DEL RIO HERRERA.rmtree",
+        "Ricardo Del Río Hall · corrección fecha de nacimiento, 26 dic 2026"
       ],
       "originals": [
         {

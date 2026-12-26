@@ -9,7 +9,7 @@ import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/compone
 import { derive, ancestorsOf, descendantsOf, findPath } from "@/lib/genealogy/derive";
 import { computeLayout, CARD_H, CARD_W } from "@/lib/genealogy/layout";
 import { loadDataset, saveDataset, seedDataset } from "@/lib/genealogy/store";
-import { applyHerreraGroupUpdate } from "@/lib/genealogy/herrera-update";
+import { applyHerreraGroupUpdate, applyHerreraBirthUpdate } from "@/lib/genealogy/herrera-update";
 import type { Dataset } from "@/lib/genealogy/types";
 import { APP_CONFIG } from "@/lib/app-config";
 import { nodeTypes, BRANCH_LABEL_W, BRANCH_LABEL_H, GEN_LABEL_H, type PersonNodeData } from "./nodes";
@@ -32,8 +32,9 @@ export default function AtlasApp() {
       try {
         let d = await loadDataset();
         if (!d) { d = await seedDataset(); await saveDataset(d); }
-        else if (d.meta.root === "RH1" && !d.meta.appliedUpdates?.includes("Del Río Herrera: cuatro protagonistas en orden confirmado 2026-12-26")) {
-          const merged = applyHerreraGroupUpdate(d, await seedDataset());
+        else if (d.meta.root === "RH1" && (!d.meta.appliedUpdates?.includes("Del Río Herrera: cuatro protagonistas en orden confirmado 2026-12-26") || !d.meta.appliedUpdates?.includes("Del Río Herrera: nacimiento de Salvador corregido 2026-12-26"))) {
+          const seed = await seedDataset();
+          const merged = applyHerreraBirthUpdate(applyHerreraGroupUpdate(d, seed), seed);
           if (merged !== d) { d = merged; await saveDataset(d); }
         }
         setDs(d);

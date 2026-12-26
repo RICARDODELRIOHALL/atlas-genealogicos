@@ -3,7 +3,7 @@ import atlas from "./data/atlas.json";
 import { derive } from "./lib/genealogy/derive";
 import { computeLayout } from "./lib/genealogy/layout";
 import { principalGroupIds } from "./lib/genealogy/direct-ancestors";
-import { applyHerreraGroupUpdate } from "./lib/genealogy/herrera-update";
+import { applyHerreraGroupUpdate, applyHerreraBirthUpdate } from "./lib/genealogy/herrera-update";
 import type { Dataset } from "./lib/genealogy/types";
 const seed = atlas as unknown as Dataset;
 const order = ["RH-SERGIO", "RH1", "RH-JORGE", "RH-ANTONIO"];
@@ -36,4 +36,14 @@ describe("Hermanos Del Río Herrera", () => {
    expect(applyHerreraGroupUpdate(updated,seed)).toBe(updated);
    expect(old.persons.length).toBe(seed.persons.length-3);
  });
+});
+
+it("updates only Salvador's previously recorded date and preserves his original record", () => {
+  const old = structuredClone(seed);
+  old.persons.find(p=>p.id==="RH1")!.birth="1 JAN 1956";
+  old.meta.appliedUpdates=(old.meta.appliedUpdates??[]).filter(x=>!x.includes("nacimiento de Salvador corregido"));
+  const result=applyHerreraBirthUpdate(old,seed);
+  expect(result.persons.find(p=>p.id==="RH1")?.birth).toBe("18 JUN 1956");
+  expect(result.persons.find(p=>p.id==="RH1")?.originals).toEqual(old.persons.find(p=>p.id==="RH1")?.originals);
+  expect(applyHerreraBirthUpdate(result,seed)).toBe(result);
 });

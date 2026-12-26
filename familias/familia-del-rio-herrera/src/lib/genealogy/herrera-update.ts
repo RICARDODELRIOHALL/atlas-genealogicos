@@ -25,3 +25,22 @@ export function applyHerreraGroupUpdate(local: Dataset, seed: Dataset): Dataset 
   out.meta.appliedUpdates = [...(out.meta.appliedUpdates ?? []),marker];
   return out;
 }
+
+const birthMarker = "Del Río Herrera: nacimiento de Salvador corregido 2026-12-26";
+export function applyHerreraBirthUpdate(local: Dataset, seed: Dataset): Dataset {
+  if (local.meta.root !== "RH1" || local.meta.appliedUpdates?.includes(birthMarker)) return local;
+  const original = local.persons.find(p => p.id === "RH1" && p.fsId === "PVQG-G11");
+  const correction = seed.persons.find(p => p.id === "RH1" && p.fsId === "PVQG-G11");
+  if (!original || !correction || correction.birth !== "18 JUN 1956" || !["1 JAN 1956","18 JUN 1956"].includes(original.birth)) return local;
+  const out = structuredClone(local);
+  const person = out.persons.find(p => p.id === "RH1")!;
+  person.birth = correction.birth;
+  const source = seed.meta.sources.find(s => s.id.includes("corrección fecha de nacimiento, 26 dic 2026"));
+  if (source) {
+    if (!person.sources.includes(source.id)) person.sources.push(source.id);
+    if (!out.meta.sources.some(s => s.id === source.id)) out.meta.sources.push(source);
+  }
+  for (const note of correction.notes.filter(n => n.includes("Fecha de nacimiento corregida"))) if (!person.notes.includes(note)) person.notes.push(note);
+  out.meta.appliedUpdates = [...(out.meta.appliedUpdates ?? []),birthMarker];
+  return out;
+}
