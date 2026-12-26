@@ -1,6 +1,6 @@
-# Árbol Genealógico Armando Amaya Romero
+# Árbol genealógico de la familia Amaya Romero
 
-Aplicación independiente para la familia Armando Amaya Romero. Los datos de inicio están incluidos en esta compilación.
+Aplicación independiente para la familia Amaya Romero. Los datos de inicio están incluidos en esta compilación.
 
 ## Privacidad
 
