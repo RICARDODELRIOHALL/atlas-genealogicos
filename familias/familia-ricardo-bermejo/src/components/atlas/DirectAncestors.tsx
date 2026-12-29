@@ -1,3 +1,5 @@
+import { FamousRelatives } from "./FamousRelatives";
+import famousCatalog from "@/data/famous-relatives.json";
 import { PortraitPreview } from "./PortraitPreview";
 import { historicalPortrait } from "@/lib/historical-portrait";
 import { useMemo } from "react";
@@ -74,6 +76,7 @@ export function DirectAncestors({ d, root, designated, openPerson }: { d: Derive
           </section>
         ))}
         <AncestorReferenceGallery d={d} root={root} designated={designated} openPerson={openPerson} />
+        <FamousRelatives rootId={root} catalog={famousCatalog} />
       </div>
     </main>
   );

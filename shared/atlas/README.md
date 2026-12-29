@@ -18,3 +18,5 @@ La fuente central de la ampliación de retratos es `shared/atlas/PortraitPreview
 4. Si la actualización debe llegar a la plantilla maestra vacía, sincroniza explícitamente esa carpeta con `node scripts/sync-shared.mjs --write <directorio-de-la-plantilla>`. El comando solo reemplaza el componente de ampliación; no toca datos ni fotos.
 
 Una foto, un crédito o un cambio propio de una familia se modifica solo en esa aplicación. No uses la sincronización para copiar datos. Del Río Hall es un repositorio independiente y no cambia como parte de una publicación central.
+
+FamousRelatives.tsx también se sincroniza con --write / --check. Los catálogos src/data/famous-relatives.json son propios de cada familia y no forman parte de la sincronización.
