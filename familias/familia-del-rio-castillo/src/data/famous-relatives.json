@@ -1,6 +1,68 @@
 {
-  "referenceRootId": "",
-  "referenceName": "",
-  "asOf": "",
-  "matches": []
+  "referenceRootId": "GQ89-7KB",
+  "referenceName": "Jaime José del Río Castillo",
+  "asOf": "29/12/2026",
+  "matches": [
+    {
+      "name": "Guillermo González Camarena",
+      "relation": "Primo undécimo de su bisabuela",
+      "role": "Inventor de la televisión a color",
+      "category": "Inventores y científicos",
+      "portrait": {
+        "src": "portraits/famoso-camarena.jpg",
+        "credit": "JORGE TERRE OLIVA · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ing._Guillermo_Gonz%C3%A1lez_Camarena.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "name": "Ramón Valdés",
+      "relation": "Primo noveno de su bisabuelo",
+      "role": "Actor mexicano, conocido como Don Ramón",
+      "category": "Artistas",
+      "portrait": {
+        "src": "portraits/famoso-valdes.jpg",
+        "credit": "Autor no identificado · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ram%C3%B3n_Vald%C3%A9s_circa_1950s_photograph.jpg",
+        "license": "Dominio público"
+      }
+    },
+    {
+      "name": "Salvador Dalí",
+      "role": "Pintor",
+      "category": "Artistas",
+      "relation": "Primo décimo",
+      "portrait": {
+        "src": "portraits/famoso-12.jpg",
+        "credit": "Carl Van Vechten · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salvador_Dal%C3%AD_1939.jpg",
+        "license": "Dominio público"
+      }
+    },
+    {
+      "name": "Carmen Salinas",
+      "relation": "Prima undécima de su bisabuela",
+      "role": "Actriz mexicana",
+      "category": "Artistas",
+      "portrait": {
+        "src": "portraits/famoso-salinas.jpg",
+        "credit": "Autor no identificado · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carmen_Salinas,_circa_1956.jpg",
+        "license": "Dominio público"
+      }
+    },
+    {
+      "name": "Humberto Mariles",
+      "relation": "Primo undécimo de su bisabuela",
+      "role": "Jinete y atleta olímpico",
+      "category": "Atletas olímpicos",
+      "portrait": {
+        "src": "portraits/famoso-mariles.jpg",
+        "credit": "Autor desconocido (UPI) · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Humberto_Mariles_1956.jpg",
+        "license": "Dominio público"
+      }
+    }
+  ]
 }
