@@ -7,6 +7,12 @@
         "file": "RootsMagic",
         "kind": "Base genealógica",
         "note": "Ascendencia directa seleccionada de la base de Spencer Boyd. Los vínculos son los consignados en la fuente; no constituyen verificación documental independiente."
+      },
+      {
+        "id": "fs-censo-canada-1921",
+        "file": "FamilySearch · Canada Census, 1921",
+        "kind": "Referencia censal vinculada",
+        "note": "Consultadas las fichas y sus referencias a FamilySearch el 29 de diciembre de 2026; no se cotejaron imágenes de los documentos originales. Las grafías Griveau constan en el índice enlazado."
       }
     ],
     "note": "Ascendencia directa y los hijos registrados de madres hasta tatarabuelos. Se omiten datos personales adicionales de personas vivas.",
@@ -216,9 +222,12 @@
       "deathPlace": "",
       "marriage": "",
       "marriagePlace": "",
-      "notes": [],
+      "notes": [
+        "Censo de Canadá de 1921: Thomas A. Menzies figura en Sandwick, Courtenay, Columbia Británica, Canadá."
+      ],
       "sources": [
-        "rm-spencer-boyd"
+        "rm-spencer-boyd",
+        "fs-censo-canada-1921"
       ],
       "originals": []
     },
@@ -276,9 +285,12 @@
       "deathPlace": "Comox, British Columbia, Canada",
       "marriage": "",
       "marriagePlace": "",
-      "notes": [],
+      "notes": [
+        "Censo de Canadá de 1921: figura como Audrey Griveau, residente en Sandwick, Courtenay, Columbia Británica, Canadá; la ficha registra su ocupación como estudiante."
+      ],
       "sources": [
-        "rm-spencer-boyd"
+        "rm-spencer-boyd",
+        "fs-censo-canada-1921"
       ],
       "originals": []
     },
@@ -476,9 +488,12 @@
       "deathPlace": "Victoria, British Columbia, Canada - Royal Oak Burial Park",
       "marriage": "",
       "marriagePlace": "",
-      "notes": [],
+      "notes": [
+        "Censo de Canadá de 1921: Thomas Menzies figura en Sandwick, Courtenay, Columbia Británica, Canadá."
+      ],
       "sources": [
-        "rm-spencer-boyd"
+        "rm-spencer-boyd",
+        "fs-censo-canada-1921"
       ],
       "originals": []
     },
@@ -496,9 +511,12 @@
       "deathPlace": "Sandwick, Courtenay, British Columbia, Canada",
       "marriage": "",
       "marriagePlace": "",
-      "notes": [],
+      "notes": [
+        "Censo de Canadá de 1921: figura como John Griveau, residente en Sandwick, Courtenay, Columbia Británica, Canadá."
+      ],
       "sources": [
-        "rm-spencer-boyd"
+        "rm-spencer-boyd",
+        "fs-censo-canada-1921"
       ],
       "originals": []
     },
@@ -516,9 +534,12 @@
       "deathPlace": "Courtenay, British Columbia, Canada",
       "marriage": "",
       "marriagePlace": "",
-      "notes": [],
+      "notes": [
+        "Censo de Canadá de 1921: figura como Annie E. Griveau, residente en Sandwick, Courtenay, Columbia Británica, Canadá."
+      ],
       "sources": [
-        "rm-spencer-boyd"
+        "rm-spencer-boyd",
+        "fs-censo-canada-1921"
       ],
       "originals": []
     },
