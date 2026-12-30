@@ -16,7 +16,7 @@ const life = (p: Person) => (p.birth || p.death ? `${p.birth || "¿?"} – ${p.d
 
 export const PersonNode = memo(function PersonNode({ data }: NodeProps<Node<PersonNodeData>>) {
   const { p, isRef, branch, gen } = data;
-  const portrait = historicalPortrait(p.fsId);
+  const portrait = historicalPortrait(p.fsId) ?? historicalPortrait(p.id);
   return (
     <div className={`pcard${isRef ? " ref" : ""}${portrait ? " with-portrait" : ""}`} data-branch={branch} style={{ ...(data.color ? { "--b": data.color } : {}), width: "100%", height: "100%" } as CSSProperties} title={isRef ? "Otra aparición del mismo registro" : p.name}>
       <Handle type="target" position={Position.Left} isConnectable={false} style={{ opacity: 0 }} />

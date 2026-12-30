@@ -13,19 +13,31 @@
         "file": "FamilySearch · Canada Census, 1921",
         "kind": "Referencia censal vinculada",
         "note": "Consultadas las fichas y sus referencias a FamilySearch el 29 de diciembre de 2026; no se cotejaron imágenes de los documentos originales. Las grafías Griveau constan en el índice enlazado."
+      },
+      {
+        "id": "datos-familiares-2026-12-29",
+        "file": "Información familiar proporcionada por Ricardo Del Río Hall",
+        "kind": "Información familiar",
+        "note": "Nombres, vínculos de hermandad y matrimonios facilitados por la familia; sin fechas, identificadores FamilySearch ni datos personales adicionales. No constituye verificación documental independiente."
       }
     ],
     "note": "Ascendencia directa y los hijos registrados de madres hasta tatarabuelos. Se omiten datos personales adicionales de personas vivas.",
     "generationAudit": {
       "mode": "componente parental conectado a la persona central",
       "root": "I1",
-      "totalPersons": 134,
-      "includedPersons": 134,
+      "totalPersons": 139,
+      "includedPersons": 139,
       "excludedPersons": 0,
-      "totalRelationships": 189,
-      "includedRelationships": 189,
+      "totalRelationships": 197,
+      "includedRelationships": 197,
       "excludedRelationships": 0
-    }
+    },
+    "rootColumnIds": [
+      "I1",
+      "SB-NATALIE",
+      "SB-ALEXANDRA",
+      "SB-HAYLEY"
+    ]
   },
   "persons": [
     {
@@ -2722,6 +2734,106 @@
         "rm-spencer-boyd"
       ],
       "originals": []
+    },
+    {
+      "id": "SB-NATALIE",
+      "fsId": "",
+      "name": "Natalie Valentina Boyd",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "datos-familiares-2026-12-29"
+      ],
+      "originals": []
+    },
+    {
+      "id": "SB-ALEXANDRA",
+      "fsId": "",
+      "name": "Alexandra Helena Boyd",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "datos-familiares-2026-12-29"
+      ],
+      "originals": []
+    },
+    {
+      "id": "SB-HAYLEY",
+      "fsId": "",
+      "name": "Hayley Elizabeth Boyd",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "datos-familiares-2026-12-29"
+      ],
+      "originals": []
+    },
+    {
+      "id": "SB-EDWARD",
+      "fsId": "",
+      "name": "Edward Lawson",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "datos-familiares-2026-12-29"
+      ],
+      "originals": []
+    },
+    {
+      "id": "SB-RYAN",
+      "fsId": "",
+      "name": "Ryan Cessford",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "datos-familiares-2026-12-29"
+      ],
+      "originals": []
     }
   ],
   "links": [
@@ -3868,6 +3980,54 @@
       "sources": [
         "rm-spencer-boyd"
       ]
+    },
+    {
+      "child": "SB-NATALIE",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "datos-familiares-2026-12-29"
+      ]
+    },
+    {
+      "child": "SB-NATALIE",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "datos-familiares-2026-12-29"
+      ]
+    },
+    {
+      "child": "SB-ALEXANDRA",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "datos-familiares-2026-12-29"
+      ]
+    },
+    {
+      "child": "SB-ALEXANDRA",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "datos-familiares-2026-12-29"
+      ]
+    },
+    {
+      "child": "SB-HAYLEY",
+      "parent": "I2",
+      "role": "padre",
+      "sources": [
+        "datos-familiares-2026-12-29"
+      ]
+    },
+    {
+      "child": "SB-HAYLEY",
+      "parent": "I3",
+      "role": "madre",
+      "sources": [
+        "datos-familiares-2026-12-29"
+      ]
     }
   ],
   "unions": [
@@ -4329,6 +4489,26 @@
       "marriagePlace": "Saint Thomas's Church, Dudley, Worcestershire, England, United Kingdom",
       "sources": [
         "rm-spencer-boyd"
+      ]
+    },
+    {
+      "id": "SB-UNION-ALEXANDRA",
+      "a": "SB-ALEXANDRA",
+      "b": "SB-EDWARD",
+      "marriage": "",
+      "marriagePlace": "",
+      "sources": [
+        "datos-familiares-2026-12-29"
+      ]
+    },
+    {
+      "id": "SB-UNION-HAYLEY",
+      "a": "SB-HAYLEY",
+      "b": "SB-RYAN",
+      "marriage": "",
+      "marriagePlace": "",
+      "sources": [
+        "datos-familiares-2026-12-29"
       ]
     }
   ],
