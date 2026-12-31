@@ -38,6 +38,7 @@ const familyPortraits: Readonly<Record<string, { name: string; file: string; alt
   I4: { name: "Hector Campos Huichan", file: "hector", alt: "Héctor Campos Huichán" },
   I5: { name: "Mario Campos Huichan", file: "mario", alt: "Mario Campos Huichán" },
   I6: { name: "Antonio Wong", file: "antonio-wong", alt: "Antonio Wong" },
+  I7: { name: "Maria Altagracia Eulogia Huichan", file: "altagracia", alt: "María Altagracia Eulogia Huichán" },
   H01: { name: "Ismael Campos Huichán", file: "ismael", alt: "Ismael Campos Huichán" },
   H02: { name: "Benjamín Campos Huichán", file: "benjamin", alt: "Benjamín Campos Huichán" },
   H03: { name: "María de la Luz Campos Huichán", file: "maria-de-la-luz", alt: "María de la Luz Campos Huichán" },
