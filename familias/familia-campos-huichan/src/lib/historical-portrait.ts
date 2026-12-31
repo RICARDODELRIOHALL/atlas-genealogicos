@@ -31,9 +31,9 @@ export function historicalPortrait(fsId?: string): HistoricalPortrait | undefine
 // Retratos familiares identificados expresamente por Ricardo el 24/12/2026.
 // El identificador local y el nombre deben coincidir: una importación ajena
 // que reutilice un ID no debe recibir la foto de esta familia.
-const familyPortraits: Readonly<Record<string, { name: string; file: string; alt: string }>> = {
+const familyPortraits: Readonly<Record<string, { name: string; file: string; alt: string; version?: string }>> = {
   I1: { name: "Alejandro Campos Huichán", file: "alejandro", alt: "Alejandro Campos Huichán" },
-  I2: { name: "Andres Campos Arrazola", file: "andres", alt: "Andrés Campos Arrazola" },
+  I2: { name: "Andres Campos Arrazola", file: "andres", version: "20261230", alt: "Andrés Campos Arrazola" },
   I3: { name: "Maria Amalia Lorenza Huichan", file: "amalia", alt: "Amalia Huichán" },
   I4: { name: "Hector Campos Huichan", file: "hector", alt: "Héctor Campos Huichán" },
   I5: { name: "Mario Campos Huichan", file: "mario", alt: "Mario Campos Huichán" },
@@ -55,7 +55,7 @@ export function personPortrait(p?: Pick<Person, "id" | "name" | "fsId">): Histor
   const entry = Object.hasOwn(familyPortraits, p.id) ? familyPortraits[p.id] : undefined;
   if (entry && normalizeName(entry.name) === normalizeName(p.name)) {
     return {
-      url: `${import.meta.env.BASE_URL}portraits/familia-${entry.file}.jpg`,
+      url: `${import.meta.env.BASE_URL}portraits/familia-${entry.file}.jpg${entry.version ? `?v=${entry.version}` : ""}`,
       alt: entry.alt,
       caption: "Retrato aportado por la familia.",
     };
