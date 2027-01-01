@@ -20,7 +20,7 @@ const CORRECTIONS: Record<string, [string, string]> = {
 export function applyFamilyUpdate(local: Dataset, published: Dataset): Dataset {
   const root = local.persons.find(p => p.id === "I1");
   const seedRoot = published.persons.find(p => p.id === "I1");
-  if (!root || !seedRoot || !CORRECTIONS.I1!.includes(root.name) || seedRoot.name !== CORRECTIONS.I1![1]) return local;
+  if (!root || !seedRoot || !CORRECTIONS["I1"]!.includes(root.name) || seedRoot.name !== CORRECTIONS["I1"]![1]) return local;
   const changes = new Map<string, string>();
   for (const p of local.persons) {
     const correction = CORRECTIONS[p.id];
