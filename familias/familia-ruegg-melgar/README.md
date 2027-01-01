@@ -1,6 +1,6 @@
-# Árbol genealógico de la familia Ruegg Melgar
+# Árbol genealógico de la familia Rüegg Melgar
 
-Aplicación independiente para la familia Ruegg Melgar. Los datos de inicio están incluidos en esta compilación.
+Aplicación independiente para la familia Rüegg Melgar. Los datos de inicio están incluidos en esta compilación.
 
 ## Privacidad
 

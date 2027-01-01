@@ -5,7 +5,29 @@ const IDS = new Set(["RM-BRUNO-HIJO"]);
 const SOURCE = "aporte-familiar-2026-12-31";
 
 /** Append the family-authorized update to an older local copy, without replacing local records. */
+/** Correct seed-matching family names in existing copies, keeping personal edits and relationships. */
+function applyNameCorrection(local: Dataset, published: Dataset): Dataset {
+  const canonical = (id: string, name: string) => {
+    const corrected = name.replace(/\bRuee?gg\b/gi, "Rüegg");
+    return id === "I7" && corrected === "Nadine Rüegg" ? "Nadine Rüegg Melgar" : corrected;
+  };
+  const root = local.persons.find(p => p.id === "I1");
+  const seedRoot = published.persons.find(p => p.id === "I1");
+  if (!root || !seedRoot || canonical(root.id, root.name) !== seedRoot.name) return local;
+  const seedNames = new Map(published.persons.map(p => [p.id, p.name]));
+  const changes = new Map<string, string>();
+  for (const p of local.persons) {
+    const name = canonical(p.id, p.name);
+    if (name !== p.name && name === seedNames.get(p.id)) changes.set(p.id, name);
+  }
+  if (!changes.size) return local;
+  const next = structuredClone(local);
+  for (const p of next.persons) if (changes.has(p.id)) p.name = changes.get(p.id)!;
+  return next;
+}
+
 export function applyFamilyUpdate(local: Dataset, published: Dataset): Dataset {
+  local = applyNameCorrection(local, published);
   if (local.meta.appliedUpdates?.includes(UPDATE)) return local;
   if (!["I1","I2","I3","I7"].every(id => {
     const existing = local.persons.find(p => p.id === id);

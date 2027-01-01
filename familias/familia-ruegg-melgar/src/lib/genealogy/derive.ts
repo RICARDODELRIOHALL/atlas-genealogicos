@@ -2,7 +2,7 @@
 import type { Dataset, Derived, Issue, ParentLink, Person, Union } from "./types";
 
 /** Etiquetas de rama por abuelo/a de la persona central (solo etiquetas; la estructura sale de los datos). */
-export const BRANCH_LABELS: Record<string, string> = { I5: 'Ruegg', I4: 'Gheraldi', I6: 'Melgar', I8: 'Gonzalez' };
+export const BRANCH_LABELS: Record<string, string> = { I5: 'Rüegg', I4: 'Gheraldi', I6: 'Melgar', I8: 'Gonzalez' };
 export const DERIVED_KINDS = new Set(["varias generaciones", "sin conexión", "cronología", "ciclo", "más de dos progenitores", "rol/sexo"]);
 
 export function year(s?: string): number | null {

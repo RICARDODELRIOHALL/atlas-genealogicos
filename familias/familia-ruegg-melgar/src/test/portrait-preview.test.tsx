@@ -7,7 +7,7 @@ import { historicalPortrait } from "@/lib/historical-portrait";
 it("matches only registered portraits", () => {
   expect(historicalPortrait("TEST-001")).toBeUndefined();
   expect(historicalPortrait("constructor")).toBeUndefined();
-  for (const [id, name] of [["I1", "Marcel Ruegg Melgar"], ["I2", "Bruno Ruegg Gheraldi"], ["I3", "Nadine Melgar"], ["RM-BRUNO-HIJO", "Bruno Ruegg Melgar"], ["I7", "Nadine Ruegg"]]) {
+  for (const [id, name] of [["I1", "Marcel Rüegg Melgar"], ["I2", "Bruno Rüegg Gheraldi"], ["I3", "Nadine Melgar"], ["RM-BRUNO-HIJO", "Bruno Rüegg Melgar"], ["I7", "Nadine Rüegg Melgar"]]) {
     expect(historicalPortrait(id)?.alt).toContain(name);
     expect(historicalPortrait(id)?.url).toContain("portraits/" + id + ".jpg");
   }
