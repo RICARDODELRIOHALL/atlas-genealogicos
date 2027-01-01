@@ -331,6 +331,12 @@
         "file": "https://familysearch.org/ark:/61903/1:1:6F8W-76WQ",
         "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
         "note": "1873-10-05 · Jakob Pfenninger, registro sin nombre de hijo (índice de FamilySearch; imagen original no cotejada)."
+      },
+      {
+        "id": "aporte-familiar-2027-01-01-nombres",
+        "file": "Datos facilitados por Ricardo Del Río Hall",
+        "kind": "Información familiar",
+        "note": "Corrección aportada el 1 de enero de 2027: nombre de la madre y grafía del apellido de la abuela paterna; se unifica la misma grafía en el padre. Sin cotejo documental independiente."
       }
     ],
     "note": "Ascendencia directa y los hijos registrados de madres hasta tatarabuelos. Se omiten datos personales adicionales de personas vivas.",
@@ -377,7 +383,7 @@
     {
       "id": "I2",
       "fsId": "",
-      "name": "Bruno Rüegg Gheraldi",
+      "name": "Bruno Rüegg Gherardi",
       "altNames": [],
       "sex": "",
       "birth": "",
@@ -390,14 +396,15 @@
       "marriagePlace": "",
       "notes": [],
       "sources": [
-        "rm-marcel-ruegg"
+        "rm-marcel-ruegg",
+        "aporte-familiar-2027-01-01-nombres"
       ],
       "originals": []
     },
     {
       "id": "I3",
       "fsId": "",
-      "name": "Nadine Melgar",
+      "name": "Adriana Melgar",
       "altNames": [],
       "sex": "",
       "birth": "",
@@ -410,14 +417,15 @@
       "marriagePlace": "",
       "notes": [],
       "sources": [
-        "rm-marcel-ruegg"
+        "rm-marcel-ruegg",
+        "aporte-familiar-2027-01-01-nombres"
       ],
       "originals": []
     },
     {
       "id": "I4",
       "fsId": "PVHJ-4TQ",
-      "name": "Ida Emma Gheraldi",
+      "name": "Ida Emma Gherardi",
       "altNames": [],
       "sex": "F",
       "birth": "",
@@ -430,7 +438,8 @@
       "marriagePlace": "",
       "notes": [],
       "sources": [
-        "rm-marcel-ruegg"
+        "rm-marcel-ruegg",
+        "aporte-familiar-2027-01-01-nombres"
       ],
       "originals": []
     },

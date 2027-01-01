@@ -56,3 +56,31 @@ it("adds verified index references only to matching existing profiles, without m
  changed.persons.find(p => p.fsId === "KCSQ-5Y7")!.fsId = "UNKNOWN";
  expect(applyFamilyUpdate(changed,published).persons.find(p=>p.fsId==="UNKNOWN")!.sources.some(s=>s.startsWith("fs-doc-"))).toBe(false);
 });
+
+
+it("corrige los nombres familiares en copias anteriores y conserva cambios personales", () => {
+ const published = seed as unknown as Dataset;
+ const previous = structuredClone(published);
+ const oldNames = { I2: "Bruno Ruegg Gheraldi", I3: "Nadine Melgar", I4: "Ida Emma Gheraldi" };
+ for (const [id, name] of Object.entries(oldNames)) {
+   const p = previous.persons.find(p => p.id === id)!;
+   p.name = name;
+   p.sources = p.sources.filter(s => s !== "aporte-familiar-2027-01-01-nombres");
+ }
+ previous.meta.sources = previous.meta.sources.filter(s => s.id !== "aporte-familiar-2027-01-01-nombres");
+ previous.persons.find(p => p.id === "I3")!.notes.push("nota local");
+ const after = applyFamilyUpdate(previous, published);
+ expect(after.persons.find(p => p.id === "I2")!.name).toBe("Bruno Rüegg Gherardi");
+ expect(after.persons.find(p => p.id === "I3")!.name).toBe("Adriana Melgar");
+ expect(after.persons.find(p => p.id === "I4")!.name).toBe("Ida Emma Gherardi");
+ expect(after.persons.find(p => p.id === "I7")!.name).toBe("Nadine Rüegg Melgar");
+ expect(after.persons.find(p => p.id === "I3")!.notes).toContain("nota local");
+ expect(after.persons.find(p => p.id === "I3")!.sources).toContain("aporte-familiar-2027-01-01-nombres");
+ expect(after.meta.sources.some(s => s.id === "aporte-familiar-2027-01-01-nombres")).toBe(true);
+ expect(after.links).toEqual(previous.links);
+ expect(after.unions).toEqual(previous.unions);
+ expect(applyFamilyUpdate(after, published)).toBe(after);
+ const custom = structuredClone(previous);
+ custom.persons.find(p => p.id === "I3")!.name = "Nombre editado localmente";
+ expect(applyFamilyUpdate(custom, published).persons.find(p => p.id === "I3")!.name).toBe("Nombre editado localmente");
+});

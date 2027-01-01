@@ -3,12 +3,20 @@ import type { Dataset } from "./types";
 const UPDATE = "ruegg-melgar-hermanos-2026-12-31";
 const IDS = new Set(["RM-BRUNO-HIJO"]);
 const SOURCE = "aporte-familiar-2026-12-31";
+const NAME_SOURCE = "aporte-familiar-2027-01-01-nombres";
+const NAME_CORRECTIONS: Record<string, [string, string]> = {
+  I2: ["Bruno Rüegg Gheraldi", "Bruno Rüegg Gherardi"],
+  I3: ["Nadine Melgar", "Adriana Melgar"],
+  I4: ["Ida Emma Gheraldi", "Ida Emma Gherardi"],
+};
 
 /** Append the family-authorized update to an older local copy, without replacing local records. */
 /** Correct seed-matching family names in existing copies, keeping personal edits and relationships. */
 function applyNameCorrection(local: Dataset, published: Dataset): Dataset {
   const canonical = (id: string, name: string) => {
     const corrected = name.replace(/\bRuee?gg\b/gi, "Rüegg");
+    const correction = NAME_CORRECTIONS[id];
+    if (correction && corrected === correction[0]) return correction[1];
     return id === "I7" && corrected === "Nadine Rüegg" ? "Nadine Rüegg Melgar" : corrected;
   };
   const root = local.persons.find(p => p.id === "I1");
@@ -22,7 +30,16 @@ function applyNameCorrection(local: Dataset, published: Dataset): Dataset {
   }
   if (!changes.size) return local;
   const next = structuredClone(local);
-  for (const p of next.persons) if (changes.has(p.id)) p.name = changes.get(p.id)!;
+  for (const p of next.persons) {
+    if (!changes.has(p.id)) continue;
+    p.name = changes.get(p.id)!;
+    const seed = published.persons.find(q => q.id === p.id);
+    const source = published.meta.sources.find(s => s.id === NAME_SOURCE);
+    if (source && NAME_CORRECTIONS[p.id] && seed?.sources.includes(NAME_SOURCE)) {
+      if (!p.sources.includes(NAME_SOURCE)) p.sources.push(NAME_SOURCE);
+      if (!next.meta.sources.some(s => s.id === NAME_SOURCE)) next.meta.sources.push(structuredClone(source));
+    }
+  }
   return next;
 }
 
