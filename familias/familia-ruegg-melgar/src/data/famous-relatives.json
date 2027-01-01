@@ -1,6 +1,33 @@
 {
-  "referenceRootId": "",
-  "referenceName": "",
-  "asOf": "",
-  "matches": []
+  "referenceRootId": "I1",
+  "referenceName": "Marcel Ruegg Melgar",
+  "asOf": "01/01/2027",
+  "matches": [
+    {
+      "name": "Horace Ashenfelter",
+      "role": "Campeón olímpico de 3,000 m con obstáculos en Helsinki 1952",
+      "category": "Atletas olímpicos",
+      "relation": "Primo décimo de su abuelo",
+      "portrait": {
+        "src": "portraits/famoso-ashenfelter.jpg",
+        "credit": "Anefo / Nationaal Archief · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashenfelten_USA_3000m_Steeple_Chase%2C_Bestanddeelnr_905-2434.jpg",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "name": "Buster Crabbe",
+      "role": "Nadador medallista olímpico y actor (Flash Gordon)",
+      "category": "Atletas olímpicos",
+      "relation": "Primo décimo de su abuelo",
+      "portrait": {
+        "src": "portraits/famoso-crabbe.jpg",
+        "credit": "Los Angeles Times / UCLA Library · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buster_Crabbe%2C_c1930.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    }
+  ]
 }
