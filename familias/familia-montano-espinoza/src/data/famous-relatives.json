@@ -1,6 +1,104 @@
 {
-  "referenceRootId": "",
-  "referenceName": "",
-  "asOf": "",
-  "matches": []
+  "referenceRootId": "I1",
+  "referenceName": "Luis Montaño Espinoza",
+  "asOf": "01/01/2027",
+  "matches": [
+    {
+      "name": "María I de Portugal",
+      "relation": "Prima séptima de su antepasada de la 7.ª generación",
+      "role": "Reina de Portugal",
+      "category": "Líderes",
+      "portrait": {
+        "src": "portraits/famoso-maria-i.jpg",
+        "credit": "Miguel António do Amaral · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainha_D._Maria_I%2C_s%C3%A9c._XVIII.jpg",
+        "license": "Dominio público"
+      }
+    },
+    {
+      "name": "João VI de Portugal",
+      "relation": "Esposo de la prima sexta de su antepasada de la 7.ª generación (parentesco por afinidad, indicado por FamilySearch)",
+      "role": "Rey de Portugal durante la independencia de Brasil",
+      "category": "Líderes",
+      "portrait": {
+        "src": "portraits/famoso-joao-vi.jpg",
+        "credit": "Domingos Sequeira · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domingos_Sequeira_-_D._Jo%C3%A3o_VI.jpg",
+        "license": "Dominio público"
+      }
+    },
+    {
+      "name": "Pedro I de Brasil",
+      "relation": "Primo octavo de su antepasada de la 6.ª generación",
+      "role": "Primer emperador de Brasil",
+      "category": "Líderes",
+      "portrait": {
+        "src": "portraits/famoso-pedro-i.jpg",
+        "credit": "Simplício Rodrigues de Sá · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_I_of_Brazil_1830.jpg",
+        "license": "Dominio público"
+      }
+    },
+    {
+      "name": "Pedro II de Brasil",
+      "relation": "Primo noveno de su antepasado de la 5.ª generación",
+      "role": "Último emperador de Brasil",
+      "category": "Líderes",
+      "portrait": {
+        "src": "portraits/famoso-pedro-ii.jpg",
+        "credit": "Joaquim José Insley Pacheco · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_II_1865_01.jpg",
+        "license": "Dominio público"
+      }
+    },
+    {
+      "name": "Guillermo González Camarena",
+      "relation": "Primo séptimo de su bisabuela",
+      "role": "Inventor y pionero de la televisión a color",
+      "category": "Inventores y científicos",
+      "portrait": {
+        "src": "portraits/famoso-camarena.jpg",
+        "credit": "JORGE TERRE OLIVA · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ing._Guillermo_Gonz%C3%A1lez_Camarena.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "name": "Carmen Salinas",
+      "relation": "Esposa de su primo noveno (parentesco por afinidad)",
+      "role": "Actriz mexicana",
+      "category": "Artistas",
+      "portrait": {
+        "src": "portraits/famoso-salinas.jpg",
+        "credit": "Autor no identificado · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carmen_Salinas,_circa_1956.jpg",
+        "license": "Dominio público"
+      }
+    },
+    {
+      "name": "Henry David Thoreau",
+      "relation": "Primo décimo de su tatarabuelo",
+      "role": "Escritor y naturalista",
+      "category": "Artistas",
+      "portrait": {
+        "src": "portraits/famoso-thoreau.jpg",
+        "credit": "Benjamin D. Maxham · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henry_David_Thoreau.jpg",
+        "license": "Dominio público"
+      }
+    },
+    {
+      "name": "Humberto Mariles",
+      "relation": "Primo noveno de su tatarabuelo",
+      "role": "Jinete y medallista olímpico",
+      "category": "Atletas olímpicos",
+      "portrait": {
+        "src": "portraits/famoso-mariles.jpg",
+        "credit": "Autor desconocido (UPI) · Miniatura de Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Humberto_Mariles_1956.jpg",
+        "license": "Dominio público"
+      }
+    }
+  ]
 }
