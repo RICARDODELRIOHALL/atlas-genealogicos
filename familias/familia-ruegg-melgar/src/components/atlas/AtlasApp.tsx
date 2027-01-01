@@ -9,6 +9,7 @@ import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/compone
 import { derive, ancestorsOf, descendantsOf, findPath, BRANCH_LABELS } from "@/lib/genealogy/derive";
 import { computeLayout, CARD_H, CARD_W } from "@/lib/genealogy/layout";
 import { loadDataset, saveDataset, seedDataset } from "@/lib/genealogy/store";
+import { applyFamilyUpdate } from "@/lib/genealogy/family-update";
 import type { Dataset } from "@/lib/genealogy/types";
 import { APP_CONFIG } from "@/lib/app-config";
 import { nodeTypes, BRANCH_LABEL_W, BRANCH_LABEL_H, GEN_LABEL_H, type PersonNodeData } from "./nodes";
@@ -31,6 +32,7 @@ export default function AtlasApp() {
       try {
         let d = await loadDataset();
         if (!d) { d = await seedDataset(); await saveDataset(d); }
+        else { const updated = applyFamilyUpdate(d, await seedDataset()); if (updated !== d) { d = updated; await saveDataset(d); } }
         setDs(d);
       } catch (e) { setErr(String(e)); }
     })();
