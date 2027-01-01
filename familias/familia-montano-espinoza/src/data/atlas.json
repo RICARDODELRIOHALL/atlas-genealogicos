@@ -13,6 +13,66 @@
         "file": "Datos facilitados por Ricardo Del Río Hall",
         "kind": "Información familiar",
         "note": "Corrección familiar aportada el 1 de enero de 2027: apellido Espinosa con S. Se aplica a las tres fichas de esta línea que contenían la grafía Espinoza. Sin cotejo documental independiente."
+      },
+      {
+        "id": "fs-doc-QG3M-HFG3",
+        "file": "https://familysearch.org/ark:/61903/1:1:QG3M-HFG3",
+        "kind": "FamilySearch — Registro Civil de Michoacán",
+        "note": "7 dic 1909: Pedro Montaño, padre mencionado en inscripción de Filemón Montaño. Índice consultado el 1 ene 2027; imagen original no transcrita."
+      },
+      {
+        "id": "fs-doc-QG4P-1ZDF",
+        "file": "https://familysearch.org/ark:/61903/1:1:QG4P-1ZDF",
+        "kind": "FamilySearch — Registro Civil del Distrito Federal",
+        "note": "2 jul 1968: Manuel Espinosa, mencionado en registro de Luis Espinosa Rivera. Índice consultado el 1 ene 2027; imagen original no transcrita."
+      },
+      {
+        "id": "fs-doc-QG4P-1ZD2",
+        "file": "https://familysearch.org/ark:/61903/1:1:QG4P-1ZD2",
+        "kind": "FamilySearch — Registro Civil del Distrito Federal",
+        "note": "2 jul 1968: María Luz Rivera, mencionada en registro de Luis Espinosa Rivera. Índice consultado el 1 ene 2027; imagen original no transcrita."
+      },
+      {
+        "id": "fs-doc-QG7M-XY5F",
+        "file": "https://familysearch.org/ark:/61903/1:1:QG7M-XY5F",
+        "kind": "FamilySearch — Registro Civil de Jalisco",
+        "note": "Abril de 1870: Miguel Reynoso, padre en la inscripción de Juana Reynoso Muñoz. Índice consultado el 1 ene 2027; imagen original no transcrita."
+      },
+      {
+        "id": "fs-doc-QG7M-XY5K",
+        "file": "https://familysearch.org/ark:/61903/1:1:QG7M-XY5K",
+        "kind": "FamilySearch — Registro Civil de Jalisco",
+        "note": "Abril de 1870: Refugio Muñoz, madre en la inscripción de Juana Reynoso Muñoz. Índice consultado el 1 ene 2027; imagen original no transcrita."
+      },
+      {
+        "id": "fs-doc-QG7M-XY5X",
+        "file": "https://familysearch.org/ark:/61903/1:1:QG7M-XY5X",
+        "kind": "FamilySearch — Registro Civil de Jalisco",
+        "note": "Abril de 1870: inscripción de nacimiento de Juana Reynoso Muñoz; el índice sitúa su nacimiento aproximadamente el 30 de marzo de 1870, en Guadalajara. Índice consultado el 1 ene 2027; imagen original no transcrita."
+      },
+      {
+        "id": "fs-doc-JC8G-2M7",
+        "file": "https://familysearch.org/ark:/61903/1:1:JC8G-2M7",
+        "kind": "FamilySearch — México matrimonios, 1570–1950",
+        "note": "19 may 1869: matrimonio de Refugio Muñoz con Miguel Reinozo. Índice consultado el 1 ene 2027; imagen original no transcrita."
+      },
+      {
+        "id": "fs-doc-NB7J-LQB",
+        "file": "https://familysearch.org/ark:/61903/1:1:NB7J-LQB",
+        "kind": "FamilySearch — México bautismos, 1560–1950",
+        "note": "4 abr 1870: Refugio Muñoz, madre en el bautismo de Juana Reinoso Muñoz. Índice consultado el 1 ene 2027; imagen original no transcrita."
+      },
+      {
+        "id": "fs-doc-QGQ1-NV49",
+        "file": "https://familysearch.org/ark:/61903/1:1:QGQ1-NV49",
+        "kind": "FamilySearch — Registro Civil de Jalisco",
+        "note": "30 jun 1876: inscripción de nacimiento de Ireneo Reynoso Muños (nació 28 jun 1876); el índice identifica a Refugio Muños como madre y Miguel Reynoso como esposo. Posible conflicto con la fecha de defunción de 1874; identidad por cotejar. Índice consultado el 1 ene 2027; imagen original no transcrita."
+      },
+      {
+        "id": "fs-doc-QGQ1-NVWY",
+        "file": "https://familysearch.org/ark:/61903/1:1:QGQ1-NVWY",
+        "kind": "FamilySearch — Registro Civil de Jalisco",
+        "note": "30 jun 1876: Miguel Reynoso, padre en inscripción de Ireneo Reynoso Muños; comprobar identidad y cronología antes de cambiar filiaciones. Índice consultado el 1 ene 2027; imagen original no transcrita."
       }
     ],
     "note": "Ascendencia directa y los hijos registrados de madres hasta tatarabuelos. Se omiten datos personales adicionales de personas vivas.",
@@ -164,7 +224,9 @@
       "deathPlace": "",
       "marriage": "",
       "marriagePlace": "",
-      "notes": [],
+      "notes": [
+        "Filiación en revisión (1 ene 2027): FamilySearch enlaza a Jacinto Antonio González Almánzar (L75M-SH2, 1911–1991) y Ramona Salustiana García Núnez (G6TJ-4MP), con documentos de República Dominicana. La ficha de Beatriz no tiene fuentes ni datos de nacimiento; no se ha encontrado un acta que confirme que sean sus padres. No se incorporan nuevas ramas de esa fusión sin corroboración."
+      ],
       "sources": [
         "rm-luis-montano"
       ],
@@ -187,7 +249,8 @@
       "notes": [],
       "sources": [
         "rm-luis-montano",
-        "aporte-familiar-2027-01-01-espinosa"
+        "aporte-familiar-2027-01-01-espinosa",
+        "fs-doc-QG4P-1ZDF"
       ],
       "originals": []
     },
@@ -207,7 +270,8 @@
       "marriagePlace": "",
       "notes": [],
       "sources": [
-        "rm-luis-montano"
+        "rm-luis-montano",
+        "fs-doc-QG4P-1ZD2"
       ],
       "originals": []
     },
@@ -225,7 +289,9 @@
       "deathPlace": "",
       "marriage": "",
       "marriagePlace": "",
-      "notes": [],
+      "notes": [
+        "FamilySearch registra la fusión del perfil PVHV-P7B en L75M-SH2 (Jacinto Antonio González Almánzar). Se conserva el dato anterior del atlas porque no se ha comprobado documentalmente su parentesco con Beatriz González García."
+      ],
       "sources": [
         "rm-luis-montano"
       ],
@@ -367,7 +433,8 @@
       "marriagePlace": "",
       "notes": [],
       "sources": [
-        "rm-luis-montano"
+        "rm-luis-montano",
+        "fs-doc-QG3M-HFG3"
       ],
       "originals": []
     },
@@ -957,7 +1024,7 @@
       "name": "Juana Reynoso Muñoz",
       "altNames": [],
       "sex": "F",
-      "birth": "1868",
+      "birth": "ca. 1870-03-30",
       "death": "1892",
       "baptism": "1870-04-04",
       "burial": "",
@@ -965,9 +1032,12 @@
       "deathPlace": "",
       "marriage": "",
       "marriagePlace": "",
-      "notes": [],
+      "notes": [
+        "Nacimiento anterior consignado como 1868. Registro civil de abril de 1870 (QG7M-XY5X) lo sitúa aproximadamente el 30 de marzo de 1870 y coincide con bautismo del 4 de abril de 1870 y nombres de ambos padres. Fecha de nacimiento aproximada según índice; pendiente cotejo paleográfico."
+      ],
       "sources": [
-        "rm-luis-montano"
+        "rm-luis-montano",
+        "fs-doc-QG7M-XY5X"
       ],
       "originals": []
     },
@@ -1107,7 +1177,9 @@
       "marriagePlace": "",
       "notes": [],
       "sources": [
-        "rm-luis-montano"
+        "rm-luis-montano",
+        "fs-doc-QG7M-XY5F",
+        "fs-doc-QGQ1-NVWY"
       ],
       "originals": []
     },
@@ -1125,9 +1197,15 @@
       "deathPlace": "Zapotlanejo, Jalisco, México",
       "marriage": "",
       "marriagePlace": "",
-      "notes": [],
+      "notes": [
+        "Cronología en revisión: defunción registrada como 18 sep 1874, pero el índice de nacimiento de Ireneo, 28 jun 1876, identifica a una Refugio Muños y a Miguel Reynoso como padres. No se sustituye la defunción hasta verificar la identidad y el acta original."
+      ],
       "sources": [
-        "rm-luis-montano"
+        "rm-luis-montano",
+        "fs-doc-QG7M-XY5K",
+        "fs-doc-JC8G-2M7",
+        "fs-doc-NB7J-LQB",
+        "fs-doc-QGQ1-NV49"
       ],
       "originals": []
     },

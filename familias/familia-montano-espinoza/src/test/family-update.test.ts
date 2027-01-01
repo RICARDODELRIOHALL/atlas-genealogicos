@@ -27,3 +27,23 @@ it("corrige Espinosa en las tres fichas sin reemplazar los datos locales", () =>
   custom.persons.find(p => p.id === "I4")!.name = "Nombre editado localmente";
   expect(applyFamilyUpdate(custom,published).persons.find(p => p.id === "I4")!.name).toBe("Nombre editado localmente");
 });
+
+
+it("incorpora referencias y una fecha indexada corregida sin alterar filiaciones ni datos locales", () => {
+  const published = seed as unknown as Dataset;
+  const old = structuredClone(published);
+  old.meta.sources = old.meta.sources.filter(s => !s.id.startsWith("fs-doc-"));
+  for (const p of old.persons) { p.sources = p.sources.filter(s => !s.startsWith("fs-doc-")); p.notes = []; }
+  old.persons.find(p => p.id === "I59")!.birth = "1868";
+  old.persons.find(p => p.id === "I59")!.notes.push("nota personal");
+  const after = applyFamilyUpdate(old, published);
+  expect(after.persons.find(p => p.id === "I59")!.birth).toBe("ca. 1870-03-30");
+  expect(after.persons.find(p => p.id === "I59")!.notes).toContain("nota personal");
+  expect(after.meta.sources.filter(s => s.id.startsWith("fs-doc-"))).toHaveLength(10);
+  expect(after.links).toEqual(old.links);
+  expect(after.unions).toEqual(old.unions);
+  expect(after.persons.length).toBe(old.persons.length);
+  expect(applyFamilyUpdate(after,published)).toBe(after);
+  old.persons.find(p => p.id === "I59")!.birth = "1869";
+  expect(applyFamilyUpdate(old,published).persons.find(p => p.id === "I59")!.birth).toBe("1869");
+});
