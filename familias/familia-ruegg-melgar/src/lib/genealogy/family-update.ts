@@ -1,9 +1,8 @@
 import type { Dataset } from "./types";
 
-const UPDATE = "ruegg-melgar-familia-2026-12-31";
-const IDS = new Set(["RM-BRUNO-HIJO", "RM-LUIS-MONTANO"]);
+const UPDATE = "ruegg-melgar-hermanos-2026-12-31";
+const IDS = new Set(["RM-BRUNO-HIJO"]);
 const SOURCE = "aporte-familiar-2026-12-31";
-const UNION = "RM-UNION-NADINE-LUIS";
 
 /** Append the family-authorized update to an older local copy, without replacing local records. */
 export function applyFamilyUpdate(local: Dataset, published: Dataset): Dataset {
@@ -21,9 +20,11 @@ export function applyFamilyUpdate(local: Dataset, published: Dataset): Dataset {
   for (const link of published.links.filter(l => l.child === "RM-BRUNO-HIJO")) {
     if (!next.links.some(l => l.child === link.child && l.parent === link.parent && l.role === link.role)) next.links.push(structuredClone(link));
   }
-  next.unions ??= [];
-  for (const union of (published.unions ?? []).filter(u => u["id"] === UNION)) {
-    if (!next.unions.some(u => (u.a === union.a && u.b === union.b)||(u.a === union.b && u.b === union.a))) next.unions.push(structuredClone(union));
+  // If a browser happened to load the brief earlier update, remove only the withdrawn spouse and his added union.
+  if (next.meta.appliedUpdates?.includes("ruegg-melgar-familia-2026-12-31")) {
+    next.persons = next.persons.filter(p => p.id !== "RM-LUIS-MONTANO");
+    next.links = next.links.filter(l => l.child !== "RM-LUIS-MONTANO" && l.parent !== "RM-LUIS-MONTANO");
+    next.unions = (next.unions ?? []).filter(u => u.a !== "RM-LUIS-MONTANO" && u.b !== "RM-LUIS-MONTANO");
   }
   const source = published.meta.sources.find(s => s.id === SOURCE);
   if (source && !next.meta.sources.some(s => s.id === SOURCE)) next.meta.sources.push(structuredClone(source));
