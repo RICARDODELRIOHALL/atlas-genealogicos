@@ -6,7 +6,13 @@
         "id": "rm-luis-montano",
         "file": "RootsMagic",
         "kind": "Base genealógica",
-        "note": "Ascendencia directa seleccionada de la base de Montaño Espinoza. Los vínculos son los consignados en la fuente; no constituyen verificación documental independiente."
+        "note": "Ascendencia directa seleccionada de la base de Montaño Espinosa. Los vínculos son los consignados en la fuente; no constituyen verificación documental independiente."
+      },
+      {
+        "id": "aporte-familiar-2027-01-01-espinosa",
+        "file": "Datos facilitados por Ricardo Del Río Hall",
+        "kind": "Información familiar",
+        "note": "Corrección familiar aportada el 1 de enero de 2027: apellido Espinosa con S. Se aplica a las tres fichas de esta línea que contenían la grafía Espinoza. Sin cotejo documental independiente."
       }
     ],
     "note": "Ascendencia directa y los hijos registrados de madres hasta tatarabuelos. Se omiten datos personales adicionales de personas vivas.",
@@ -25,7 +31,7 @@
     {
       "id": "I1",
       "fsId": "",
-      "name": "Luis Montaño Espinoza",
+      "name": "Luis Montaño Espinosa",
       "altNames": [],
       "sex": "",
       "birth": "",
@@ -38,7 +44,8 @@
       "marriagePlace": "",
       "notes": [],
       "sources": [
-        "rm-luis-montano"
+        "rm-luis-montano",
+        "aporte-familiar-2027-01-01-espinosa"
       ],
       "originals": []
     },
@@ -65,7 +72,7 @@
     {
       "id": "I4",
       "fsId": "",
-      "name": "Laura Espinoza Gonzales",
+      "name": "Laura Espinosa Gonzales",
       "altNames": [],
       "sex": "",
       "birth": "",
@@ -78,7 +85,8 @@
       "marriagePlace": "",
       "notes": [],
       "sources": [
-        "rm-luis-montano"
+        "rm-luis-montano",
+        "aporte-familiar-2027-01-01-espinosa"
       ],
       "originals": []
     },
@@ -165,7 +173,7 @@
     {
       "id": "I9",
       "fsId": "PVHK-MHP",
-      "name": "Manuel Espinoza Aguirre",
+      "name": "Manuel Espinosa Aguirre",
       "altNames": [],
       "sex": "M",
       "birth": "",
@@ -178,7 +186,8 @@
       "marriagePlace": "",
       "notes": [],
       "sources": [
-        "rm-luis-montano"
+        "rm-luis-montano",
+        "aporte-familiar-2027-01-01-espinosa"
       ],
       "originals": []
     },

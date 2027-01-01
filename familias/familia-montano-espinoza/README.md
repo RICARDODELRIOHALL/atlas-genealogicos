@@ -1,6 +1,6 @@
-# Árbol genealógico de la familia Montaño Espinoza
+# Árbol genealógico de la familia Montaño Espinosa
 
-Aplicación independiente para la familia Montaño Espinoza. Los datos de inicio están incluidos en esta compilación.
+Aplicación independiente para la familia Montaño Espinosa. Los datos de inicio están incluidos en esta compilación.
 
 ## Privacidad
 
@@ -8,7 +8,7 @@ Este proyecto contiene datos genealógicos en `src/data/atlas.json` y en el Java
 
 ## Actualizaciones y datos locales
 
-Al abrir por primera vez, la app copia el JSON incluido a IndexedDB. Las futuras actualizaciones del sitio no sustituyen ni fusionan automáticamente esos datos locales; se conservan los cambios realizados en el dispositivo. Para obtener el árbol nuevo incluido en una versión, descarga primero una copia de seguridad y usa **Datos → Restaurar datos originales incluidos**.
+Al abrir por primera vez, la app copia el JSON incluido a IndexedDB. Las futuras actualizaciones del sitio no sustituyen automáticamente esos datos locales; solo se aplican correcciones familiares puntuales a fichas que coincidan con la identidad y grafía anteriores, conservando los cambios realizados en el dispositivo. Para obtener el árbol nuevo incluido en una versión, descarga primero una copia de seguridad y usa **Datos → Restaurar datos originales incluidos**.
 
 URL prevista: `https://USUARIO.github.io/familia-montano-espinoza/`
 
