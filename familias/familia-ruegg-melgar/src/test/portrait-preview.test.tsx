@@ -4,9 +4,13 @@ import { expect, it, vi } from "vitest";
 import { PortraitPreview } from "@/components/atlas/PortraitPreview";
 import { historicalPortrait } from "@/lib/historical-portrait";
 
-it("keeps the master portrait catalog empty", () => {
+it("matches only registered portraits", () => {
   expect(historicalPortrait("TEST-001")).toBeUndefined();
   expect(historicalPortrait("constructor")).toBeUndefined();
+  for (const [id, name] of [["I1", "Marcel Ruegg Melgar"], ["I2", "Bruno Ruegg Gheraldi"], ["I3", "Nadine Melgar"]]) {
+    expect(historicalPortrait(id)?.alt).toContain(name);
+    expect(historicalPortrait(id)?.url).toContain("portraits/" + id + ".jpg");
+  }
 });
 
 it("reuses the exact photo and restores focus without activating its card", async () => {
