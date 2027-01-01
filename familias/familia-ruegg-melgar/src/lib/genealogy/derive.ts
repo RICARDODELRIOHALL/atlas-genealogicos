@@ -137,7 +137,7 @@ export function derive(ds: Dataset): Derived {
     if (yc && yp && (yc - yp < 12 || yc - yp > 75))
       issues.push({ kind: "cronología", severity: "revisión", ids: [p.id, c.id], msg: `${p.fsId} ${p.name} (n. ${yp}) y su hijo/a ${c.fsId} ${c.name} (n. ${yc}): diferencia de ${yc - yp} años.` });
   }
-  return { byId, parents, children, unions, unionOf, generation, branches, issues };
+  return { byId, parents, children, unions, unionOf, generation, branches, issues, sourceById: new Map(ds.meta.sources.map(s => [s.id, s])) };
 }
 
 export function ancestorsOf(d: Derived, id: string): Set<string> {

@@ -138,7 +138,12 @@ export function PersonPanel({ d, id, appCount, onClose, goTo, actions, registere
           </section>
           <section className="rounded-md bg-secondary/60 p-3 text-sm">
             <h3 className="mb-1 text-xs uppercase tracking-widest text-gold">Fuentes y notas</h3>
-            <p>Fuentes: {p.sources.join(", ")}</p>
+            <p>Fuentes: {p.sources.filter(s => !s.startsWith("fs-doc-")).join(", ")}</p>
+            {p.sources.some(s => s.startsWith("fs-doc-")) && <details className="mt-2" open>
+              <summary className="cursor-pointer font-semibold text-gold">Referencias documentales de FamilySearch ({p.sources.filter(s => s.startsWith("fs-doc-")).length})</summary>
+              <p className="my-1 text-xs text-muted-foreground">Registros indexados, no cotejados con la imagen original; se conservan los datos y parentescos del árbol.</p>
+              <ul className="space-y-2">{p.sources.filter(s => s.startsWith("fs-doc-")).map(s => { const ref = d.sourceById?.get(s); return ref && /^https:\/\/familysearch\.org\/ark:\/61903\/1:1:[A-Z0-9-]+$/.test(ref.file) ? <li key={s}><a href={ref.file} target="_blank" rel="noopener noreferrer" className="underline text-gold text-xs">{ref.note} <ExternalLink className="inline h-3 w-3" /></a></li> : null; })}</ul>
+            </details>}
             {p.notes.map((n) => <p key={n} className="mt-1 text-muted-foreground">Observación: {n}</p>)}
           </section>
           <details className="text-xs">

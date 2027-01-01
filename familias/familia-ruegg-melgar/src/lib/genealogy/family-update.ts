@@ -26,8 +26,27 @@ function applyNameCorrection(local: Dataset, published: Dataset): Dataset {
   return next;
 }
 
+function applyDocumentReferences(local: Dataset, published: Dataset): Dataset {
+  const seedRoot = published.persons.find(p => p.id === "I1");
+  const root = local.persons.find(p => p.id === "I1");
+  if (!root || !seedRoot || root.name !== seedRoot.name) return local;
+  const references = new Map(published.meta.sources.filter(s => s.id.startsWith("fs-doc-")).map(s => [s.id,s]));
+  const seed = new Map(published.persons.filter(p => p.fsId).map(p => [p.fsId,p]));
+  const next = structuredClone(local);
+  let changed = false;
+  for (const p of next.persons) {
+    const match = seed.get(p.fsId);
+    if (!match || match.name !== p.name) continue;
+    for (const id of match.sources.filter(s => references.has(s))) {
+      if (!p.sources.includes(id)) { p.sources.push(id); changed = true; }
+      if (!next.meta.sources.some(s => s.id === id)) { next.meta.sources.push(structuredClone(references.get(id)!)); changed = true; }
+    }
+  }
+  return changed ? next : local;
+}
+
 export function applyFamilyUpdate(local: Dataset, published: Dataset): Dataset {
-  local = applyNameCorrection(local, published);
+  local = applyDocumentReferences(applyNameCorrection(local, published), published);
   if (local.meta.appliedUpdates?.includes(UPDATE)) return local;
   if (!["I1","I2","I3","I7"].every(id => {
     const existing = local.persons.find(p => p.id === id);

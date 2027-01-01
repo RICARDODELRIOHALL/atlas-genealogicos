@@ -20,6 +20,7 @@ export interface Dataset {
 }
 export interface Union { id: string; a: string; b: string; children: string[]; marriage: string; marriageVariants?: string[]; marriagePlace?: string; marriagePlaceVariants?: string[] }
 export interface Derived {
+  sourceById?: Map<SourceId, SourceInfo>;
   byId: Map<string, Person>;
   parents: Map<string, ParentLink[]>;
   children: Map<string, string[]>;

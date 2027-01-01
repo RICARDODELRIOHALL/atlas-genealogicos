@@ -38,3 +38,21 @@ it("updates the spelling in cached family copies without changing records or lin
  expect(after.unions).toEqual(prev.unions);
  expect(applyFamilyUpdate(after,published)).toBe(after);
 });
+it("adds verified index references only to matching existing profiles, without modifying the graph", () => {
+ const published = seed as unknown as Dataset;
+ const previous = structuredClone(published);
+ previous.meta.sources = previous.meta.sources.filter(s => !s.id.startsWith("fs-doc-"));
+ for (const p of previous.persons) p.sources = p.sources.filter(s => !s.startsWith("fs-doc-"));
+ previous.persons.find(p => p.fsId === "KCSQ-5Y7")!.notes.push("conservar nota local");
+ const after = applyFamilyUpdate(previous,published);
+ expect(after.meta.sources.filter(s => s.id.startsWith("fs-doc-"))).toHaveLength(53);
+ expect(after.persons.filter(p => p.sources.some(s => s.startsWith("fs-doc-")))).toHaveLength(14);
+ expect(after.persons.find(p => p.fsId === "KCSQ-5Y7")!.notes).toContain("conservar nota local");
+ expect(after.links).toEqual(previous.links);
+ expect(after.unions).toEqual(previous.unions);
+ expect(after.persons.length).toEqual(previous.persons.length);
+ expect(applyFamilyUpdate(after,published)).toBe(after);
+ const changed = structuredClone(previous);
+ changed.persons.find(p => p.fsId === "KCSQ-5Y7")!.fsId = "UNKNOWN";
+ expect(applyFamilyUpdate(changed,published).persons.find(p=>p.fsId==="UNKNOWN")!.sources.some(s=>s.startsWith("fs-doc-"))).toBe(false);
+});
