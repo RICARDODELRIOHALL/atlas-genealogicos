@@ -54,6 +54,19 @@ export function DirectAncestors({ d, root, designated, openPerson }: { d: Derive
             </button></div>
           </section>
         )}
+        {root === "I1" && /^Luis Montaño Espino[sz]a$/i.test(person.name) && (
+          <section aria-labelledby="linked-family-title" className="mt-4 rounded-xl border border-gold/50 bg-card p-3 sm:p-5">
+            <h2 id="linked-family-title" className="mb-2 font-serif text-xl font-semibold text-gold">Familia vinculada por matrimonio</h2>
+            <div className="flex items-center gap-3">
+              <img src="../familia-ruegg-melgar/portraits/I7.jpg" alt="Nadine Rüegg Melgar" width="48" height="52" loading="lazy" className="h-[52px] w-12 shrink-0 rounded object-cover" />
+              <div className="min-w-0">
+                <p className="font-semibold">Nadine Rüegg Melgar · Esposa</p>
+                <p className="text-sm text-muted-foreground">Consulta su ascendencia en el árbol de la familia Rüegg Melgar, que comparte con su hermano Marcel.</p>
+                <a href="../familia-ruegg-melgar/" className="mt-2 inline-block rounded-md border border-gold/60 bg-gold/10 px-3 py-2 text-sm font-semibold text-gold hover:bg-accent focus-visible:ring-2 focus-visible:ring-gold">Ver árbol de la familia Rüegg Melgar →</a>
+              </div>
+            </div>
+          </section>
+        )}
         {rows.map(({ label, groups }, index) => (
           <section key={label} aria-labelledby={`atlas-anc-${index}`} className="mt-6 border-t border-border pt-3">
             <h2 id={`atlas-anc-${index}`} className="mb-2 font-serif text-xl font-semibold text-gold">{label}</h2>
