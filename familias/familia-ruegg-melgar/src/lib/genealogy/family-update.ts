@@ -1,4 +1,5 @@
 import type { Dataset } from "./types";
+import { applyAscendance20270101 } from "./ascendance-update-20270101";
 
 const UPDATE = "ruegg-melgar-hermanos-2026-12-31";
 const IDS = new Set(["RM-BRUNO-HIJO"]);
@@ -64,7 +65,7 @@ function applyDocumentReferences(local: Dataset, published: Dataset): Dataset {
 
 export function applyFamilyUpdate(local: Dataset, published: Dataset): Dataset {
   local = applyDocumentReferences(applyNameCorrection(local, published), published);
-  if (local.meta.appliedUpdates?.includes(UPDATE)) return local;
+  if (local.meta.appliedUpdates?.includes(UPDATE)) return applyAscendance20270101(local);
   if (!["I1","I2","I3","I7"].every(id => {
     const existing = local.persons.find(p => p.id === id);
     const seed = published.persons.find(p => p.id === id);
@@ -88,5 +89,5 @@ export function applyFamilyUpdate(local: Dataset, published: Dataset): Dataset {
   if (source && !next.meta.sources.some(s => s.id === SOURCE)) next.meta.sources.push(structuredClone(source));
   if (next.meta.root === "I1") next.meta.rootColumnIds = [...new Set([...(next.meta.rootColumnIds ?? next.meta.siblings ?? ["I1"]), ...(published.meta.rootColumnIds ?? [])])];
   next.meta.appliedUpdates = [...(next.meta.appliedUpdates ?? []), UPDATE];
-  return next;
+  return applyAscendance20270101(next);
 }

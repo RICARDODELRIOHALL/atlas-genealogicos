@@ -15,7 +15,7 @@ it("merges the new brother into an older copy and preserves local changes", () =
  prev.unions = (prev.unions ?? []).filter(u => !String(u["id"]).startsWith("RM-"));
  prev.persons.find(p => p.id === "I1")!.notes = ["local note"];
  const after = applyFamilyUpdate(prev,published);
- expect(after.persons.length).toBe(98);
+ expect(after.persons.length).toBe(published.persons.length);
  expect(after.persons.find(p=>p.id === "I1")!.notes).toEqual(["local note"]);
  const d = derive(after);
  expect(principalSiblingIds(d,"I1",after.meta.rootColumnIds)).toEqual(["RM-BRUNO-HIJO","I7"]);
@@ -45,8 +45,8 @@ it("adds verified index references only to matching existing profiles, without m
  for (const p of previous.persons) p.sources = p.sources.filter(s => !s.startsWith("fs-doc-"));
  previous.persons.find(p => p.fsId === "KCSQ-5Y7")!.notes.push("conservar nota local");
  const after = applyFamilyUpdate(previous,published);
- expect(after.meta.sources.filter(s => s.id.startsWith("fs-doc-"))).toHaveLength(53);
- expect(after.persons.filter(p => p.sources.some(s => s.startsWith("fs-doc-")))).toHaveLength(14);
+ expect(after.meta.sources.filter(s => s.id.startsWith("fs-doc-"))).toHaveLength(92);
+ expect(after.persons.filter(p => p.sources.some(s => s.startsWith("fs-doc-")))).toHaveLength(18);
  expect(after.persons.find(p => p.fsId === "KCSQ-5Y7")!.notes).toContain("conservar nota local");
  expect(after.links).toEqual(previous.links);
  expect(after.unions).toEqual(previous.unions);

@@ -1,0 +1,4337 @@
+{
+  "id": "ruegg-melgar-fs-2027-01-01-g17",
+  "newPersons": [
+    {
+      "id": "FS-K6MG-PRD",
+      "fsId": "K6MG-PRD",
+      "name": "Jacob Kaegi",
+      "altNames": [
+        "Jacob Kägi",
+        "Jakob Kaegi"
+      ],
+      "sex": "M",
+      "birth": "1760-02-24",
+      "death": "1844-05-22",
+      "baptism": "1760-02-24",
+      "burial": "1844-05-24",
+      "birthPlace": "Bauma, Zürich, Suiza",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-L71S-GTN",
+      "fsId": "L71S-GTN",
+      "name": "Daniel Kägi",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1717",
+      "death": "1796",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-L78V-CT9",
+      "fsId": "L78V-CT9",
+      "name": "Dorothea Fuhrzer",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1733",
+      "death": "1771",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-K86B-KHP",
+      "fsId": "K86B-KHP",
+      "name": "Görg Rüegg",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1708",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-9H6S-F35",
+      "fsId": "9H6S-F35",
+      "name": "Elsbeth Rüegg",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1735",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-K8YQ-ZF3",
+      "fsId": "K8YQ-ZF3",
+      "name": "Jacob Rüegg",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1683",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-9MP3-66T",
+      "fsId": "9MP3-66T",
+      "name": "Anna Scheüchzer",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1688",
+      "death": "1748",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-2MG2-TFV",
+      "fsId": "2MG2-TFV",
+      "name": "Ulrich Rugg",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1622",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-2MG2-74P",
+      "fsId": "2MG2-74P",
+      "name": "Barbara Reimann",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1653",
+      "death": "1686",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-9M9S-7GV",
+      "fsId": "9M9S-7GV",
+      "name": "Hans Scheüchzer",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1650",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-9MP3-6X5",
+      "fsId": "9MP3-6X5",
+      "name": "Elsbeth Wolfensberger",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1652",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-L4T9-ZBQ",
+      "fsId": "L4T9-ZBQ",
+      "name": "Johanns Rugg",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LC59-61Q",
+      "fsId": "LC59-61Q",
+      "name": "Verena König",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1582",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-L7BN-Q17",
+      "fsId": "L7BN-Q17",
+      "name": "Hans Ulrich Reimann",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1622",
+      "death": "1698",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-2MG2-7M3",
+      "fsId": "2MG2-7M3",
+      "name": "Verena Thalmann",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1621",
+      "death": "1670",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-P7CV-69W",
+      "fsId": "P7CV-69W",
+      "name": "Hanns Ruppen",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GNL1-7BH",
+      "fsId": "GNL1-7BH",
+      "name": "Uli König",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LQ5V-VJG",
+      "fsId": "LQ5V-VJG",
+      "name": "Hans Ulrich Reimann",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1595",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LQ5V-VTQ",
+      "fsId": "LQ5V-VTQ",
+      "name": "Elsbeth Jucker",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1600",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-2MJ7-L7J",
+      "fsId": "2MJ7-L7J",
+      "name": "Simon Reimann von Turbenthal",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1564",
+      "death": "1620",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KLS3-PXJ",
+      "fsId": "KLS3-PXJ",
+      "name": "Margaret Rebsamen",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1571",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LH5Z-8Y7",
+      "fsId": "LH5Z-8Y7",
+      "name": "Hans Reiman",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1530",
+      "death": "1630",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-278Y-HX8",
+      "fsId": "278Y-HX8",
+      "name": "Adelheid Mueller",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1530-03-19",
+      "death": "antes de 1630",
+      "baptism": "1530-03-19",
+      "burial": "",
+      "birthPlace": "Turbenthal, Zürich, Suiza",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [
+        "La ficha de FamilySearch registra como padres a Felix Muller y Magdalena Rykenmann. El mismo ID de Magdalena aparece también por la rama de Hans Reiman; posible colapso de ascendencia o discrepancia de registros no resuelta."
+      ],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LLM2-K7X",
+      "fsId": "LLM2-K7X",
+      "name": "Hans Heinrich Reiman",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1500",
+      "death": "1531",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-PXRD-9HP",
+      "fsId": "PXRD-9HP",
+      "name": "Magdalena Rykenmann",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1504",
+      "death": "1570",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-PX5T-GXY",
+      "fsId": "PX5T-GXY",
+      "name": "Felix Muller",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1502",
+      "death": "1560",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GC3Q-NP1",
+      "fsId": "GC3Q-NP1",
+      "name": "Johannes Jacobus Reimann",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1480",
+      "death": "1508",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GC3Q-CHC",
+      "fsId": "GC3Q-CHC",
+      "name": "Ursula Manrana",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1480",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LC54-TQC",
+      "fsId": "LC54-TQC",
+      "name": "Heinrich Kägi",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1671",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LH6T-9CR",
+      "fsId": "LH6T-9CR",
+      "name": "Anna Rüegg",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1669",
+      "death": "1719",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LZ8B-YDS",
+      "fsId": "LZ8B-YDS",
+      "name": "Hans Jacob Furrer",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1704",
+      "death": "1774",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KF53-QXN",
+      "fsId": "KF53-QXN",
+      "name": "Barbara Kaegi",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1710",
+      "death": "1774",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LH6T-9LQ",
+      "fsId": "LH6T-9LQ",
+      "name": "Hans Jacob Kagi",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1647",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-K84T-1Z6",
+      "fsId": "K84T-1Z6",
+      "name": "Anna Rüegg",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1648",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KGM5-LM9",
+      "fsId": "KGM5-LM9",
+      "name": "Hans Rüegg",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1635-08",
+      "death": "",
+      "baptism": "1635-08-11",
+      "burial": "",
+      "birthPlace": "Bauma, Zürich, Suiza",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01",
+        "fs-doc-6F84-6VHW",
+        "fs-doc-6F8Z-X4NL",
+        "fs-doc-6F8Z-67M1",
+        "fs-doc-6F8Z-X4FQ",
+        "fs-doc-6F8Z-XH4D",
+        "fs-doc-6F8Z-3RFG",
+        "fs-doc-6F8Z-HR8Q",
+        "fs-doc-6F8Z-W2LW"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LHQT-TK4",
+      "fsId": "LHQT-TK4",
+      "name": "Catharina Bossart",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1630",
+      "death": "1710-01-10",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Bauma, Zürich, Suiza",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01",
+        "fs-doc-6F84-6VH4",
+        "fs-doc-6F8Z-X4NG",
+        "fs-doc-6F8Z-6799",
+        "fs-doc-6F8Z-X4FW",
+        "fs-doc-6F8Z-XH46",
+        "fs-doc-6F8Z-3RFP",
+        "fs-doc-6F8Z-HR8W",
+        "fs-doc-6F8Z-W2LC"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KNQW-97B",
+      "fsId": "KNQW-97B",
+      "name": "Ulrich Furrer",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1669",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KHTY-X13",
+      "fsId": "KHTY-X13",
+      "name": "Regula Mueller",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1673",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LCT1-JTG",
+      "fsId": "LCT1-JTG",
+      "name": "Jörg Kägi",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1672",
+      "death": "1733",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KZXW-W3Y",
+      "fsId": "KZXW-W3Y",
+      "name": "Regula Rüegg",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1673",
+      "death": "1732",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KZ66-JW7",
+      "fsId": "KZ66-JW7",
+      "name": "Heinrich Kägi \"von Gublen\"",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1621",
+      "death": "1682",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KZZ1-2JF",
+      "fsId": "KZZ1-2JF",
+      "name": "Anna Strehler",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1624",
+      "death": "1700",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KCML-8JS",
+      "fsId": "KCML-8JS",
+      "name": "Jacob Kägi \"Schuhmacher zu Gublen\"",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1592",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KHGW-P7K",
+      "fsId": "KHGW-P7K",
+      "name": "Anna Oberholzer",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1596",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LHD4-F49",
+      "fsId": "LHD4-F49",
+      "name": "Hans Furrer",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1631",
+      "death": "1718",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KC5K-949",
+      "fsId": "KC5K-949",
+      "name": "Magdalena Rüegg",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1638",
+      "death": "1731",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KHZ9-1V7",
+      "fsId": "KHZ9-1V7",
+      "name": "Ulrich Furrer",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1607",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-K4KM-WBJ",
+      "fsId": "K4KM-WBJ",
+      "name": "Anna Keller",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1609",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KDBF-6GR",
+      "fsId": "KDBF-6GR",
+      "name": "Hanns Rüegg",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1608",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KCHM-VZS",
+      "fsId": "KCHM-VZS",
+      "name": "Elsbeth Ott",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1609",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-L4T9-X6W",
+      "fsId": "L4T9-X6W",
+      "name": "Fridi Furrer",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1583",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-MFDR-BWL",
+      "fsId": "MFDR-BWL",
+      "name": "Agatha Sporri",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1569",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LTKZ-TBF",
+      "fsId": "LTKZ-TBF",
+      "name": "Marx Furrer",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1558",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-M8N1-HN6",
+      "fsId": "M8N1-HN6",
+      "name": "Mrs. Marx Furrer",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1564",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [
+        "FamilySearch conserva una designación provisional; no se conoce el nombre propio."
+      ],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KZNG-BHZ",
+      "fsId": "KZNG-BHZ",
+      "name": "Hans Spoerri",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1549",
+      "death": "1606",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KZY7-B9S",
+      "fsId": "KZY7-B9S",
+      "name": "Mrs. Hans Spoerri",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1553",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [
+        "FamilySearch conserva una designación provisional; no se conoce el nombre propio."
+      ],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GJ16-QVX",
+      "fsId": "GJ16-QVX",
+      "name": "Hans Rüegg",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1577",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LHQZ-7ND",
+      "fsId": "LHQZ-7ND",
+      "name": "Regula Spoerri",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1581",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LHSW-64R",
+      "fsId": "LHSW-64R",
+      "name": "Hans Ott",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1572",
+      "death": "1640",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-K23Y-DQ1",
+      "fsId": "K23Y-DQ1",
+      "name": "Magdalena Hoppler",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1583",
+      "death": "1636",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LWYZ-QTX",
+      "fsId": "LWYZ-QTX",
+      "name": "Hans Rüegg",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1548",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KD9M-FWF",
+      "fsId": "KD9M-FWF",
+      "name": "Mrs Hans Rüegg",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1556",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [
+        "FamilySearch conserva una designación provisional; no se conoce el nombre propio."
+      ],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KGC3-NDD",
+      "fsId": "KGC3-NDD",
+      "name": "Hans Spoerri",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1561",
+      "death": "1610",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-9WYJ-TRF",
+      "fsId": "9WYJ-TRF",
+      "name": "Anna Ruembelin",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1561",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LCTY-Z9M",
+      "fsId": "LCTY-Z9M",
+      "name": "Hans Ott",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1545",
+      "death": "1600",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LH1T-SXC",
+      "fsId": "LH1T-SXC",
+      "name": "Barbell Hess",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1549",
+      "death": "1616",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-K429-1TC",
+      "fsId": "K429-1TC",
+      "name": "Peter Hoppler",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1560",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KCKZ-VGS",
+      "fsId": "KCKZ-VGS",
+      "name": "Magdalena Groß",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1565",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-MQ7C-ZSR",
+      "fsId": "MQ7C-ZSR",
+      "name": "Hans Ott",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1520",
+      "death": "1600",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GX3C-GTQ",
+      "fsId": "GX3C-GTQ",
+      "name": "Anna Maria Bosshard",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1525",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GXSY-LJX",
+      "fsId": "GXSY-LJX",
+      "name": "Jacob Hess",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GXSY-P25",
+      "fsId": "GXSY-P25",
+      "name": "Katharina Moos",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KXZC-4LL",
+      "fsId": "KXZC-4LL",
+      "name": "Peter Ott",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1495",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-CCDX-Q4T",
+      "fsId": "CCDX-Q4T",
+      "name": "Ms. Peter Ott",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1495",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [
+        "FamilySearch conserva una designación provisional; no se conoce el nombre propio."
+      ],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-K8NR-P3N",
+      "fsId": "K8NR-P3N",
+      "name": "Hans Kägi",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1633",
+      "death": "1711",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LCT1-JV3",
+      "fsId": "LCT1-JV3",
+      "name": "Elisabetha Manz",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1642",
+      "death": "1701",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-9M96-KSC",
+      "fsId": "9M96-KSC",
+      "name": "Hans Jacob Rüegg",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1628",
+      "death": "1717",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KFRC-GV7",
+      "fsId": "KFRC-GV7",
+      "name": "Barbara Wismer",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1630",
+      "death": "1703",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GH47-HHJ",
+      "fsId": "GH47-HHJ",
+      "name": "Hans Kägi \"von Lipperschwendi\"",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1592",
+      "death": "1668",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GH47-5N7",
+      "fsId": "GH47-5N7",
+      "name": "Elsbeth Rüegg",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1607",
+      "death": "1675",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GSBW-DP2",
+      "fsId": "GSBW-DP2",
+      "name": "Hans Jacob Manz",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1616",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GSBW-45Y",
+      "fsId": "GSBW-45Y",
+      "name": "Maria Bradt",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1621",
+      "death": "1653",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GNGH-2J5",
+      "fsId": "GNGH-2J5",
+      "name": "Peter Rüegg",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1586",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GNGH-67Y",
+      "fsId": "GNGH-67Y",
+      "name": "Elsbeth Senn",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1591",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KHYG-KFJ",
+      "fsId": "KHYG-KFJ",
+      "name": "Burkhard Wismer",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1592",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KFRH-SYM",
+      "fsId": "KFRH-SYM",
+      "name": "Apolonia Wirt",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1595",
+      "death": "1670",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KZHJ-9JB",
+      "fsId": "KZHJ-9JB",
+      "name": "Jacob Wismer",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1560",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KCMZ-61L",
+      "fsId": "KCMZ-61L",
+      "name": "Madalena Mueller",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1564",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KLY8-L6R",
+      "fsId": "KLY8-L6R",
+      "name": "Heinrich Wirt",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1571",
+      "death": "1649",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-MM2H-RFN",
+      "fsId": "MM2H-RFN",
+      "name": "Anna Haumann",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1573",
+      "death": "1660",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-9VH1-HYC",
+      "fsId": "9VH1-HYC",
+      "name": "Hans Mueller",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1533",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-MKJ2-YG4",
+      "fsId": "MKJ2-YG4",
+      "name": "Fronegg Eggensberger",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1537",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-M4N6-P33",
+      "fsId": "M4N6-P33",
+      "name": "Rudolf Furrer",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1637",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-K811-2FH",
+      "fsId": "K811-2FH",
+      "name": "Elsbeth Rupper",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1638",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GLGW-C8M",
+      "fsId": "GLGW-C8M",
+      "name": "Görg Stiefel",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-MRJR-D3X",
+      "fsId": "MRJR-D3X",
+      "name": "Catharina Rodmann",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1637",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-K4BX-Y8H",
+      "fsId": "K4BX-Y8H",
+      "name": "Joerg Rupper",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1606",
+      "death": "1690",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KHY3-64S",
+      "fsId": "KHY3-64S",
+      "name": "Verena Buchi",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1616",
+      "death": "1680",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-GLGM-QPZ",
+      "fsId": "GLGM-QPZ",
+      "name": "Martin Robmann",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1602",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-KC5P-RKJ",
+      "fsId": "KC5P-RKJ",
+      "name": "Anna Scheÿder",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1606",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-9MS7-1KK",
+      "fsId": "9MS7-1KK",
+      "name": "Caspar Schnÿder",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1574",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-MRJR-DSW",
+      "fsId": "MRJR-DSW",
+      "name": "Verena Bollingerin",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1578",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-M8LC-KWB",
+      "fsId": "M8LC-KWB",
+      "name": "Marx Knecht",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1611",
+      "death": "1715",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [
+        "La longevidad consignada en FamilySearch es excepcional; fechas pendientes de revisar en documentos originales."
+      ],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-K8LY-27C",
+      "fsId": "K8LY-27C",
+      "name": "Anna Graf",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-LHDC-GW9",
+      "fsId": "LHDC-GW9",
+      "name": "Hans Rudolf Knecht",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1587",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    },
+    {
+      "id": "FS-PVCM-J19",
+      "fsId": "PVCM-J19",
+      "name": "Gabriela Melgar",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ],
+      "originals": [],
+      "verification": "familysearch"
+    }
+  ],
+  "changedPersons": [
+    {
+      "before": {
+        "id": "I9",
+        "fsId": "PVHN-4LT",
+        "name": "Melgar",
+        "altNames": [],
+        "sex": "M",
+        "birth": "",
+        "death": "",
+        "baptism": "",
+        "burial": "",
+        "birthPlace": "",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg"
+        ],
+        "originals": []
+      },
+      "after": {
+        "id": "I9",
+        "fsId": "PVHN-4LT",
+        "name": "Antonio Mendoza Mejía",
+        "altNames": [
+          "Melgar"
+        ],
+        "sex": "M",
+        "birth": "",
+        "death": "",
+        "baptism": "",
+        "burial": "",
+        "birthPlace": "",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [
+          "Identificado con este nombre en la ficha FamilySearch del padre de Jaime Melgar Hernández; la base inicial solo decía Melgar. Pendiente cotejo documental."
+        ],
+        "sources": [
+          "rm-marcel-ruegg",
+          "fs-pedigree-2027-01-01"
+        ],
+        "originals": []
+      }
+    },
+    {
+      "before": {
+        "id": "I11",
+        "fsId": "PVHN-L6S",
+        "name": "Feliz Gonzalez",
+        "altNames": [],
+        "sex": "M",
+        "birth": "",
+        "death": "",
+        "baptism": "",
+        "burial": "",
+        "birthPlace": "",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg"
+        ],
+        "originals": []
+      },
+      "after": {
+        "id": "I11",
+        "fsId": "PVHN-L6S",
+        "name": "Félix González",
+        "altNames": [
+          "Feliz Gonzalez",
+          "Felix Gonzalez"
+        ],
+        "sex": "M",
+        "birth": "",
+        "death": "",
+        "baptism": "",
+        "burial": "",
+        "birthPlace": "",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg",
+          "fs-pedigree-2027-01-01"
+        ],
+        "originals": []
+      }
+    },
+    {
+      "before": {
+        "id": "I44",
+        "fsId": "KN35-KHC",
+        "name": "Katharina Kagi",
+        "altNames": [],
+        "sex": "F",
+        "birth": "1793-01-20",
+        "death": "1852-10-06",
+        "baptism": "1793-01-20",
+        "burial": "1852-10-10",
+        "birthPlace": "Bauma,Zurich,Switzerland",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg"
+        ],
+        "originals": []
+      },
+      "after": {
+        "id": "I44",
+        "fsId": "KN35-KHC",
+        "name": "Katharina Kagi",
+        "altNames": [],
+        "sex": "F",
+        "birth": "1793-01-20",
+        "death": "1852-10-06",
+        "baptism": "1793-01-20",
+        "burial": "1852-10-10",
+        "birthPlace": "Bauma,Zurich,Switzerland",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [
+          "FamilySearch muestra a Jacob Kaegi (K6MG-PRD, 1760–1844) y Regula Rüegg como pareja principal; también registra el perfil alternativo Jacob Kägi (GRBG-QFS, 1761). Se representa la ruta principal y se conserva el identificador alternativo para revisión."
+        ],
+        "sources": [
+          "rm-marcel-ruegg",
+          "fs-pedigree-2027-01-01"
+        ],
+        "originals": []
+      }
+    },
+    {
+      "before": {
+        "id": "I65",
+        "fsId": "K8BF-TFP",
+        "name": "Jakob Rüegg",
+        "altNames": [],
+        "sex": "M",
+        "birth": "ca. 1750",
+        "death": "",
+        "baptism": "",
+        "burial": "",
+        "birthPlace": "Wellenau, Bauma, Zürich, Switzerland",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg"
+        ],
+        "originals": []
+      },
+      "after": {
+        "id": "I65",
+        "fsId": "K8BF-TFP",
+        "name": "Jakob Rüegg",
+        "altNames": [],
+        "sex": "M",
+        "birth": "ca. 1750",
+        "death": "",
+        "baptism": "",
+        "burial": "",
+        "birthPlace": "Wellenau, Bauma, Zürich, Switzerland",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg",
+          "fs-doc-6F84-L3Q3",
+          "fs-doc-6F84-DVY8",
+          "fs-doc-6F84-P42R",
+          "fs-doc-6F84-K4X2",
+          "fs-doc-6F84-BL41",
+          "fs-doc-6F84-RPS6",
+          "fs-doc-6F84-TFZ4",
+          "fs-doc-6F84-LX8Q",
+          "fs-doc-6F84-TQH3",
+          "fs-doc-6F8M-LTWK",
+          "fs-doc-6F8Z-YDHY"
+        ],
+        "originals": []
+      }
+    },
+    {
+      "before": {
+        "id": "I66",
+        "fsId": "KZKY-SB4",
+        "name": "Susanna Diener",
+        "altNames": [],
+        "sex": "F",
+        "birth": "1757-03-13",
+        "death": "1822-03-20",
+        "baptism": "1757-03-13",
+        "burial": "",
+        "birthPlace": "Dussnang, Tg., Swtz.",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg"
+        ],
+        "originals": []
+      },
+      "after": {
+        "id": "I66",
+        "fsId": "KZKY-SB4",
+        "name": "Susanna Diener",
+        "altNames": [],
+        "sex": "F",
+        "birth": "1757-03-13",
+        "death": "1822-03-20",
+        "baptism": "1757-03-13",
+        "burial": "1822-03-22",
+        "birthPlace": "Dussnang, Tg., Swtz.",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg",
+          "fs-pedigree-2027-01-01",
+          "fs-doc-6FZL-6B5Q",
+          "fs-doc-6F84-L3Q7",
+          "fs-doc-6F84-DVYD",
+          "fs-doc-6F84-P42T",
+          "fs-doc-6F84-K4XG",
+          "fs-doc-6F84-BLHM",
+          "fs-doc-6F84-RPSX",
+          "fs-doc-6F84-TFZH",
+          "fs-doc-6F84-LX8W",
+          "fs-doc-6F84-TQH4",
+          "fs-doc-6F89-S868",
+          "fs-doc-6F8Z-YDHT"
+        ],
+        "originals": []
+      }
+    },
+    {
+      "before": {
+        "id": "I68",
+        "fsId": "9S8D-MY8",
+        "name": "Regula Rüegg",
+        "altNames": [],
+        "sex": "F",
+        "birth": "1765-05-06",
+        "death": "1833-12-09",
+        "baptism": "1765-10-27",
+        "burial": "1833-12-12",
+        "birthPlace": "Bauma, Zurich, Switz.",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg"
+        ],
+        "originals": []
+      },
+      "after": {
+        "id": "I68",
+        "fsId": "9S8D-MY8",
+        "name": "Regula Rüegg",
+        "altNames": [],
+        "sex": "F",
+        "birth": "1765-05-06",
+        "death": "1833-12-09",
+        "baptism": "1765-10-27",
+        "burial": "1833-12-12",
+        "birthPlace": "Bauma, Zurich, Switz.",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [
+          "FamilySearch muestra a Görg Rüegg (K86B-KHP) y Elsbeth Rüegg (9H6S-F35) como pareja parental principal; conserva una filiación alternativa a Hans Jacob Rüegg (MBCT-PVH) y Susanna Kündig (L7LP-LNV). La ruta principal se refleja en el árbol, pendiente cotejo documental."
+        ],
+        "sources": [
+          "rm-marcel-ruegg",
+          "fs-pedigree-2027-01-01"
+        ],
+        "originals": []
+      }
+    },
+    {
+      "before": {
+        "id": "I118",
+        "fsId": "KZFD-1BL",
+        "name": "Hans Jacob Diener",
+        "altNames": [],
+        "sex": "M",
+        "birth": "",
+        "death": "1787-12-25",
+        "baptism": "1722-05-10",
+        "burial": "",
+        "birthPlace": "",
+        "deathPlace": "Zürich, Switzerland",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg"
+        ],
+        "originals": []
+      },
+      "after": {
+        "id": "I118",
+        "fsId": "KZFD-1BL",
+        "name": "Hans Jacob Diener",
+        "altNames": [],
+        "sex": "M",
+        "birth": "1722",
+        "death": "1787-12-25",
+        "baptism": "1722-05-10",
+        "burial": "",
+        "birthPlace": "",
+        "deathPlace": "Zürich, Switzerland",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg",
+          "fs-pedigree-2027-01-01"
+        ],
+        "originals": []
+      }
+    },
+    {
+      "before": {
+        "id": "I146",
+        "fsId": "L4WY-P7D",
+        "name": "Dorothea Spoerri",
+        "altNames": [],
+        "sex": "F",
+        "birth": "1727-09-27",
+        "death": "1777-09-22",
+        "baptism": "",
+        "burial": "",
+        "birthPlace": "Baeretswil, Zurich, Switzerland",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg",
+          "fs-doc-66V9-837F",
+          "fs-doc-66V9-6HPB",
+          "fs-doc-66V9-8N2R",
+          "fs-doc-66V9-HQK6",
+          "fs-doc-66V9-JKQM",
+          "fs-doc-66V9-CC4P"
+        ],
+        "originals": []
+      },
+      "after": {
+        "id": "I146",
+        "fsId": "L4WY-P7D",
+        "name": "Dorothea Spoerri",
+        "altNames": [],
+        "sex": "F",
+        "birth": "1727-09-27",
+        "death": "1777-09-22",
+        "baptism": "1727-09-30",
+        "burial": "1777-09-22",
+        "birthPlace": "Baeretswil, Zurich, Switzerland",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg",
+          "fs-doc-66V9-837F",
+          "fs-doc-66V9-6HPB",
+          "fs-doc-66V9-8N2R",
+          "fs-doc-66V9-HQK6",
+          "fs-doc-66V9-JKQM",
+          "fs-doc-66V9-CC4P",
+          "fs-pedigree-2027-01-01"
+        ],
+        "originals": []
+      }
+    },
+    {
+      "before": {
+        "id": "I151",
+        "fsId": "GL7X-FKG",
+        "name": "Anna Egli",
+        "altNames": [],
+        "sex": "F",
+        "birth": "1731",
+        "death": "",
+        "baptism": "",
+        "burial": "1799-04-25",
+        "birthPlace": "",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg"
+        ],
+        "originals": []
+      },
+      "after": {
+        "id": "I151",
+        "fsId": "GL7X-FKG",
+        "name": "Anna Egli",
+        "altNames": [],
+        "sex": "F",
+        "birth": "1731",
+        "death": "",
+        "baptism": "",
+        "burial": "1799-04-25",
+        "birthPlace": "",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg",
+          "fs-pedigree-2027-01-01"
+        ],
+        "originals": []
+      }
+    },
+    {
+      "before": {
+        "id": "I221",
+        "fsId": "KHBG-2HW",
+        "name": "Susanna Schneider",
+        "altNames": [],
+        "sex": "F",
+        "birth": "1689",
+        "death": "",
+        "baptism": "",
+        "burial": "1770-04-29",
+        "birthPlace": "",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg"
+        ],
+        "originals": []
+      },
+      "after": {
+        "id": "I221",
+        "fsId": "KHBG-2HW",
+        "name": "Susanna Schneider",
+        "altNames": [],
+        "sex": "F",
+        "birth": "1689",
+        "death": "1770",
+        "baptism": "",
+        "burial": "1770-04-29",
+        "birthPlace": "",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg",
+          "fs-pedigree-2027-01-01"
+        ],
+        "originals": []
+      }
+    },
+    {
+      "before": {
+        "id": "I257",
+        "fsId": "KCX1-65M",
+        "name": "Hans Heinrich Peter",
+        "altNames": [],
+        "sex": "M",
+        "birth": "",
+        "death": "",
+        "baptism": "1672-07-28",
+        "burial": "",
+        "birthPlace": "",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg"
+        ],
+        "originals": []
+      },
+      "after": {
+        "id": "I257",
+        "fsId": "KCX1-65M",
+        "name": "Hans Heinrich Peter",
+        "altNames": [],
+        "sex": "M",
+        "birth": "1672",
+        "death": "",
+        "baptism": "1672-07-28",
+        "burial": "",
+        "birthPlace": "",
+        "deathPlace": "",
+        "marriage": "",
+        "marriagePlace": "",
+        "notes": [],
+        "sources": [
+          "rm-marcel-ruegg",
+          "fs-pedigree-2027-01-01"
+        ],
+        "originals": []
+      }
+    }
+  ],
+  "removedPersons": [
+    {
+      "id": "I67",
+      "fsId": "GRBG-QFS",
+      "name": "Jacob Kägi",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1761",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "Bauma, Zürich, Switzerland",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-marcel-ruegg"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I113",
+      "fsId": "MBCT-PVH",
+      "name": "Hans Jacob Rüegg",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-marcel-ruegg"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I121",
+      "fsId": "L7LP-LNV",
+      "name": "Susanna Kündig",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1735-02-06",
+      "death": "1800-09-28",
+      "baptism": "1735-02-06",
+      "burial": "1800-09-28",
+      "birthPlace": "Hoernen-Bauma, Zurich, Switzerland",
+      "deathPlace": "Lipperschwendi, Zurich, Switzerland",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-marcel-ruegg"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I202",
+      "fsId": "LZLW-Y1P",
+      "name": "Jacob Kündig",
+      "altNames": [],
+      "sex": "M",
+      "birth": "1698-03",
+      "death": "",
+      "baptism": "1698-03-27",
+      "burial": "",
+      "birthPlace": "Bauma, Zürich, Switzerland",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-marcel-ruegg"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I203",
+      "fsId": "LZLW-YPT",
+      "name": "Regula Krauer",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1703",
+      "death": "1786-01",
+      "baptism": "",
+      "burial": "1786-01-08",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-marcel-ruegg"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I291",
+      "fsId": "9J7G-LMN",
+      "name": "Barbara Bosshard",
+      "altNames": [],
+      "sex": "F",
+      "birth": "1672",
+      "death": "1741-01-19",
+      "baptism": "",
+      "burial": "1741-01-19",
+      "birthPlace": "Hittnau,Zuerich,Switzerland",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-marcel-ruegg"
+      ],
+      "originals": []
+    },
+    {
+      "id": "I293",
+      "fsId": "KF58-7KB",
+      "name": "Heinrich Kuendig",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "1738-03-27",
+      "baptism": "1677-03-03",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "rm-marcel-ruegg"
+      ],
+      "originals": []
+    }
+  ],
+  "addedLinks": [
+    {
+      "child": "I44",
+      "parent": "FS-K6MG-PRD",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-K6MG-PRD",
+      "parent": "FS-L71S-GTN",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-K6MG-PRD",
+      "parent": "FS-L78V-CT9",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "I68",
+      "parent": "FS-K86B-KHP",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "I68",
+      "parent": "FS-9H6S-F35",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-K86B-KHP",
+      "parent": "FS-K8YQ-ZF3",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-K86B-KHP",
+      "parent": "FS-9MP3-66T",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-9H6S-F35",
+      "parent": "I218",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-9H6S-F35",
+      "parent": "I221",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-K8YQ-ZF3",
+      "parent": "FS-2MG2-TFV",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-K8YQ-ZF3",
+      "parent": "FS-2MG2-74P",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-9MP3-66T",
+      "parent": "FS-9M9S-7GV",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-9MP3-66T",
+      "parent": "FS-9MP3-6X5",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-2MG2-TFV",
+      "parent": "FS-L4T9-ZBQ",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-2MG2-TFV",
+      "parent": "FS-LC59-61Q",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-2MG2-74P",
+      "parent": "FS-L7BN-Q17",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-2MG2-74P",
+      "parent": "FS-2MG2-7M3",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-L4T9-ZBQ",
+      "parent": "FS-P7CV-69W",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LC59-61Q",
+      "parent": "FS-GNL1-7BH",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-L7BN-Q17",
+      "parent": "FS-LQ5V-VJG",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-L7BN-Q17",
+      "parent": "FS-LQ5V-VTQ",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LQ5V-VJG",
+      "parent": "FS-2MJ7-L7J",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LQ5V-VJG",
+      "parent": "FS-KLS3-PXJ",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-2MJ7-L7J",
+      "parent": "FS-LH5Z-8Y7",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-2MJ7-L7J",
+      "parent": "FS-278Y-HX8",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LH5Z-8Y7",
+      "parent": "FS-LLM2-K7X",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LH5Z-8Y7",
+      "parent": "FS-PXRD-9HP",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-278Y-HX8",
+      "parent": "FS-PX5T-GXY",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-278Y-HX8",
+      "parent": "FS-PXRD-9HP",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LLM2-K7X",
+      "parent": "FS-GC3Q-NP1",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LLM2-K7X",
+      "parent": "FS-GC3Q-CHC",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-L71S-GTN",
+      "parent": "FS-LC54-TQC",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-L71S-GTN",
+      "parent": "FS-LH6T-9CR",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-L78V-CT9",
+      "parent": "FS-LZ8B-YDS",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-L78V-CT9",
+      "parent": "FS-KF53-QXN",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LC54-TQC",
+      "parent": "FS-LH6T-9LQ",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LC54-TQC",
+      "parent": "FS-K84T-1Z6",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LH6T-9CR",
+      "parent": "FS-KGM5-LM9",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LH6T-9CR",
+      "parent": "FS-LHQT-TK4",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LZ8B-YDS",
+      "parent": "FS-KNQW-97B",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LZ8B-YDS",
+      "parent": "FS-KHTY-X13",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KF53-QXN",
+      "parent": "FS-LCT1-JTG",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KF53-QXN",
+      "parent": "FS-KZXW-W3Y",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LH6T-9LQ",
+      "parent": "FS-KZ66-JW7",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LH6T-9LQ",
+      "parent": "FS-KZZ1-2JF",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KZ66-JW7",
+      "parent": "FS-KCML-8JS",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KZ66-JW7",
+      "parent": "FS-KHGW-P7K",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KNQW-97B",
+      "parent": "FS-LHD4-F49",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KNQW-97B",
+      "parent": "FS-KC5K-949",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LHD4-F49",
+      "parent": "FS-KHZ9-1V7",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LHD4-F49",
+      "parent": "FS-K4KM-WBJ",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KC5K-949",
+      "parent": "FS-KDBF-6GR",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KC5K-949",
+      "parent": "FS-KCHM-VZS",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KHZ9-1V7",
+      "parent": "FS-L4T9-X6W",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KHZ9-1V7",
+      "parent": "FS-MFDR-BWL",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-L4T9-X6W",
+      "parent": "FS-LTKZ-TBF",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-L4T9-X6W",
+      "parent": "FS-M8N1-HN6",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-MFDR-BWL",
+      "parent": "FS-KZNG-BHZ",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-MFDR-BWL",
+      "parent": "FS-KZY7-B9S",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KDBF-6GR",
+      "parent": "FS-GJ16-QVX",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KDBF-6GR",
+      "parent": "FS-LHQZ-7ND",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KCHM-VZS",
+      "parent": "FS-LHSW-64R",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KCHM-VZS",
+      "parent": "FS-K23Y-DQ1",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-GJ16-QVX",
+      "parent": "FS-LWYZ-QTX",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-GJ16-QVX",
+      "parent": "FS-KD9M-FWF",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LHQZ-7ND",
+      "parent": "FS-KGC3-NDD",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LHQZ-7ND",
+      "parent": "FS-9WYJ-TRF",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LHSW-64R",
+      "parent": "FS-LCTY-Z9M",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LHSW-64R",
+      "parent": "FS-LH1T-SXC",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-K23Y-DQ1",
+      "parent": "FS-K429-1TC",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-K23Y-DQ1",
+      "parent": "FS-KCKZ-VGS",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LCTY-Z9M",
+      "parent": "FS-MQ7C-ZSR",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LCTY-Z9M",
+      "parent": "FS-GX3C-GTQ",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LH1T-SXC",
+      "parent": "FS-GXSY-LJX",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LH1T-SXC",
+      "parent": "FS-GXSY-P25",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-MQ7C-ZSR",
+      "parent": "FS-KXZC-4LL",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-MQ7C-ZSR",
+      "parent": "FS-CCDX-Q4T",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LCT1-JTG",
+      "parent": "FS-K8NR-P3N",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LCT1-JTG",
+      "parent": "FS-LCT1-JV3",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KZXW-W3Y",
+      "parent": "FS-9M96-KSC",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KZXW-W3Y",
+      "parent": "FS-KFRC-GV7",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-K8NR-P3N",
+      "parent": "FS-GH47-HHJ",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-K8NR-P3N",
+      "parent": "FS-GH47-5N7",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LCT1-JV3",
+      "parent": "FS-GSBW-DP2",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-LCT1-JV3",
+      "parent": "FS-GSBW-45Y",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-9M96-KSC",
+      "parent": "FS-GNGH-2J5",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-9M96-KSC",
+      "parent": "FS-GNGH-67Y",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KFRC-GV7",
+      "parent": "FS-KHYG-KFJ",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KFRC-GV7",
+      "parent": "FS-KFRH-SYM",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KHYG-KFJ",
+      "parent": "FS-KZHJ-9JB",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KHYG-KFJ",
+      "parent": "FS-KCMZ-61L",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KFRH-SYM",
+      "parent": "FS-KLY8-L6R",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KFRH-SYM",
+      "parent": "FS-MM2H-RFN",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KCMZ-61L",
+      "parent": "FS-9VH1-HYC",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KCMZ-61L",
+      "parent": "FS-MKJ2-YG4",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "I248",
+      "parent": "FS-M4N6-P33",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "I248",
+      "parent": "FS-K811-2FH",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "I249",
+      "parent": "FS-GLGW-C8M",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "I249",
+      "parent": "FS-MRJR-D3X",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-K811-2FH",
+      "parent": "FS-K4BX-Y8H",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-K811-2FH",
+      "parent": "FS-KHY3-64S",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-MRJR-D3X",
+      "parent": "FS-GLGM-QPZ",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-MRJR-D3X",
+      "parent": "FS-KC5P-RKJ",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KC5P-RKJ",
+      "parent": "FS-9MS7-1KK",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-KC5P-RKJ",
+      "parent": "FS-MRJR-DSW",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "I321",
+      "parent": "FS-M8LC-KWB",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "I321",
+      "parent": "FS-K8LY-27C",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "FS-M8LC-KWB",
+      "parent": "FS-LHDC-GW9",
+      "role": "padre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "child": "I6",
+      "parent": "FS-PVCM-J19",
+      "role": "madre",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    }
+  ],
+  "removedLinks": [
+    {
+      "child": "I4",
+      "parent": "I5",
+      "role": "padre",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "child": "I10",
+      "parent": "I14",
+      "role": "padre",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "child": "I11",
+      "parent": "I12",
+      "role": "madre",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "child": "I44",
+      "parent": "I67",
+      "role": "padre",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "child": "I68",
+      "parent": "I113",
+      "role": "padre",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "child": "I68",
+      "parent": "I121",
+      "role": "madre",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "child": "I121",
+      "parent": "I202",
+      "role": "padre",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "child": "I121",
+      "parent": "I203",
+      "role": "madre",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "child": "I202",
+      "parent": "I293",
+      "role": "padre",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "child": "I202",
+      "parent": "I291",
+      "role": "madre",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    }
+  ],
+  "addedUnions": [
+    {
+      "id": "FS-U-K6MG-PRD-9S8D-MY8",
+      "a": "FS-K6MG-PRD",
+      "b": "I68",
+      "marriage": "1784-11-30",
+      "marriagePlace": "Bauma, Zürich, Suiza",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "id": "FS-U-L71S-GTN-L78V-CT9",
+      "a": "FS-L71S-GTN",
+      "b": "FS-L78V-CT9",
+      "marriage": "1757-04-26",
+      "marriagePlace": "Bauma, Zürich, Suiza",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "id": "FS-U-K86B-KHP-9H6S-F35",
+      "a": "FS-K86B-KHP",
+      "b": "FS-9H6S-F35",
+      "marriage": "1746-01-18",
+      "marriagePlace": "Bauma, Zürich, Suiza",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "id": "FS-U-LC54-TQC-LH6T-9CR",
+      "a": "FS-LC54-TQC",
+      "b": "FS-LH6T-9CR",
+      "marriage": "1694-06",
+      "marriagePlace": "Bauma, Zürich, Suiza",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "id": "FS-U-LZ8B-YDS-KF53-QXN",
+      "a": "FS-LZ8B-YDS",
+      "b": "FS-KF53-QXN",
+      "marriage": "1729-06-19",
+      "marriagePlace": "Bauma, Zürich, Suiza",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "id": "FS-U-LH6T-9LQ-K84T-1Z6",
+      "a": "FS-LH6T-9LQ",
+      "b": "FS-K84T-1Z6",
+      "marriage": "1669-06-20",
+      "marriagePlace": "Bauma, Zürich, Suiza",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "id": "FS-U-KGM5-LM9-LHQT-TK4",
+      "a": "FS-KGM5-LM9",
+      "b": "FS-LHQT-TK4",
+      "marriage": "1660-04-23",
+      "marriagePlace": "",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "id": "FS-U-KNQW-97B-KHTY-X13",
+      "a": "FS-KNQW-97B",
+      "b": "FS-KHTY-X13",
+      "marriage": "1699-04-25",
+      "marriagePlace": "Turbenthal, Zürich, Suiza",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "id": "FS-U-LCT1-JTG-KZXW-W3Y",
+      "a": "FS-LCT1-JTG",
+      "b": "FS-KZXW-W3Y",
+      "marriage": "1698-07-10",
+      "marriagePlace": "Bauma, Zürich, Suiza",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "id": "FS-U-KZ66-JW7-KZZ1-2JF",
+      "a": "FS-KZ66-JW7",
+      "b": "FS-KZZ1-2JF",
+      "marriage": "1644-11-12",
+      "marriagePlace": "Bäretswil, Zürich, Suiza",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    },
+    {
+      "id": "FS-U-KCML-8JS-KHGW-P7K",
+      "a": "FS-KCML-8JS",
+      "b": "FS-KHGW-P7K",
+      "marriage": "1615-06-11",
+      "marriagePlace": "Bäretswil, Zürich, Suiza",
+      "sources": [
+        "fs-pedigree-2027-01-01"
+      ]
+    }
+  ],
+  "removedUnions": [
+    {
+      "id": "F41",
+      "a": "I67",
+      "b": "I68",
+      "marriage": "1784-11-30",
+      "marriagePlace": "Bauma, Zürich, Switzerland",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "id": "F48",
+      "a": "I67",
+      "b": "I68",
+      "marriage": "1784-11-30",
+      "marriagePlace": "Bauma, Zürich, Switzerland",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "id": "F55",
+      "a": "I67",
+      "b": "I68",
+      "marriage": "1784-11-30",
+      "marriagePlace": "Bauma, Zürich, Switzerland",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "id": "F64",
+      "a": "I113",
+      "b": "I121",
+      "marriage": "1756-11-30",
+      "marriagePlace": "Bauma, Zuerich, Switzerland",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "id": "F71",
+      "a": "I113",
+      "b": "I121",
+      "marriage": "1756-11-30",
+      "marriagePlace": "Bauma, Zuerich, Switzerland",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "id": "F79",
+      "a": "I113",
+      "b": "I121",
+      "marriage": "1756-11-30",
+      "marriagePlace": "Bauma, Zuerich, Switzerland",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "id": "F102",
+      "a": "I202",
+      "b": "I203",
+      "marriage": "1726-01-06",
+      "marriagePlace": "Bauma, Zürich, Switzerland",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "id": "F118",
+      "a": "I202",
+      "b": "I203",
+      "marriage": "1726-01-06",
+      "marriagePlace": "Bauma, Zürich, Switzerland",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "id": "F125",
+      "a": "I202",
+      "b": "I203",
+      "marriage": "1726-01-06",
+      "marriagePlace": "Bauma, Zürich, Switzerland",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    },
+    {
+      "id": "F150",
+      "a": "I293",
+      "b": "I291",
+      "marriage": "1693-12-10",
+      "marriagePlace": "Bauma, Zuerich, Switzerland",
+      "sources": [
+        "rm-marcel-ruegg"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "fs-pedigree-2027-01-01",
+      "file": "https://www.familysearch.org/es/tree/pedigree",
+      "kind": "FamilySearch — árbol de ascendencia y fichas",
+      "note": "Actualización incremental del 1 de enero de 2027, ramas registradas en FamilySearch hasta la generación 17 (protagonista = generación 1). Los vínculos del árbol compartido y fechas abreviadas no equivalen a una verificación documental independiente."
+    },
+    {
+      "id": "fs-doc-6F84-6VHW",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-6VHW",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Hans Rüegg (KGM5-LM9), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-X4NL",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-X4NL",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Hans Rüegg (KGM5-LM9), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-67M1",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-67M1",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Hans Rüegg (KGM5-LM9), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-X4FQ",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-X4FQ",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Hans Rüegg (KGM5-LM9), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-XH4D",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-XH4D",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Hans Rüegg (KGM5-LM9), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-3RFG",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-3RFG",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Hans Rüegg (KGM5-LM9), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-HR8Q",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-HR8Q",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Hans Rüegg (KGM5-LM9), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-W2LW",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-W2LW",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Hans Rüegg (KGM5-LM9), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-6VH4",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-6VH4",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Catharina Bossart (LHQT-TK4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-X4NG",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-X4NG",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Catharina Bossart (LHQT-TK4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-6799",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-6799",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Catharina Bossart (LHQT-TK4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-X4FW",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-X4FW",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Catharina Bossart (LHQT-TK4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-XH46",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-XH46",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Catharina Bossart (LHQT-TK4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-3RFP",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-3RFP",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Catharina Bossart (LHQT-TK4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-HR8W",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-HR8W",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Catharina Bossart (LHQT-TK4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-W2LC",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-W2LC",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Catharina Bossart (LHQT-TK4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6FZL-6B5Q",
+      "file": "https://familysearch.org/ark:/61903/1:1:6FZL-6B5Q",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Susanna Diener (KZKY-SB4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-L3Q7",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-L3Q7",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Susanna Diener (KZKY-SB4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-DVYD",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-DVYD",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Susanna Diener (KZKY-SB4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-P42T",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-P42T",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Susanna Diener (KZKY-SB4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-K4XG",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-K4XG",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Susanna Diener (KZKY-SB4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-BLHM",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-BLHM",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Susanna Diener (KZKY-SB4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-RPSX",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-RPSX",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Susanna Diener (KZKY-SB4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-TFZH",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-TFZH",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Susanna Diener (KZKY-SB4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-LX8W",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-LX8W",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Susanna Diener (KZKY-SB4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-TQH4",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-TQH4",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Susanna Diener (KZKY-SB4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F89-S868",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F89-S868",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Susanna Diener (KZKY-SB4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-YDHT",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-YDHT",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Susanna Diener (KZKY-SB4), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-L3Q3",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-L3Q3",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Jakob Rüegg (K8BF-TFP), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-DVY8",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-DVY8",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Jakob Rüegg (K8BF-TFP), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-P42R",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-P42R",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Jakob Rüegg (K8BF-TFP), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-K4X2",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-K4X2",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Jakob Rüegg (K8BF-TFP), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-BL41",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-BL41",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Jakob Rüegg (K8BF-TFP), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-RPS6",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-RPS6",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Jakob Rüegg (K8BF-TFP), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-TFZ4",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-TFZ4",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Jakob Rüegg (K8BF-TFP), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-LX8Q",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-LX8Q",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Jakob Rüegg (K8BF-TFP), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F84-TQH3",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F84-TQH3",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Jakob Rüegg (K8BF-TFP), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8M-LTWK",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8M-LTWK",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Jakob Rüegg (K8BF-TFP), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    },
+    {
+      "id": "fs-doc-6F8Z-YDHY",
+      "file": "https://familysearch.org/ark:/61903/1:1:6F8Z-YDHY",
+      "kind": "FamilySearch — registros parroquiales suizos, 1418–1996",
+      "note": "Referencia adjunta a la ficha Jakob Rüegg (K8BF-TFP), consultada el 1 de enero de 2027. Índice de FamilySearch; imagen original no cotejada."
+    }
+  ],
+  "note": "Ascendencia directa registrada en FamilySearch hasta la generación 17; hijos registrados de madres hasta tatarabuelos. Se omiten datos personales adicionales de personas vivas. Filiaciones alternativas no mostradas como simultáneas; consultar notas de las fichas."
+}
