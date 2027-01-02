@@ -81,6 +81,12 @@
         "file": "Atlas Del Río Hall",
         "kind": "Atlas familiar",
         "note": "Rama materna a partir de Juan del Río Huidobro y Raquel Hall Huidobro, coincidencias exactas de FamilySearch. El parentesco registrado no constituye prueba documental independiente."
+      },
+      {
+        "id": "aporte-familiar-2027-01-01-hermanos",
+        "file": "Información familiar de Ricardo",
+        "kind": "Confirmación familiar",
+        "note": "Mónica, José Carlos y Mariana comparten padres; orden de mayor a menor confirmado por Ricardo el 1 de enero de 2027."
       }
     ],
     "note": "Rama materna: Atlas Del Río Hall; rama paterna: RootsMagic. Se conservan nombres familiares para revisión local; se omiten fechas, lugares, identificadores y notas de personas vivas o privadas.",
@@ -93,7 +99,15 @@
       "totalRelationships": 2490,
       "includedRelationships": 2490,
       "excludedRelationships": 0
-    }
+    },
+    "rootColumnIds": [
+      "RM1",
+      "RM-JC",
+      "RM-MARIANA"
+    ],
+    "appliedUpdates": [
+      "aporte-familiar-2027-01-01-hermanos"
+    ]
   },
   "persons": [
     {
@@ -36838,6 +36852,46 @@
         "rm-monica-fernandez-20270101"
       ],
       "originals": []
+    },
+    {
+      "id": "RM-JC",
+      "fsId": "",
+      "name": "José Carlos Fernández del Río",
+      "altNames": [],
+      "sex": "M",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "aporte-familiar-2027-01-01-hermanos"
+      ],
+      "originals": []
+    },
+    {
+      "id": "RM-MARIANA",
+      "fsId": "",
+      "name": "Mariana Fernández del Río",
+      "altNames": [],
+      "sex": "F",
+      "birth": "",
+      "death": "",
+      "baptism": "",
+      "burial": "",
+      "birthPlace": "",
+      "deathPlace": "",
+      "marriage": "",
+      "marriagePlace": "",
+      "notes": [],
+      "sources": [
+        "aporte-familiar-2027-01-01-hermanos"
+      ],
+      "originals": []
     }
   ],
   "links": [
@@ -53103,6 +53157,38 @@
       "sources": [
         "rm-monica-fernandez-20270101"
       ]
+    },
+    {
+      "child": "RM-JC",
+      "parent": "RM2",
+      "role": "padre",
+      "sources": [
+        "aporte-familiar-2027-01-01-hermanos"
+      ]
+    },
+    {
+      "child": "RM-JC",
+      "parent": "RM3",
+      "role": "madre",
+      "sources": [
+        "aporte-familiar-2027-01-01-hermanos"
+      ]
+    },
+    {
+      "child": "RM-MARIANA",
+      "parent": "RM2",
+      "role": "padre",
+      "sources": [
+        "aporte-familiar-2027-01-01-hermanos"
+      ]
+    },
+    {
+      "child": "RM-MARIANA",
+      "parent": "RM3",
+      "role": "madre",
+      "sources": [
+        "aporte-familiar-2027-01-01-hermanos"
+      ]
     }
   ],
   "unions": [
@@ -60486,7 +60572,9 @@
       "a": "RM2",
       "b": "RM3",
       "children": [
-        "RM1"
+        "RM1",
+        "RM-JC",
+        "RM-MARIANA"
       ],
       "marriage": "",
       "marriagePlace": "",
